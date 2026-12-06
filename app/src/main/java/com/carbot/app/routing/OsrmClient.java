@@ -55,8 +55,8 @@ public final class OsrmClient implements RouteProvider {
             try {
                 conn = (HttpURLConnection) new URL(url).openConnection();
                 conn.setInstanceFollowRedirects(false);
-                conn.setConnectTimeout(10_000);
-                conn.setReadTimeout(15_000);
+                conn.setConnectTimeout(3_000);
+                conn.setReadTimeout(3_000);
                 conn.setRequestProperty("User-Agent", userAgent);
                 conn.setRequestProperty("Accept", "application/json");
                 int status = conn.getResponseCode();

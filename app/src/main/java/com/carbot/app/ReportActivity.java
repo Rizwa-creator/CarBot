@@ -75,8 +75,8 @@ public class ReportActivity extends AppCompatActivity {
 
     private static final String STATE_CAPTURE = "capture_path";
     private static final int PREVIEW_SIDE = 1280;
-    private static final int UPLOAD_SIDE = 720;
-    private static final int UPLOAD_QUALITY = 70;
+    private static final int UPLOAD_SIDE = 480;
+    private static final int UPLOAD_QUALITY = 50;
     private static final int NOTE_MAX = 140;
 
     private final Handler ui = new Handler(Looper.getMainLooper());

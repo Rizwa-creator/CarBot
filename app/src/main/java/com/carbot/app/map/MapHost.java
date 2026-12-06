@@ -1,8 +1,9 @@
 package com.carbot.app.map;
 
+import android.content.Context;
 import android.graphics.Bitmap;
+import android.graphics.drawable.BitmapDrawable;
 import android.os.Bundle;
-import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -10,239 +11,153 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.lifecycle.DefaultLifecycleObserver;
 import androidx.lifecycle.LifecycleOwner;
 
-import com.google.android.gms.maps.CameraUpdateFactory;
-import com.google.android.gms.maps.GoogleMap;
-import com.google.android.gms.maps.MapView;
-import com.google.android.gms.maps.OnMapReadyCallback;
-import com.google.android.gms.maps.UiSettings;
-import com.google.android.gms.maps.model.BitmapDescriptor;
-import com.google.android.gms.maps.model.BitmapDescriptorFactory;
-import com.google.android.gms.maps.model.JointType;
-import com.google.android.gms.maps.model.LatLng;
-import com.google.android.gms.maps.model.LatLngBounds;
-import com.google.android.gms.maps.model.Marker;
-import com.google.android.gms.maps.model.MarkerOptions;
-import com.google.android.gms.maps.model.Polyline;
-import com.google.android.gms.maps.model.PolylineOptions;
-import com.google.android.gms.maps.model.RoundCap;
+import org.osmdroid.api.IMapController;
+import org.osmdroid.config.Configuration;
+import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
+import org.osmdroid.util.BoundingBox;
+import org.osmdroid.views.MapView;
+import org.osmdroid.views.overlay.Marker;
+import org.osmdroid.views.overlay.Polyline;
+import org.osmdroid.views.overlay.mylocation.GpsMyLocationProvider;
+import org.osmdroid.views.overlay.mylocation.MyLocationNewOverlay;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.function.Consumer;
 
 /**
- * One place for everything that talks to Google Maps.
- * <p>
- * The Google map is created asynchronously, so every call is queued until the map is ready.
- * The MapView lifecycle (start / resume / pause / stop / destroy) is forwarded automatically.
+ * OpenStreetMap (osmdroid) MapHost replacing Google Maps.
+ * 100% free, no API keys, no billing required.
  */
-public final class MapHost implements DefaultLifecycleObserver, OnMapReadyCallback {
-    private static final String TAG = "MapHost";
-    private static final float MIN_ZOOM = 4f;
-    private static final float MAX_ZOOM = 19f;
+public final class MapHost implements DefaultLifecycleObserver {
 
     private final MapView view;
-    private final GeoPoint startCenter;
-    private final float startZoom;
-    private final List<Consumer<GoogleMap>> pending = new ArrayList<>();
+    private final IMapController controller;
     private final List<Runnable> routeItems = new ArrayList<>();
-
-    private GoogleMap map;
-    private boolean wantMyLocation;
-    private int routeGeneration;               // bumped by clearRoute() so late, queued route items are dropped
+    private MyLocationNewOverlay myLocationOverlay;
 
     public MapHost(@NonNull AppCompatActivity activity, @NonNull MapView view,
                    @NonNull GeoPoint center, float zoom, @Nullable Bundle savedState) {
         this.view = view;
-        this.startCenter = center;
-        this.startZoom = zoom;
-        view.onCreate(savedState);
-        view.getMapAsync(this);
+        Configuration.getInstance().load(activity, activity.getSharedPreferences("osmdroid", Context.MODE_PRIVATE));
+        Configuration.getInstance().setUserAgentValue(activity.getPackageName());
+
+        view.setTileSource(TileSourceFactory.MAPNIK);
+        view.setMultiTouchControls(true);
+        controller = view.getController();
+        controller.setZoom(zoom);
+        controller.setCenter(new org.osmdroid.util.GeoPoint(center.getLatitude(), center.getLongitude()));
+
         activity.getLifecycle().addObserver(this);
     }
 
     public MapView view() { return view; }
 
-    // ------------------------------------------------------------------ lifecycle
-
-    @Override
-    public void onMapReady(@NonNull GoogleMap googleMap) {
-        map = googleMap;
-        UiSettings ui = googleMap.getUiSettings();
-        ui.setZoomControlsEnabled(false);          // CarBot has its own controls
-        ui.setMyLocationButtonEnabled(false);      // ... and its own "locate me" button
-        ui.setCompassEnabled(false);
-        ui.setMapToolbarEnabled(false);
-        ui.setTiltGesturesEnabled(false);
-        googleMap.setMinZoomPreference(MIN_ZOOM);
-        googleMap.setMaxZoomPreference(MAX_ZOOM);
-        googleMap.moveCamera(CameraUpdateFactory.newLatLngZoom(startCenter.toLatLng(), startZoom));
-        googleMap.setOnMarkerClickListener(marker -> {
-            Object tag = marker.getTag();
-            if (tag instanceof Runnable) {         // our own markers: run their action, no info bubble
-                ((Runnable) tag).run();
-                return true;
-            }
-            return false;                          // plain markers: default behaviour (shows the title)
-        });
-        applyMyLocation();
-        List<Consumer<GoogleMap>> todo = new ArrayList<>(pending);
-        pending.clear();
-        for (Consumer<GoogleMap> action : todo) action.accept(googleMap);
-    }
-
-    @Override
-    public void onStart(@NonNull LifecycleOwner owner) { view.onStart(); }
-
     @Override
     public void onResume(@NonNull LifecycleOwner owner) {
         view.onResume();
-        applyMyLocation();
     }
 
     @Override
     public void onPause(@NonNull LifecycleOwner owner) {
-        setBlueDot(false);                         // no location tracking while the app is in the background
         view.onPause();
     }
 
-    @Override
-    public void onStop(@NonNull LifecycleOwner owner) { view.onStop(); }
-
-    @Override
-    public void onDestroy(@NonNull LifecycleOwner owner) {
-        pending.clear();
-        routeItems.clear();
-        view.onDestroy();
-    }
-
-    // ------------------------------------------------------------------ camera and "you are here"
-
-    /** Shows or hides the blue "you are here" dot (the caller must already hold the location permission). */
     public void setMyLocationEnabled(boolean enabled) {
-        wantMyLocation = enabled;
-        applyMyLocation();
+        if (enabled) {
+            if (myLocationOverlay == null) {
+                myLocationOverlay = new MyLocationNewOverlay(new GpsMyLocationProvider(view.getContext()), view);
+                myLocationOverlay.enableMyLocation();
+                view.getOverlays().add(myLocationOverlay);
+            }
+        } else if (myLocationOverlay != null) {
+            myLocationOverlay.disableMyLocation();
+            view.getOverlays().remove(myLocationOverlay);
+            myLocationOverlay = null;
+        }
+        view.invalidate();
     }
 
-    private void applyMyLocation() {
-        setBlueDot(wantMyLocation);
+    public void moveTo(@NonNull GeoPoint point, float zoom) {
+        controller.setZoom(zoom);
+        controller.animateTo(new org.osmdroid.util.GeoPoint(point.getLatitude(), point.getLongitude()));
     }
 
-    private void setBlueDot(boolean on) {
-        if (map == null) return;
+    public void fit(@NonNull List<GeoPoint> points, int topCover, int bottomCover, int padding) {
+        if (points.isEmpty()) return;
+        List<org.osmdroid.util.GeoPoint> osmPoints = new ArrayList<>();
+        for (GeoPoint p : points) {
+            osmPoints.add(new org.osmdroid.util.GeoPoint(p.getLatitude(), p.getLongitude()));
+        }
         try {
-            map.setMyLocationEnabled(on);
-        } catch (SecurityException e) {
-            Log.w(TAG, "Location permission missing, blue dot not shown");
+            BoundingBox box = BoundingBox.fromGeoPoints(osmPoints);
+            view.zoomToBoundingBox(box, true, padding);
+        } catch (Exception ignored) {
+            controller.setCenter(new org.osmdroid.util.GeoPoint(points.get(0).getLatitude(), points.get(0).getLongitude()));
         }
     }
 
-    /** Smoothly centres the map on a point. */
-    public void moveTo(@NonNull GeoPoint point, float zoom) {
-        run(g -> {
-            g.setPadding(0, 0, 0, 0);
-            g.animateCamera(CameraUpdateFactory.newLatLngZoom(point.toLatLng(), zoom));
-        });
-    }
-
-    /**
-     * Zooms so all points are visible inside the part of the map that is not covered
-     * by the header (topCover) or the route cards (bottomCover). Values are in pixels.
-     */
-    public void fit(@NonNull List<GeoPoint> points, int topCover, int bottomCover, int padding) {
-        if (points.isEmpty()) return;
-        run(g -> {
-            LatLngBounds.Builder b = new LatLngBounds.Builder();
-            for (GeoPoint p : points) b.include(p.toLatLng());
-            g.setPadding(0, Math.max(0, topCover), 0, Math.max(0, bottomCover));
-            try {
-                g.animateCamera(CameraUpdateFactory.newLatLngBounds(b.build(), padding));
-            } catch (IllegalStateException notLaidOutYet) {
-                int w = Math.max(1, view.getWidth());
-                int h = Math.max(1, view.getHeight() - Math.max(0, topCover) - Math.max(0, bottomCover));
-                g.moveCamera(CameraUpdateFactory.newLatLngBounds(b.build(), w, h, padding));
-            }
-        });
-    }
-
-    // ------------------------------------------------------------------ route drawing
-
-    /** Draws one route line. Route items are removed together with {@link #clearRoute()}. */
     public void addRouteLine(@NonNull List<GeoPoint> points, int color, float widthPx, int alpha, boolean onTop) {
-        final int gen = routeGeneration;
-        run(g -> {
-            if (gen != routeGeneration) return;
-            List<LatLng> line = new ArrayList<>(points.size());
-            for (GeoPoint p : points) line.add(p.toLatLng());
-            int argb = (color & 0x00FFFFFF) | (Math.max(0, Math.min(255, alpha)) << 24);
-            Polyline pl = g.addPolyline(new PolylineOptions()
-                    .addAll(line)
-                    .color(argb)
-                    .width(widthPx)
-                    .zIndex(onTop ? 2f : 1f)
-                    .startCap(new RoundCap())
-                    .endCap(new RoundCap())
-                    .jointType(JointType.ROUND)
-                    .geodesic(false));
-            routeItems.add(pl::remove);
-        });
+        Polyline pl = new Polyline();
+        List<org.osmdroid.util.GeoPoint> list = new ArrayList<>();
+        for (GeoPoint p : points) {
+            list.add(new org.osmdroid.util.GeoPoint(p.getLatitude(), p.getLongitude()));
+        }
+        pl.setPoints(list);
+        int argb = (color & 0x00FFFFFF) | (Math.max(0, Math.min(255, alpha)) << 24);
+        pl.getOutlinePaint().setColor(argb);
+        pl.getOutlinePaint().setStrokeWidth(widthPx);
+        view.getOverlays().add(pl);
+        routeItems.add(() -> view.getOverlays().remove(pl));
+        view.invalidate();
     }
 
-    /** A route marker (start / end pin, or the A/B/C tag). Removed by {@link #clearRoute()}. */
     public void addRouteMarker(@NonNull GeoPoint point, @Nullable String title, @Nullable Bitmap icon,
                                float anchorX, float anchorY, @Nullable Runnable onClick) {
-        final int gen = routeGeneration;
-        run(g -> {
-            if (gen == routeGeneration) routeItems.add(placeMarker(g, point, title, icon, anchorX, anchorY, onClick, 3f));
-        });
+        Marker m = new Marker(view);
+        m.setPosition(new org.osmdroid.util.GeoPoint(point.getLatitude(), point.getLongitude()));
+        if (title != null) m.setTitle(title);
+        if (icon != null) {
+            m.setIcon(new BitmapDrawable(view.getResources(), icon));
+        }
+        m.setAnchor(anchorX, anchorY);
+        if (onClick != null) {
+            m.setOnMarkerClickListener((marker, mapView) -> {
+                onClick.run();
+                return true;
+            });
+        }
+        view.getOverlays().add(m);
+        routeItems.add(() -> view.getOverlays().remove(m));
+        view.invalidate();
     }
 
-    /** Removes only the route lines and markers; the map and the blue dot stay. */
     public void clearRoute() {
-        for (Runnable remove : routeItems) remove.run();
+        for (Runnable r : routeItems) r.run();
         routeItems.clear();
-        routeGeneration++;                         // route items still waiting for the map must not appear later
+        view.invalidate();
     }
 
-    // ------------------------------------------------------------------ markers for other features
-
-    /** A free-standing marker (for example a hazard report). Call the returned Runnable to remove it. */
     @NonNull
     public Runnable addMarker(@NonNull GeoPoint point, @Nullable String title, @Nullable Bitmap icon,
                               float anchorX, float anchorY, @Nullable Runnable onClick) {
-        final Runnable[] remover = {null};
-        final boolean[] cancelled = {false};
-        run(g -> {
-            if (!cancelled[0]) remover[0] = placeMarker(g, point, title, icon, anchorX, anchorY, onClick, 5f);
-        });
+        Marker m = new Marker(view);
+        m.setPosition(new org.osmdroid.util.GeoPoint(point.getLatitude(), point.getLongitude()));
+        if (title != null) m.setTitle(title);
+        if (icon != null) {
+            m.setIcon(new BitmapDrawable(view.getResources(), icon));
+        }
+        m.setAnchor(anchorX, anchorY);
+        if (onClick != null) {
+            m.setOnMarkerClickListener((marker, mapView) -> {
+                onClick.run();
+                return true;
+            });
+        }
+        view.getOverlays().add(m);
+        view.invalidate();
         return () -> {
-            cancelled[0] = true;
-            if (remover[0] != null) remover[0].run();
+            view.getOverlays().remove(m);
+            view.invalidate();
         };
-    }
-
-    // ------------------------------------------------------------------ internals
-
-    private static Runnable placeMarker(GoogleMap g, GeoPoint point, @Nullable String title, @Nullable Bitmap icon,
-                                        float ax, float ay, @Nullable Runnable onClick, float z) {
-        MarkerOptions o = new MarkerOptions()
-                .position(point.toLatLng())
-                .anchor(ax, ay)
-                .zIndex(z);
-        if (title != null) o.title(title);
-        BitmapDescriptor d = icon != null
-                ? BitmapDescriptorFactory.fromBitmap(icon)
-                : BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_ORANGE);
-        o.icon(d);
-        Marker m = g.addMarker(o);
-        if (m == null) return () -> { };
-        if (onClick != null) m.setTag(onClick);
-        return m::remove;
-    }
-
-    /** Runs the action now if the map is ready, otherwise as soon as it is. */
-    private void run(Consumer<GoogleMap> action) {
-        if (map != null) action.accept(map);
-        else pending.add(action);
     }
 }

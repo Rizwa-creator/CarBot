@@ -18,7 +18,8 @@
 
         <ImageButton
             android:id="@+id/btnPrefsBack"
-            android:layout_width="44dp" android:layout_height="44dp"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
             android:layout_alignParentStart="true"
             android:background="@drawable/cb_bg_field"
             android:contentDescription="@string/cb_cd_close"
@@ -26,7 +27,8 @@
             app:tint="@color/cb_text" />
 
         <TextView
-            android:layout_width="wrap_content" android:layout_height="44dp"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
             android:layout_centerHorizontal="true"
             android:gravity="center"
             android:text="@string/cb_prefs_title"
@@ -35,7 +37,8 @@
 
         <ImageButton
             android:id="@+id/btnPrefsProfile"
-            android:layout_width="44dp" android:layout_height="44dp"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
             android:layout_alignParentEnd="true"
             android:background="@drawable/bg_btn_circle_gradient"
             android:contentDescription="@string/cd_profile"
@@ -58,30 +61,25 @@
             android:paddingBottom="16dp">
 
             <TextView
-                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginStart="4dp"
                 android:text="@string/cb_prefs_heading"
                 android:textColor="@color/cb_text"
-                android:textSize="28sp"
+                android:textSize="26sp"
                 android:textStyle="bold" />
 
-            <TextView
-                android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:layout_marginStart="4dp"
-                android:layout_marginTop="8dp"
-                android:text="@string/cb_prefs_sub"
-                android:textColor="@color/cb_muted"
-                android:textSize="16sp" />
-
             <LinearLayout
-                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginStart="4dp"
-                android:layout_marginTop="24dp"
+                android:layout_marginTop="16dp"
                 android:layout_marginBottom="10dp"
                 android:orientation="horizontal">
 
                 <TextView
-                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:letterSpacing="0.1"
                     android:text="@string/cb_prefs_optional"
@@ -90,7 +88,8 @@
                     android:textStyle="bold" />
 
                 <TextView
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
                     android:text="@string/cb_prefs_change_anytime"
                     android:textColor="@color/cb_muted"
                     android:textSize="13sp" />
@@ -109,46 +108,38 @@
                 android:padding="16dp">
 
                 <ImageView
-                    android:layout_width="30dp" android:layout_height="30dp"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
                     android:importantForAccessibility="no"
                     android:src="@drawable/cb_ic_barrier"
                     app:tint="@color/cb_accent" />
 
-                <LinearLayout
+                <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
                     android:layout_marginEnd="8dp"
                     android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="@string/cb_pref_potholes"
-                        android:textColor="@color/cb_text"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="@string/cb_pref_potholes_d"
-                        android:textColor="@color/cb_muted"
-                        android:textSize="13sp" />
-                </LinearLayout>
+                    android:text="@string/cb_pref_potholes"
+                    android:textColor="@color/cb_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
                 <LinearLayout
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
                     android:gravity="center_horizontal"
                     android:orientation="vertical">
 
                     <androidx.appcompat.widget.SwitchCompat
                         android:id="@+id/swPotholes"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
 
                     <TextView
                         android:id="@+id/tvPotholesState"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="@string/cb_off"
                         android:textColor="@color/cb_muted"
@@ -169,46 +160,38 @@
                 android:padding="16dp">
 
                 <ImageView
-                    android:layout_width="30dp" android:layout_height="30dp"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
                     android:importantForAccessibility="no"
                     android:src="@drawable/cb_ic_camera"
                     app:tint="@color/cb_accent" />
 
-                <LinearLayout
+                <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
                     android:layout_marginEnd="8dp"
                     android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="@string/cb_pref_cameras"
-                        android:textColor="@color/cb_text"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="@string/cb_pref_cameras_d"
-                        android:textColor="@color/cb_muted"
-                        android:textSize="13sp" />
-                </LinearLayout>
+                    android:text="@string/cb_pref_cameras"
+                    android:textColor="@color/cb_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
                 <LinearLayout
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
                     android:gravity="center_horizontal"
                     android:orientation="vertical">
 
                     <androidx.appcompat.widget.SwitchCompat
                         android:id="@+id/swCameras"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
 
                     <TextView
                         android:id="@+id/tvCamerasState"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="@string/cb_off"
                         android:textColor="@color/cb_muted"
@@ -229,46 +212,38 @@
                 android:padding="16dp">
 
                 <ImageView
-                    android:layout_width="30dp" android:layout_height="30dp"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
                     android:importantForAccessibility="no"
                     android:src="@drawable/cb_ic_warning"
                     app:tint="@color/cb_accent" />
 
-                <LinearLayout
+                <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
                     android:layout_marginEnd="8dp"
                     android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="@string/cb_pref_danger"
-                        android:textColor="@color/cb_text"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="@string/cb_pref_danger_d"
-                        android:textColor="@color/cb_muted"
-                        android:textSize="13sp" />
-                </LinearLayout>
+                    android:text="@string/cb_pref_danger"
+                    android:textColor="@color/cb_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
                 <LinearLayout
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
                     android:gravity="center_horizontal"
                     android:orientation="vertical">
 
                     <androidx.appcompat.widget.SwitchCompat
                         android:id="@+id/swDanger"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
 
                     <TextView
                         android:id="@+id/tvDangerState"
-                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
                         android:text="@string/cb_off"
                         android:textColor="@color/cb_muted"
@@ -277,7 +252,8 @@
             </LinearLayout>
 
             <TextView
-                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:layout_marginStart="4dp"
                 android:layout_marginTop="12dp"
                 android:layout_marginBottom="10dp"
@@ -301,30 +277,19 @@
 
                 <ImageView
                     android:id="@+id/radioStandard"
-                    android:layout_width="28dp" android:layout_height="28dp"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
                     android:importantForAccessibility="no" />
 
-                <LinearLayout
+                <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
                     android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="@string/cb_prio_standard"
-                        android:textColor="@color/cb_text"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="@string/cb_prio_standard_d"
-                        android:textColor="@color/cb_muted"
-                        android:textSize="13sp" />
-                </LinearLayout>
+                    android:text="@string/cb_prio_standard"
+                    android:textColor="@color/cb_text"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
             </LinearLayout>
 
             <LinearLayout
@@ -341,72 +306,19 @@
 
                 <ImageView
                     android:id="@+id/radioEmergency"
-                    android:layout_width="28dp" android:layout_height="28dp"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
                     android:importantForAccessibility="no" />
 
-                <LinearLayout
+                <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="14dp"
                     android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="@string/cb_prio_emergency"
-                        android:textColor="@color/cb_text"
-                        android:textSize="16sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="@string/cb_prio_emergency_d"
-                        android:textColor="@color/cb_muted"
-                        android:textSize="13sp" />
-                </LinearLayout>
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:layout_marginStart="4dp"
-                android:orientation="horizontal">
-
-                <ImageView
-                    android:layout_width="18dp" android:layout_height="18dp"
-                    android:layout_marginTop="2dp"
-                    android:importantForAccessibility="no"
-                    android:src="@drawable/cb_ic_info"
-                    app:tint="@color/cb_muted" />
-
-                <TextView
-                    android:layout_width="0dp" android:layout_height="wrap_content"
-                    android:layout_marginStart="10dp"
-                    android:layout_weight="1"
-                    android:text="@string/cb_prio_note"
-                    android:textColor="@color/cb_muted"
-                    android:textSize="13sp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/cb_bg_card_big"
-                android:orientation="vertical"
-                android:padding="16dp">
-
-                <TextView
-                    android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="@string/cb_prefs_demo_title"
+                    android:text="@string/cb_prio_emergency"
                     android:textColor="@color/cb_text"
-                    android:textSize="14sp" />
-
-                <TextView
-                    android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="@string/cb_prefs_demo_body"
-                    android:textColor="@color/cb_muted"
-                    android:textSize="13sp" />
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
     </ScrollView>
@@ -423,7 +335,8 @@
 
         <TextView
             android:id="@+id/btnApplyPrefs"
-            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
             android:background="@drawable/bg_btn_gradient"
             android:clickable="true"
             android:focusable="true"
@@ -435,7 +348,8 @@
 
         <TextView
             android:id="@+id/btnDefaultRoutes"
-            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center"

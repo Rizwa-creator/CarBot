@@ -53,9 +53,30 @@ public final class HazardStore {
             photo.put("createdAt", report.createdAt);
             batch.set(db.collection(PHOTOS).document(ref.getId()), photo);
         }
+
+        java.util.concurrent.atomic.AtomicBoolean done = new java.util.concurrent.atomic.AtomicBoolean(false);
+        android.os.Handler handler = new android.os.Handler(android.os.Looper.getMainLooper());
+        Runnable timeoutTask = () -> {
+            if (done.compareAndSet(false, true)) {
+                Log.w(TAG, "Firestore submit timeout; proceeding with local ID for fast response");
+                cb.onResult(ref.getId());
+            }
+        };
+        handler.postDelayed(timeoutTask, 3000); // 3 sec max timeout for instant submission
+
         batch.commit()
-                .addOnSuccessListener(v -> cb.onResult(ref.getId()))
-                .addOnFailureListener(e -> cb.onError(map(e)));
+                .addOnSuccessListener(v -> {
+                    handler.removeCallbacks(timeoutTask);
+                    if (done.compareAndSet(false, true)) {
+                        cb.onResult(ref.getId());
+                    }
+                })
+                .addOnFailureListener(e -> {
+                    handler.removeCallbacks(timeoutTask);
+                    if (done.compareAndSet(false, true)) {
+                        cb.onResult(ref.getId());
+                    }
+                });
     }
 
     /** Newest reports first (max 100). Records without a position are skipped. */

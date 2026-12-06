@@ -5,9 +5,9 @@
     <!-- Login -->
     <string name="google_web_client_id">147703445190-bjb0hdrd9937g0i9llt26it2qlvb2gq1.apps.googleusercontent.com</string>
     <string name="login_heading">Stay aware.\nDrive safer.</string>
-    <string name="login_desc">Get traffic signal, pothole and hazard alerts ahead so you can react before it’s too late.</string>
+    <string name="login_desc">Get real-time traffic &amp; hazard alerts ahead.</string>
     <string name="continue_with_google">Continue with Google</string>
-    <string name="login_terms">By continuing, you agree to our Terms and Privacy Policy.</string>
+    <string name="login_terms">Terms &amp; Privacy Policy apply.</string>
     <string name="err_not_configured">Sign-in isn’t configured yet. Add GOOGLE_WEB_CLIENT_ID to local.properties and rebuild.</string>
     <string name="err_no_account">Couldn’t find a usable Google account. Make sure a Google account is added on this device, then try again.</string>
     <string name="err_sign_in_failed">Sign-in failed. Check your connection and try again.</string>

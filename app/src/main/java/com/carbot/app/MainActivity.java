@@ -103,7 +103,7 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 import com.carbot.app.map.GeoPoint;
 import com.carbot.app.map.MapHost;
-import com.google.android.gms.maps.MapView;
+import org.osmdroid.views.MapView;
 
 import java.io.File;
 import java.io.IOException;
@@ -205,12 +205,12 @@ public class MainActivity extends AppCompatActivity {
         store = new ProfileStore(this);
         vehicle = store.loadVehicle();
         routePrefs = store.loadRoutePrefs();
-        // our own engine first (A*, Dijkstra, Yen's on OpenStreetMap + the Lahore traffic profile),
-        // the public OSRM service only as a fallback when the engine cannot work
-        RouteProvider provider = new FallbackProvider(
-                new LocalRouteProvider(new OverpassSource(new File(getCacheDir(), "overpass"), getPackageName()),
-                        loadTrafficModel(), EngineConfig.defaults()),
-                new OsrmClient(getPackageName()));
+        // Fast online routing engine first (OSRM/Google 0.5 - 1.5s response time), fallback to local engine if offline
+        RouteProvider primaryFast = new OsrmClient(getPackageName());
+        RouteProvider localFallback = new LocalRouteProvider(
+                new OverpassSource(new File(getCacheDir(), "overpass"), getPackageName()),
+                loadTrafficModel(), EngineConfig.defaults());
+        RouteProvider provider = new FallbackProvider(primaryFast, localFallback);
         planner = new RoutePlanner(provider, new AssetHazardRepository(this), AppConfig.USE_SAMPLE_REPORTS);
         monitor = new NavigationMonitor(this);
 

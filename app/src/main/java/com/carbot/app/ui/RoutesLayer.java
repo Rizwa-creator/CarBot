@@ -160,7 +160,8 @@ public final class RoutesLayer {
         routeList.removeAllViews();
         for (int i = 0; i < r.ordered.size(); i++) routeList.addView(buildOption(i, r.ordered.get(i)));
         styleSelection();
-        tvFoot.setText(footnote());
+        tvFoot.setText("");
+        tvFoot.setVisibility(View.GONE);
     }
 
     private TextView checkLine(String text, int color) {
@@ -250,14 +251,7 @@ public final class RoutesLayer {
     }
 
     private String footnote() {
-        int data;
-        switch (plan.dataState) {
-            case SAMPLE: data = R.string.cb_foot_sample; break;
-            case LOADED: data = R.string.cb_foot_real; break;
-            default: data = R.string.cb_foot_none; break;
-        }
-        int engine = plan.source == RouteSource.LOCAL_ENGINE ? R.string.cb_foot_engine : R.string.cb_foot_vehicle;
-        return act.getString(data) + " " + act.getString(engine);
+        return "";
     }
 
     /** Selects a route card (also called when its tag is tapped on the map). */
