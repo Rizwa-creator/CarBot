@@ -21,10 +21,15 @@ public final class VehicleCatalog {
     private VehicleCatalog(List<VehicleSpec> specs) {
         for (VehicleKind k : VehicleKind.values()) byKind.put(k, new ArrayList<>());
         for (VehicleSpec s : specs) {
-            byKind.get(s.kind).add(s);
-            String text = (s.brand + " " + s.model).toLowerCase(Locale.ROOT);
-            flat.put(s, text);
-            tokens.put(s, tokenize(text));
+            if (s != null && s.kind != null) {
+                List<VehicleSpec> list = byKind.get(s.kind);
+                if (list != null) {
+                    list.add(s);
+                }
+                String text = (s.brand + " " + s.model).toLowerCase(Locale.ROOT);
+                flat.put(s, text);
+                tokens.put(s, tokenize(text));
+            }
         }
         this.size = specs.size();
     }
@@ -57,14 +62,18 @@ public final class VehicleCatalog {
     }
 
     public List<VehicleSpec> all(VehicleKind kind) {
-        return Collections.unmodifiableList(byKind.get(kind));
+        if (kind == null) return Collections.emptyList();
+        List<VehicleSpec> list = byKind.get(kind);
+        return list != null ? Collections.unmodifiableList(list) : Collections.emptyList();
     }
 
     /** Exact lookup used when restoring a saved choice; also confirms the vehicle belongs to that kind. */
     public VehicleSpec find(VehicleKind kind, String brand, String model) {
         if (kind == null || brand == null || model == null) return null;
-        for (VehicleSpec s : byKind.get(kind)) {
-            if (s.brand.equalsIgnoreCase(brand) && s.model.equalsIgnoreCase(model)) return s;
+        List<VehicleSpec> list = byKind.get(kind);
+        if (list == null) return null;
+        for (VehicleSpec s : list) {
+            if (s.brand != null && s.brand.equalsIgnoreCase(brand) && s.model != null && s.model.equalsIgnoreCase(model)) return s;
         }
         return null;
     }
@@ -76,7 +85,9 @@ public final class VehicleCatalog {
      * most common (locally assembled) vehicles so the list is never empty.
      */
     public List<VehicleSpec> search(VehicleKind kind, String query, int limit) {
+        if (kind == null) return Collections.emptyList();
         List<VehicleSpec> pool = byKind.get(kind);
+        if (pool == null) return Collections.emptyList();
         String[] q = tokenize(query == null ? "" : query.toLowerCase(Locale.ROOT));
         String joined = String.join(" ", q);
         List<Scored> hits = new ArrayList<>();
@@ -103,11 +114,12 @@ public final class VehicleCatalog {
     private double match(VehicleSpec s, String[] q, String joined) {
         String[] words = tokens.get(s);
         String text = flat.get(s);
+        if (words == null || text == null) return -1;
         double score = 0;
         for (String t : q) {
             double best = -1;
             for (int i = 0; i < words.length; i++) {
-                if (words[i].startsWith(t)) {
+                if (words[i] != null && words[i].startsWith(t)) {
                     best = Math.max(best, i == 0 ? 3 : 2);
                 }
             }
@@ -116,7 +128,7 @@ public final class VehicleCatalog {
             score += best;
         }
         if (text.startsWith(joined)) score += 5;
-        else if (s.brand.toLowerCase(Locale.ROOT).startsWith(joined)) score += 4;
+        else if (s.brand != null && s.brand.toLowerCase(Locale.ROOT).startsWith(joined)) score += 4;
         return score;
     }
 
