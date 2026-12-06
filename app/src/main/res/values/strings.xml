@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">CarBot</string>
+    <string name="brand_name" translatable="false">CarBot</string>
+
+    <!-- Login -->
+    <string name="google_web_client_id">147703445190-bjb0hdrd9937g0i9llt26it2qlvb2gq1.apps.googleusercontent.com</string>
+    <string name="login_heading">Stay aware.\nDrive safer.</string>
+    <string name="login_desc">Get traffic signal, pothole and hazard alerts ahead so you can react before it’s too late.</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="login_terms">By continuing, you agree to our Terms and Privacy Policy.</string>
+    <string name="err_not_configured">Sign-in isn’t configured yet. Add GOOGLE_WEB_CLIENT_ID to local.properties and rebuild.</string>
+    <string name="err_no_account">Couldn’t find a usable Google account. Make sure a Google account is added on this device, then try again.</string>
+    <string name="err_sign_in_failed">Sign-in failed. Check your connection and try again.</string>
+    <string name="err_bad_token">We couldn’t read your Google account details. Please try again.</string>
+    <string name="default_user_name">Driver</string>
+
+    <!-- Main -->
+    <string name="current_location">Current location</string>
+    <string name="label_from">FROM</string>
+    <string name="label_destination">DESTINATION</string>
+    <string name="hint_where_to">Where to?</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_my_location">My location</string>
+    <string name="cd_speak_origin">Speak starting point</string>
+    <string name="cd_speak_destination">Speak destination</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_sign_out">Sign out</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_open_settings">Open settings</string>
+    <string name="btn_not_now">Not now</string>
+
+    <string name="voice_prompt">Say a place name</string>
+    <string name="err_no_voice">Voice input isn’t available on this device.</string>
+
+    <string name="finding_route">Finding route…</string>
+    <string name="route_info">→ %1$s · %2$s · %3$s   ✕</string>
+    <string name="route_info_straight">→ %1$s · ≈ %2$s (straight line)   ✕</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="distance_km">%1$.1f km</string>
+    <string name="duration_min">%1$d min</string>
+    <string name="duration_h_min">%1$d h %2$d min</string>
+
+    <string name="err_place_not_found">Couldn’t find “%1$s”.</string>
+    <string name="err_geocoder_missing">Place search isn’t available on this device.</string>
+    <string name="err_route_unavailable">Driving route isn’t available right now, showing a straight line instead.</string>
+    <string name="err_no_location">Can’t get your location yet. Make sure location is turned on.</string>
+    <string name="perm_needed">Location permission is needed to show where you are.</string>
+    <string name="dialog_perm_title">Location permission needed</string>
+    <string name="dialog_perm_msg">Allow location access in Settings so CarBot can show where you are.</string>
+    <string name="dialog_gps_title">Turn on location</string>
+    <string name="dialog_gps_msg">CarBot needs your device location to show your position on the map.</string>
+</resources>

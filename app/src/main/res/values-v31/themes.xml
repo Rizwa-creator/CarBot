@@ -1,0 +1,7 @@
+<resources>
+    <!-- Android 12+ system splash: dark bg, no icon, so only our own animation shows -->
+    <style name="Theme.CarBot.Splash" parent="Theme.CarBot.Dark">
+        <item name="android:windowSplashScreenBackground">@color/bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

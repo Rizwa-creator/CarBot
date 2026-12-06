@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cb_menu_label">MENU</string>
+    <string name="cb_menu_home">Home</string>
+    <string name="cb_menu_chat">Chat with AI</string>
+    <string name="cb_menu_vehicle">Vehicle info</string>
+    <string name="cb_menu_about">About CarBot</string>
+    <string name="cb_coming_soon">Coming soon</string>
+    <string name="cb_account_title">Your account</string>
+    <string name="cb_sign_out">Sign out</string>
+    <string name="cb_signout_title">Sign out of CarBot?</string>
+    <string name="cb_signout_msg">You\'ll need to sign in again to use your CarBot account.</string>
+    <string name="cb_btn_cancel">Cancel</string>
+    <string name="cb_cd_close">Close</string>
+    <string name="cb_vehicle_soon">Vehicle info is coming soon</string>
+    <string name="cb_about_msg">Version %1$s</string>
+
+    <string name="cb_search_where">Where to?</string>
+    <string name="cb_route_title">Enter your route</string>
+    <string name="cb_label_from">FROM</string>
+    <string name="cb_label_to">TO</string>
+    <string name="cb_hint_to">Search destination...</string>
+    <string name="cb_recent_label">RECENT SEARCHES</string>
+    <string name="cb_no_recent">No recent searches yet</string>
+
+    <string name="cb_v_bike">Bike</string>
+    <string name="cb_v_car">Car</string>
+    <string name="cb_v_rickshaw">Rickshaw</string>
+    <string name="cb_v_truck">Truck</string>
+    <string name="cb_v_van">Van</string>
+    <string name="cb_v_bus">Bus</string>
+    <string name="cb_v_sports_bike">Sports Bike</string>
+    <string name="cb_v_sports_car">Sports Car</string>
+
+    <string name="cb_appearance">Appearance</string>
+    <string name="cb_theme_light">Light</string>
+    <string name="cb_theme_dark">Dark</string>
+    <string name="cb_theme_auto">System default</string>
+</resources>

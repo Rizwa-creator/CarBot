@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- content: dashboard + full-screen layers on top -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/root"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/cb_bg"
+            android:orientation="vertical">
+
+            <!-- map area: the map reaches the top of the screen, controls float on it -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <com.google.android.gms.maps.MapView
+                    android:id="@+id/map"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+                <!-- top bar (no background) -->
+                <RelativeLayout
+                    android:id="@+id/topBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top"
+                    android:paddingStart="16dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="8dp">
+
+                    <ImageButton
+                        android:id="@+id/btnMenu"
+                        android:layout_width="44dp" android:layout_height="44dp"
+                        android:layout_alignParentStart="true"
+                        android:background="@drawable/cb_bg_glass"
+                        android:contentDescription="@string/cd_menu"
+                        android:src="@drawable/ic_menu" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content" android:layout_height="44dp"
+                        android:layout_centerHorizontal="true"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        tools:ignore="UseCompoundDrawables">
+
+                        <ImageView
+                            android:layout_width="32dp" android:layout_height="32dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_logo_full" />
+
+                        <TextView
+                            android:id="@+id/tvBrand"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:letterSpacing="-0.03"
+                            android:text="@string/brand_name"
+                            android:textColor="@color/grad_start"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <ImageButton
+                        android:id="@+id/btnProfile"
+                        android:layout_width="44dp" android:layout_height="44dp"
+                        android:layout_alignParentEnd="true"
+                        android:background="@drawable/bg_btn_circle_gradient"
+                        android:contentDescription="@string/cd_profile"
+                        android:src="@drawable/ic_person" />
+                </RelativeLayout>
+
+                <!-- route summary / camera alert chip -->
+                <TextView
+                    android:id="@+id/tvInfo"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|start"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginBottom="68dp"
+                    android:background="@drawable/bg_chip"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:maxWidth="300dp"
+                    android:paddingStart="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="8dp"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+
+                <!-- locate + Vehicle info -->
+                <LinearLayout
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|start"
+                    android:layout_margin="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/btnLocate"
+                        android:layout_width="44dp" android:layout_height="44dp"
+                        android:background="@drawable/cb_bg_float"
+                        android:contentDescription="@string/cd_my_location"
+                        android:elevation="4dp"
+                        android:src="@drawable/ic_my_location"
+                        app:tint="@color/cb_accent" />
+
+                    <LinearLayout
+                        android:id="@+id/btnVehicleInfo"
+                        android:layout_width="wrap_content" android:layout_height="44dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/cb_bg_pill"
+                        android:clickable="true"
+                        android:elevation="4dp"
+                        android:focusable="true"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="14dp"
+                        android:paddingEnd="18dp">
+
+                        <ImageView
+                            android:layout_width="20dp" android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/cb_ic_vehicle"
+                            app:tint="@color/cb_accent" />
+
+                        <TextView
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:text="@string/cb_vehicle_info_btn"
+                            android:textColor="@color/cb_on_float"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- bottom panel: vehicles, search bar, route preferences -->
+            <LinearLayout
+                android:id="@+id/bottomPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/cb_bg_panel"
+                android:elevation="12dp"
+                android:orientation="vertical"
+                android:paddingTop="16dp"
+                android:paddingBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="16dp">
+
+                    <TextView
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/cb_your_vehicle"
+                        android:textColor="@color/cb_text"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/cb_swipe_more"
+                        android:textColor="@color/cb_muted"
+                        android:textSize="13sp" />
+
+                    <ImageView
+                        android:layout_width="18dp" android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/cb_ic_chevron"
+                        app:tint="@color/cb_muted" />
+                </LinearLayout>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipToPadding="false"
+                    android:paddingStart="16dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="8dp"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:id="@+id/vehicleRow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal" />
+                </HorizontalScrollView>
+
+                <!-- Where to? -->
+                <LinearLayout
+                    android:id="@+id/searchBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/cb_bg_field"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <ImageView
+                        android:layout_width="22dp" android:layout_height="22dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_search"
+                        app:tint="@color/cb_accent" />
+
+                    <TextView
+                        android:id="@+id/tvSearchHint"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/cb_search_where"
+                        android:textColor="@color/cb_text"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:layout_width="20dp" android:layout_height="20dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/cb_ic_arrow_forward"
+                        app:tint="@color/cb_muted" />
+                </LinearLayout>
+
+                <!-- Add route preferences -->
+                <LinearLayout
+                    android:id="@+id/prefsCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/cb_bg_prefs_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="14dp">
+
+                    <ImageView
+                        android:layout_width="44dp" android:layout_height="44dp"
+                        android:background="@drawable/cb_bg_icon_accent"
+                        android:importantForAccessibility="no"
+                        android:padding="11dp"
+                        android:src="@drawable/cb_ic_add" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/tvPrefsCardTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cb_prefs_card_title"
+                            android:textColor="@color/cb_text"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvPrefsCardSub"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="@string/cb_prefs_card_sub_default"
+                            android:textColor="@color/cb_muted"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="20dp" android:layout_height="20dp"
+                        android:layout_marginStart="8dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/cb_ic_chevron"
+                        app:tint="@color/cb_accent" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- full-screen layers, each hidden until needed -->
+        <include layout="@layout/layer_search" />
+        <include layout="@layout/layer_routes" />
+        <include layout="@layout/layer_prefs" />
+    </FrameLayout>
+
+    <!-- side menu -->
+    <include layout="@layout/drawer_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#08090B</color>
+    <color name="input_bg">#14161A</color>
+    <color name="border">#2B2E34</color>
+    <color name="text_primary">#F6F6F7</color>
+    <color name="text_desc">#A2A5AE</color>
+    <color name="text_hint">#777C86</color>
+    <color name="accent">#FF6545</color>
+    <color name="grad_start">#FF5C16</color>
+    <color name="grad_mid">#FC4230</color>
+    <color name="grad_end">#F03352</color>
+    <color name="light_field">#F5F6F8</color>
+    <color name="light_border">#E6E8EC</color>
+    <color name="light_text">#101114</color>
+    <color name="light_label">#8A8F99</color>
+</resources>

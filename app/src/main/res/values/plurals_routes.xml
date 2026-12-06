@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="cb_potholes">
+        <item quantity="one">%d pothole</item>
+        <item quantity="other">%d potholes</item>
+    </plurals>
+    <plurals name="cb_areas">
+        <item quantity="one">%d reported area</item>
+        <item quantity="other">%d reported areas</item>
+    </plurals>
+    <plurals name="cb_cameras">
+        <item quantity="one">%d camera</item>
+        <item quantity="other">%d cameras</item>
+    </plurals>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- dashboard -->
+    <string name="cb_your_vehicle">Your vehicle</string>
+    <string name="cb_swipe_more">Swipe for more</string>
+    <string name="cb_vehicle_info_btn">Vehicle info</string>
+    <string name="cb_prefs_card_title">Add route preferences</string>
+    <string name="cb_prefs_card_title_set">Route preferences</string>
+    <string name="cb_prefs_card_sub_default">Shortest and alternative routes are provided by default.</string>
+
+    <!-- vehicle info popup -->
+    <string name="cb_vd_title">Vehicle info</string>
+    <string name="cb_vd_title_first">Select your vehicle</string>
+    <string name="cb_vd_sub">Pick your vehicle type, then search your brand or model.</string>
+    <string name="cb_vd_type">Vehicle type</string>
+    <string name="cb_vd_privacy">Your choice is stored only on this phone.</string>
+    <string name="cb_vd_save">Save</string>
+    <string name="cb_vd_save_continue">Save and continue</string>
+
+    <!-- route preferences -->
+    <string name="cb_prefs_title">Route preferences</string>
+    <string name="cb_prefs_heading">Your route. Your priorities.</string>
+    <string name="cb_prefs_sub">Shortest route and alternatives are included.</string>
+    <string name="cb_prefs_optional">OPTIONAL FEATURES</string>
+    <string name="cb_prefs_change_anytime">Change anytime</string>
+    <string name="cb_pref_potholes">Fewer potholes</string>
+    <string name="cb_pref_potholes_d">Prefer roads with fewer reported potholes.</string>
+    <string name="cb_pref_cameras">Traffic camera alerts</string>
+    <string name="cb_pref_cameras_d">Awareness alerts, not camera avoidance.</string>
+    <string name="cb_pref_danger">Avoid reported dangerous areas</string>
+    <string name="cb_pref_danger_d">Use reports to inform route suggestions.</string>
+    <string name="cb_on">On</string>
+    <string name="cb_off">Off</string>
+    <string name="cb_priority_label">ROUTING PRIORITY \u00b7 CHOOSE ONE</string>
+    <string name="cb_prio_standard">Standard shortest-distance</string>
+    <string name="cb_prio_standard_d">Shortest route first, with alternatives available.</string>
+    <string name="cb_prio_emergency">Emergency shortest route</string>
+    <string name="cb_prio_emergency_d">Prioritize the shortest available drivable route.</string>
+    <string name="cb_prio_note">May not be quickest. Road restrictions are not applied yet. Not a replacement for emergency services.</string>
+    <string name="cb_prefs_demo_title">Demo now. AI model planned for the future.</string>
+    <string name="cb_prefs_demo_body">Sample provider/user reports may be incomplete or unavailable. No hazard-free route guarantee.</string>
+    <string name="cb_apply_prefs">Apply preferences</string>
+    <string name="cb_use_default">Use default routes</string>
+
+    <!-- choose your route -->
+    <string name="cb_routes_title">Choose your route</string>
+    <string name="cb_matched">Matched to your preferences</string>
+    <string name="cb_heading_default">Shortest route and alternatives</string>
+    <string name="cb_heading_emergency">Emergency shortest route</string>
+    <string name="cb_change">Change</string>
+    <string name="cb_route_shortest">Shortest distance</string>
+    <string name="cb_route_recommended">Recommended</string>
+    <string name="cb_route_recommended_shortest">Recommended \u00b7 Shortest</string>
+    <string name="cb_route_alternative">Alternative</string>
+    <string name="cb_route_from_to">%1$s \u2192 %2$s</string>
+    <string name="cb_route_sub">%1$s \u00b7 Estimates</string>
+    <string name="cb_sample_tag">SAMPLE</string>
+    <string name="cb_dist_time">%1$s \u00b7 %2$s</string>
+    <string name="cb_extra_vs">%1$s / %2$s vs shortest %3$s</string>
+    <string name="cb_no_report_data">No report data yet</string>
+    <string name="cb_why_potholes">%1$s has fewer reported potholes than %2$s.</string>
+    <string name="cb_why_danger">%1$s has fewer reported dangerous areas than %2$s.</string>
+    <string name="cb_why_both">%1$s has fewer reported potholes and areas than %2$s.</string>
+    <string name="cb_why_same">No alternative matched your preferences better, so the shortest route is recommended.</string>
+    <string name="cb_why_emergency">Emergency mode: the shortest route is chosen and hazard preferences are ignored.</string>
+    <string name="cb_foot_sample">Sample reports, not live. Data may be incomplete. Zero reports does not mean no danger.</string>
+    <string name="cb_foot_none">No hazard reports are loaded yet, so routes are ranked by distance only. Zero reports does not mean no danger.</string>
+    <string name="cb_foot_real">Reports may be incomplete or outdated. Zero reports does not mean no danger.</string>
+    <string name="cb_foot_vehicle">Routes come from an online service that only knows cars: vehicle restrictions and traffic are not applied.</string>
+    <string name="cb_start_nav">Start navigation</string>
+    <string name="cb_nav_note">Route preview and camera alerts only \u00b7 no turn-by-turn yet</string>
+
+    <!-- states and errors -->
+    <string name="cb_finding_routes">Finding routes\u2026 the first search in a new area downloads its road map.</string>
+    <string name="cb_err_network">No internet connection, or the routing service cannot be reached. Please try again.</string>
+    <string name="cb_err_no_route">No drivable route found between these two places.</string>
+    <string name="cb_err_service">The routing service is busy or unavailable. Please try again in a moment.</string>
+    <string name="cb_err_bad_data">The routing service returned unexpected data.</string>
+    <string name="cb_alert_camera">Traffic camera ahead in about %1$d m. Please check your speed.</string>
+
+    <!-- vehicle search -->
+    <string name="cb_vd_search_label">BRAND OR MODEL</string>
+    <string name="cb_vd_search_hint">Type a brand or model, e.g. Honda, Suzuki</string>
+    <string name="cb_vd_no_match">No match in the list. Try another spelling, or tap the button below.</string>
+    <string name="cb_vd_not_listed">My vehicle isn\'t listed</string>
+    <string name="cb_vd_change">Change</string>
+    <string name="cb_vd_pick_first">Search and select your vehicle, or tap \"My vehicle isn\'t listed\".</string>
+    <string name="cb_vd_data_note">Vehicle list for Pakistan. Specifications are approximate.</string>
+
+    <!-- route engine -->
+    <string name="cb_via">via %1$s</string>
+    <string name="cb_fastest">Fastest</string>
+    <string name="cb_foot_engine">Computed on this phone with A* and Yen\'s algorithm from OpenStreetMap roads and typical Lahore traffic for this hour. Not live traffic.</string>
+    <string name="cb_err_unsupported">This trip is outside the area the app can route yet. Try a shorter trip inside Lahore.</string>
+</resources>

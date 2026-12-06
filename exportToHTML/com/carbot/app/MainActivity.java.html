@@ -1,0 +1,813 @@
+<html>
+<head>
+<title>MainActivity.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+.s4 { color: #2aacb8;}
+.s5 { color: #7a7e85;}
+.s6 { color: #5f826b; font-style: italic;}
+.s7 { color: #67a37c; font-style: italic;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+MainActivity.java</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">com</span><span class="s2">.</span><span class="s1">carbot</span><span class="s2">.</span><span class="s1">app</span><span class="s2">;</span>
+
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">Manifest</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">animation</span><span class="s2">.</span><span class="s1">Animator</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">animation</span><span class="s2">.</span><span class="s1">AnimatorListenerAdapter</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">animation</span><span class="s2">.</span><span class="s1">ValueAnimator</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">annotation</span><span class="s2">.</span><span class="s1">SuppressLint</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">app</span><span class="s2">.</span><span class="s1">Dialog</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">content</span><span class="s2">.</span><span class="s1">ActivityNotFoundException</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">content</span><span class="s2">.</span><span class="s1">Context</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">content</span><span class="s2">.</span><span class="s1">Intent</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">content</span><span class="s2">.</span><span class="s1">pm</span><span class="s2">.</span><span class="s1">PackageManager</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">graphics</span><span class="s2">.</span><span class="s1">Color</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">graphics</span><span class="s2">.</span><span class="s1">DashPathEffect</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">graphics</span><span class="s2">.</span><span class="s1">drawable</span><span class="s2">.</span><span class="s1">ColorDrawable</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">Address</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">Geocoder</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">Location</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">LocationManager</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">net</span><span class="s2">.</span><span class="s1">Uri</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">os</span><span class="s2">.</span><span class="s1">Bundle</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">os</span><span class="s2">.</span><span class="s1">CancellationSignal</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">provider</span><span class="s2">.</span><span class="s1">Settings</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">speech</span><span class="s2">.</span><span class="s1">RecognizerIntent</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">Log</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">Gravity</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">MotionEvent</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">View</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">ViewGroup</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">Window</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">animation</span><span class="s2">.</span><span class="s1">DecelerateInterpolator</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">inputmethod</span><span class="s2">.</span><span class="s1">EditorInfo</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">inputmethod</span><span class="s2">.</span><span class="s1">InputMethodManager</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">widget</span><span class="s2">.</span><span class="s1">EditText</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">widget</span><span class="s2">.</span><span class="s1">PopupWindow</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">widget</span><span class="s2">.</span><span class="s1">TextView</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">android</span><span class="s2">.</span><span class="s1">widget</span><span class="s2">.</span><span class="s1">Toast</span><span class="s2">;</span>
+
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">activity</span><span class="s2">.</span><span class="s1">OnBackPressedCallback</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">activity</span><span class="s2">.</span><span class="s1">result</span><span class="s2">.</span><span class="s1">ActivityResultLauncher</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">activity</span><span class="s2">.</span><span class="s1">result</span><span class="s2">.</span><span class="s1">contract</span><span class="s2">.</span><span class="s1">ActivityResultContracts</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">annotation</span><span class="s2">.</span><span class="s1">NonNull</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">annotation</span><span class="s2">.</span><span class="s1">Nullable</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">annotation</span><span class="s2">.</span><span class="s1">StringRes</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">appcompat</span><span class="s2">.</span><span class="s1">app</span><span class="s2">.</span><span class="s1">AlertDialog</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">appcompat</span><span class="s2">.</span><span class="s1">app</span><span class="s2">.</span><span class="s1">AppCompatActivity</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">core</span><span class="s2">.</span><span class="s1">app</span><span class="s2">.</span><span class="s1">ActivityCompat</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">core</span><span class="s2">.</span><span class="s1">content</span><span class="s2">.</span><span class="s1">ContextCompat</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">core</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">LocationManagerCompat</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">core</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">GravityCompat</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">core</span><span class="s2">.</span><span class="s1">view</span><span class="s2">.</span><span class="s1">WindowCompat</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">credentials</span><span class="s2">.</span><span class="s1">ClearCredentialStateRequest</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">credentials</span><span class="s2">.</span><span class="s1">CredentialManager</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">credentials</span><span class="s2">.</span><span class="s1">CredentialManagerCallback</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">credentials</span><span class="s2">.</span><span class="s1">exceptions</span><span class="s2">.</span><span class="s1">ClearCredentialException</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">androidx</span><span class="s2">.</span><span class="s1">drawerlayout</span><span class="s2">.</span><span class="s1">widget</span><span class="s2">.</span><span class="s1">DrawerLayout</span><span class="s2">;</span>
+
+<span class="s0">import </span><span class="s1">com</span><span class="s2">.</span><span class="s1">google</span><span class="s2">.</span><span class="s1">android</span><span class="s2">.</span><span class="s1">gms</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">FusedLocationProviderClient</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">com</span><span class="s2">.</span><span class="s1">google</span><span class="s2">.</span><span class="s1">android</span><span class="s2">.</span><span class="s1">gms</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">LocationServices</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">com</span><span class="s2">.</span><span class="s1">google</span><span class="s2">.</span><span class="s1">android</span><span class="s2">.</span><span class="s1">gms</span><span class="s2">.</span><span class="s1">location</span><span class="s2">.</span><span class="s1">Priority</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">com</span><span class="s2">.</span><span class="s1">google</span><span class="s2">.</span><span class="s1">android</span><span class="s2">.</span><span class="s1">gms</span><span class="s2">.</span><span class="s1">tasks</span><span class="s2">.</span><span class="s1">CancellationTokenSource</span><span class="s2">;</span>
+
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">json</span><span class="s2">.</span><span class="s1">JSONArray</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">json</span><span class="s2">.</span><span class="s1">JSONObject</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">config</span><span class="s2">.</span><span class="s1">Configuration</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">config</span><span class="s2">.</span><span class="s1">IConfigurationProvider</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">tileprovider</span><span class="s2">.</span><span class="s1">tilesource</span><span class="s2">.</span><span class="s1">TileSourceFactory</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">BoundingBox</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">GeoPoint</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">CustomZoomButtonsController</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">MapView</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">overlay</span><span class="s2">.</span><span class="s1">CopyrightOverlay</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">overlay</span><span class="s2">.</span><span class="s1">Marker</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">overlay</span><span class="s2">.</span><span class="s1">Overlay</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">overlay</span><span class="s2">.</span><span class="s1">Polyline</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">overlay</span><span class="s2">.</span><span class="s1">mylocation</span><span class="s2">.</span><span class="s1">GpsMyLocationProvider</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">org</span><span class="s2">.</span><span class="s1">osmdroid</span><span class="s2">.</span><span class="s1">views</span><span class="s2">.</span><span class="s1">overlay</span><span class="s2">.</span><span class="s1">mylocation</span><span class="s2">.</span><span class="s1">MyLocationNewOverlay</span><span class="s2">;</span>
+
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">io</span><span class="s2">.</span><span class="s1">BufferedReader</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">io</span><span class="s2">.</span><span class="s1">File</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">io</span><span class="s2">.</span><span class="s1">IOException</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">io</span><span class="s2">.</span><span class="s1">InputStreamReader</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">net</span><span class="s2">.</span><span class="s1">HttpURLConnection</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">net</span><span class="s2">.</span><span class="s1">URL</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">nio</span><span class="s2">.</span><span class="s1">charset</span><span class="s2">.</span><span class="s1">StandardCharsets</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">ArrayList</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">Arrays</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">List</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">Locale</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">concurrent</span><span class="s2">.</span><span class="s1">ExecutorService</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">concurrent</span><span class="s2">.</span><span class="s1">Executors</span><span class="s2">;</span>
+<span class="s0">import </span><span class="s1">java</span><span class="s2">.</span><span class="s1">util</span><span class="s2">.</span><span class="s1">function</span><span class="s2">.</span><span class="s1">Consumer</span><span class="s2">;</span>
+
+<span class="s0">public class </span><span class="s1">MainActivity </span><span class="s0">extends </span><span class="s1">AppCompatActivity </span><span class="s2">{</span>
+
+    <span class="s0">private static final </span><span class="s1">String TAG </span><span class="s2">= </span><span class="s3">&quot;CarBotMain&quot;</span><span class="s2">;</span>
+    <span class="s0">private static final </span><span class="s1">GeoPoint DEFAULT_CENTER </span><span class="s2">= </span><span class="s0">new </span><span class="s1">GeoPoint</span><span class="s2">(</span><span class="s4">30.3753</span><span class="s2">, </span><span class="s4">69.3451</span><span class="s2">); </span><span class="s5">// Pakistan overview</span>
+    <span class="s0">private static final double </span><span class="s1">SEARCH_BIAS_DEGREES </span><span class="s2">= </span><span class="s4">0.8</span><span class="s2">;                          </span><span class="s5">// ~90 km around the user</span>
+
+    <span class="s0">private </span><span class="s1">MapView map</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">DrawerLayout drawer</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">View sheetContent</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">ValueAnimator sheetAnim</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">MyLocationNewOverlay myLocation</span><span class="s2">;</span>
+    <span class="s0">private final </span><span class="s1">List</span><span class="s2">&lt;</span><span class="s1">Overlay</span><span class="s2">&gt; </span><span class="s1">routeOverlays </span><span class="s2">= </span><span class="s0">new </span><span class="s1">ArrayList</span><span class="s2">&lt;&gt;();</span>
+    <span class="s0">private </span><span class="s1">FusedLocationProviderClient fused</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">GeoPoint current</span><span class="s2">;                  </span><span class="s5">// last known device location</span>
+    <span class="s0">private </span><span class="s1">EditText etFrom</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">EditText etTo</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">EditText voiceTarget</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">TextView tvInfo</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">SessionManager session</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">OnBackPressedCallback clearRouteOnBack</span><span class="s2">;</span>
+    <span class="s0">private boolean </span><span class="s1">routeShown</span><span class="s2">;</span>
+    <span class="s0">private boolean </span><span class="s1">autoPermissionRequest</span><span class="s2">;    </span><span class="s5">// permission asked automatically at launch (not by a tap)</span>
+    <span class="s0">private int </span><span class="s1">searchSeq</span><span class="s2">;                     </span><span class="s5">// bumped on every search/clear: stale async results are ignored</span>
+
+    <span class="s0">private final </span><span class="s1">ExecutorService io </span><span class="s2">= </span><span class="s1">Executors</span><span class="s2">.</span><span class="s1">newSingleThreadExecutor</span><span class="s2">();</span>
+    <span class="s0">private </span><span class="s1">ActivityResultLauncher</span><span class="s2">&lt;</span><span class="s1">String</span><span class="s2">[]&gt; </span><span class="s1">permLauncher</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">ActivityResultLauncher</span><span class="s2">&lt;</span><span class="s1">Intent</span><span class="s2">&gt; </span><span class="s1">speechLauncher</span><span class="s2">;</span>
+
+    <span class="s0">private </span><span class="s1">record Route</span><span class="s2">(</span><span class="s1">List</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">points</span><span class="s2">, </span><span class="s0">int </span><span class="s1">meters</span><span class="s2">, </span><span class="s0">int </span><span class="s1">seconds</span><span class="s2">) {}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ lifecycle</span>
+
+    <span class="s1">@Override</span>
+    <span class="s0">protected void </span><span class="s1">onCreate</span><span class="s2">(</span><span class="s1">Bundle savedInstanceState</span><span class="s2">) {</span>
+        <span class="s0">super</span><span class="s2">.</span><span class="s1">onCreate</span><span class="s2">(</span><span class="s1">savedInstanceState</span><span class="s2">);</span>
+        <span class="s1">session </span><span class="s2">= </span><span class="s0">new </span><span class="s1">SessionManager</span><span class="s2">(</span><span class="s0">this</span><span class="s2">);</span>
+        <span class="s0">if </span><span class="s2">(!</span><span class="s1">session</span><span class="s2">.</span><span class="s1">isLoggedIn</span><span class="s2">()) {</span>
+            <span class="s1">openLogin</span><span class="s2">();</span>
+            <span class="s0">return</span><span class="s2">;</span>
+        <span class="s2">}</span>
+        <span class="s1">WindowCompat</span><span class="s2">.</span><span class="s1">setDecorFitsSystemWindows</span><span class="s2">(</span><span class="s1">getWindow</span><span class="s2">(), </span><span class="s0">false</span><span class="s2">);</span>
+
+        <span class="s5">// osmdroid must be configured before the MapView is inflated.</span>
+        <span class="s1">IConfigurationProvider cfg </span><span class="s2">= </span><span class="s1">Configuration</span><span class="s2">.</span><span class="s1">getInstance</span><span class="s2">();</span>
+        <span class="s1">cfg</span><span class="s2">.</span><span class="s1">load</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">getSharedPreferences</span><span class="s2">(</span><span class="s3">&quot;osmdroid&quot;</span><span class="s2">, </span><span class="s1">MODE_PRIVATE</span><span class="s2">));</span>
+        <span class="s1">cfg</span><span class="s2">.</span><span class="s1">setUserAgentValue</span><span class="s2">(</span><span class="s1">getPackageName</span><span class="s2">());</span>
+        <span class="s1">cfg</span><span class="s2">.</span><span class="s1">setOsmdroidBasePath</span><span class="s2">(</span><span class="s0">new </span><span class="s1">File</span><span class="s2">(</span><span class="s1">getCacheDir</span><span class="s2">(), </span><span class="s3">&quot;osmdroid&quot;</span><span class="s2">));</span>
+        <span class="s1">cfg</span><span class="s2">.</span><span class="s1">setOsmdroidTileCache</span><span class="s2">(</span><span class="s0">new </span><span class="s1">File</span><span class="s2">(</span><span class="s1">getCacheDir</span><span class="s2">(), </span><span class="s3">&quot;osmdroid/tiles&quot;</span><span class="s2">));</span>
+
+        <span class="s1">setContentView</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">layout</span><span class="s2">.</span><span class="s1">activity_main</span><span class="s2">);</span>
+        <span class="s1">UiUtils</span><span class="s2">.</span><span class="s1">applyInsets</span><span class="s2">(</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">root</span><span class="s2">));</span>
+        <span class="s1">UiUtils</span><span class="s2">.</span><span class="s1">gradientText</span><span class="s2">(</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">tvBrand</span><span class="s2">));</span>
+
+        <span class="s1">fused </span><span class="s2">= </span><span class="s1">LocationServices</span><span class="s2">.</span><span class="s1">getFusedLocationProviderClient</span><span class="s2">(</span><span class="s0">this</span><span class="s2">);</span>
+        <span class="s1">etFrom </span><span class="s2">= </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">etFrom</span><span class="s2">);</span>
+        <span class="s1">etTo </span><span class="s2">= </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">etTo</span><span class="s2">);</span>
+        <span class="s1">tvInfo </span><span class="s2">= </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">tvInfo</span><span class="s2">);</span>
+
+        <span class="s1">permLauncher </span><span class="s2">= </span><span class="s1">registerForActivityResult</span><span class="s2">(</span>
+                <span class="s0">new </span><span class="s1">ActivityResultContracts</span><span class="s2">.</span><span class="s1">RequestMultiplePermissions</span><span class="s2">(),</span>
+                <span class="s1">result -&gt; onPermissionResult</span><span class="s2">());</span>
+        <span class="s1">speechLauncher </span><span class="s2">= </span><span class="s1">registerForActivityResult</span><span class="s2">(</span>
+                <span class="s0">new </span><span class="s1">ActivityResultContracts</span><span class="s2">.</span><span class="s1">StartActivityForResult</span><span class="s2">(),</span>
+                <span class="s1">result -&gt; onSpeechResult</span><span class="s2">(</span><span class="s1">result</span><span class="s2">.</span><span class="s1">getResultCode</span><span class="s2">(), </span><span class="s1">result</span><span class="s2">.</span><span class="s1">getData</span><span class="s2">()));</span>
+
+        <span class="s1">clearRouteOnBack </span><span class="s2">= </span><span class="s0">new </span><span class="s1">OnBackPressedCallback</span><span class="s2">(</span><span class="s0">false</span><span class="s2">) {</span>
+            <span class="s1">@Override</span>
+            <span class="s0">public void </span><span class="s1">handleOnBackPressed</span><span class="s2">() { </span><span class="s1">clearRoute</span><span class="s2">(); }</span>
+        <span class="s2">};</span>
+        <span class="s1">getOnBackPressedDispatcher</span><span class="s2">().</span><span class="s1">addCallback</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">clearRouteOnBack</span><span class="s2">);</span>
+
+        <span class="s1">initMap</span><span class="s2">();</span>
+
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnLocate</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; fetchLocation</span><span class="s2">());</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnMicFrom</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; startVoice</span><span class="s2">(</span><span class="s1">etFrom</span><span class="s2">));</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnMicTo</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; startVoice</span><span class="s2">(</span><span class="s1">etTo</span><span class="s2">));</span>
+        <span class="s1">setupMenus</span><span class="s2">();</span>
+        <span class="s1">setupSheet</span><span class="s2">();</span>
+        <span class="s1">tvInfo</span><span class="s2">.</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{ </span><span class="s0">if </span><span class="s2">(</span><span class="s1">routeShown</span><span class="s2">) </span><span class="s1">clearRoute</span><span class="s2">(); });</span>
+
+        <span class="s1">etTo</span><span class="s2">.</span><span class="s1">setOnEditorActionListener</span><span class="s2">((</span><span class="s1">v</span><span class="s2">, </span><span class="s1">action</span><span class="s2">, </span><span class="s1">event</span><span class="s2">) </span><span class="s1">-&gt; </span><span class="s2">{</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">action </span><span class="s2">== </span><span class="s1">EditorInfo</span><span class="s2">.</span><span class="s1">IME_ACTION_SEARCH</span><span class="s2">) {</span>
+                <span class="s1">onSearch</span><span class="s2">();</span>
+                <span class="s0">return true</span><span class="s2">;</span>
+            <span class="s2">}</span>
+            <span class="s0">return false</span><span class="s2">;</span>
+        <span class="s2">});</span>
+        <span class="s1">etFrom</span><span class="s2">.</span><span class="s1">setOnFocusChangeListener</span><span class="s2">((</span><span class="s1">v</span><span class="s2">, </span><span class="s1">hasFocus</span><span class="s2">) </span><span class="s1">-&gt; </span><span class="s2">{ </span><span class="s0">if </span><span class="s2">(</span><span class="s1">hasFocus</span><span class="s2">) </span><span class="s1">etFrom</span><span class="s2">.</span><span class="s1">selectAll</span><span class="s2">(); });</span>
+
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">hasLocationPermission</span><span class="s2">()) {</span>
+            <span class="s1">enableLocation</span><span class="s2">();</span>
+        <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+            <span class="s1">autoPermissionRequest </span><span class="s2">= </span><span class="s0">true</span><span class="s2">;</span>
+            <span class="s1">askPermission</span><span class="s2">();</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+
+    <span class="s1">@Override</span>
+    <span class="s0">protected void </span><span class="s1">onResume</span><span class="s2">() {</span>
+        <span class="s0">super</span><span class="s2">.</span><span class="s1">onResume</span><span class="s2">();</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">== </span><span class="s0">null</span><span class="s2">) </span><span class="s0">return</span><span class="s2">;</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">onResume</span><span class="s2">();</span>
+        <span class="s5">// The user may have come back from Settings after allowing location / turning GPS on.</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">hasLocationPermission</span><span class="s2">()) {</span>
+            <span class="s1">showMyLocation</span><span class="s2">();</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">current </span><span class="s2">== </span><span class="s0">null </span><span class="s2">&amp;&amp; </span><span class="s1">isLocationOn</span><span class="s2">()) </span><span class="s1">fetchLocation</span><span class="s2">();</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+
+    <span class="s1">@Override</span>
+    <span class="s0">protected void </span><span class="s1">onPause</span><span class="s2">() {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">myLocation </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">myLocation</span><span class="s2">.</span><span class="s1">disableMyLocation</span><span class="s2">();</span>
+            <span class="s1">map</span><span class="s2">.</span><span class="s1">onPause</span><span class="s2">();</span>
+        <span class="s2">}</span>
+        <span class="s0">super</span><span class="s2">.</span><span class="s1">onPause</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s1">@Override</span>
+    <span class="s0">protected void </span><span class="s1">onDestroy</span><span class="s2">() {</span>
+        <span class="s1">io</span><span class="s2">.</span><span class="s1">shutdownNow</span><span class="s2">();</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">map</span><span class="s2">.</span><span class="s1">onDetach</span><span class="s2">();</span>
+        <span class="s0">super</span><span class="s2">.</span><span class="s1">onDestroy</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ map + location</span>
+
+    <span class="s0">private void </span><span class="s1">initMap</span><span class="s2">() {</span>
+        <span class="s1">map </span><span class="s2">= </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">map</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">setTileSource</span><span class="s2">(</span><span class="s1">TileSourceFactory</span><span class="s2">.</span><span class="s1">MAPNIK</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">setMultiTouchControls</span><span class="s2">(</span><span class="s0">true</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">setMinZoomLevel</span><span class="s2">(</span><span class="s4">4.0</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">setMaxZoomLevel</span><span class="s2">(</span><span class="s4">19.0</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">getZoomController</span><span class="s2">().</span><span class="s1">setVisibility</span><span class="s2">(</span><span class="s1">CustomZoomButtonsController</span><span class="s2">.</span><span class="s1">Visibility</span><span class="s2">.</span><span class="s1">NEVER</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">getOverlays</span><span class="s2">().</span><span class="s1">add</span><span class="s2">(</span><span class="s0">new </span><span class="s1">CopyrightOverlay</span><span class="s2">(</span><span class="s0">this</span><span class="s2">));     </span><span class="s5">// OpenStreetMap attribution</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">getController</span><span class="s2">().</span><span class="s1">setZoom</span><span class="s2">(</span><span class="s4">5.0</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">getController</span><span class="s2">().</span><span class="s1">setCenter</span><span class="s2">(</span><span class="s1">DEFAULT_CENTER</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private boolean </span><span class="s1">hasLocationPermission</span><span class="s2">() {</span>
+        <span class="s0">return </span><span class="s1">ContextCompat</span><span class="s2">.</span><span class="s1">checkSelfPermission</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">Manifest</span><span class="s2">.</span><span class="s1">permission</span><span class="s2">.</span><span class="s1">ACCESS_FINE_LOCATION</span><span class="s2">)</span>
+                <span class="s2">== </span><span class="s1">PackageManager</span><span class="s2">.</span><span class="s1">PERMISSION_GRANTED</span>
+                <span class="s2">|| </span><span class="s1">ContextCompat</span><span class="s2">.</span><span class="s1">checkSelfPermission</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">Manifest</span><span class="s2">.</span><span class="s1">permission</span><span class="s2">.</span><span class="s1">ACCESS_COARSE_LOCATION</span><span class="s2">)</span>
+                <span class="s2">== </span><span class="s1">PackageManager</span><span class="s2">.</span><span class="s1">PERMISSION_GRANTED</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">askPermission</span><span class="s2">() {</span>
+        <span class="s1">permLauncher</span><span class="s2">.</span><span class="s1">launch</span><span class="s2">(</span><span class="s0">new </span><span class="s1">String</span><span class="s2">[]{</span>
+                <span class="s1">Manifest</span><span class="s2">.</span><span class="s1">permission</span><span class="s2">.</span><span class="s1">ACCESS_FINE_LOCATION</span><span class="s2">,</span>
+                <span class="s1">Manifest</span><span class="s2">.</span><span class="s1">permission</span><span class="s2">.</span><span class="s1">ACCESS_COARSE_LOCATION</span><span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">onPermissionResult</span><span class="s2">() {</span>
+        <span class="s0">boolean </span><span class="s1">auto </span><span class="s2">= </span><span class="s1">autoPermissionRequest</span><span class="s2">;</span>
+        <span class="s1">autoPermissionRequest </span><span class="s2">= </span><span class="s0">false</span><span class="s2">;</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">hasLocationPermission</span><span class="s2">()) {</span>
+            <span class="s1">enableLocation</span><span class="s2">();</span>
+        <span class="s2">} </span><span class="s0">else if </span><span class="s2">(!</span><span class="s1">auto</span><span class="s2">) {</span>
+            <span class="s0">if </span><span class="s2">(!</span><span class="s1">ActivityCompat</span><span class="s2">.</span><span class="s1">shouldShowRequestPermissionRationale</span><span class="s2">(</span>
+                    <span class="s0">this</span><span class="s2">, </span><span class="s1">Manifest</span><span class="s2">.</span><span class="s1">permission</span><span class="s2">.</span><span class="s1">ACCESS_FINE_LOCATION</span><span class="s2">)) {</span>
+                <span class="s5">// &quot;Don't ask again&quot;: only the Settings screen can grant it now.</span>
+                <span class="s1">showSettingsDialog</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">dialog_perm_title</span><span class="s2">, </span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">dialog_perm_msg</span><span class="s2">,</span>
+                        <span class="s1">Settings</span><span class="s2">.</span><span class="s1">ACTION_APPLICATION_DETAILS_SETTINGS</span><span class="s2">);</span>
+            <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+                <span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">perm_needed</span><span class="s2">);</span>
+            <span class="s2">}</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private boolean </span><span class="s1">isLocationOn</span><span class="s2">() {</span>
+        <span class="s1">LocationManager lm </span><span class="s2">= (</span><span class="s1">LocationManager</span><span class="s2">) </span><span class="s1">getSystemService</span><span class="s2">(</span><span class="s1">Context</span><span class="s2">.</span><span class="s1">LOCATION_SERVICE</span><span class="s2">);</span>
+        <span class="s0">return </span><span class="s1">lm </span><span class="s2">!= </span><span class="s0">null </span><span class="s2">&amp;&amp; </span><span class="s1">LocationManagerCompat</span><span class="s2">.</span><span class="s1">isLocationEnabled</span><span class="s2">(</span><span class="s1">lm</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">enableLocation</span><span class="s2">() {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">== </span><span class="s0">null </span><span class="s2">|| !</span><span class="s1">hasLocationPermission</span><span class="s2">()) </span><span class="s0">return</span><span class="s2">;</span>
+        <span class="s1">showMyLocation</span><span class="s2">();</span>
+        <span class="s1">fetchLocation</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** Blue &quot;you are here&quot; dot on the map. */</span>
+    <span class="s0">private void </span><span class="s1">showMyLocation</span><span class="s2">() {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">myLocation </span><span class="s2">== </span><span class="s0">null</span><span class="s2">) {</span>
+            <span class="s1">myLocation </span><span class="s2">= </span><span class="s0">new </span><span class="s1">MyLocationNewOverlay</span><span class="s2">(</span><span class="s0">new </span><span class="s1">GpsMyLocationProvider</span><span class="s2">(</span><span class="s0">this</span><span class="s2">), </span><span class="s1">map</span><span class="s2">);</span>
+            <span class="s1">map</span><span class="s2">.</span><span class="s1">getOverlays</span><span class="s2">().</span><span class="s1">add</span><span class="s2">(</span><span class="s1">myLocation</span><span class="s2">);</span>
+        <span class="s2">}</span>
+        <span class="s1">myLocation</span><span class="s2">.</span><span class="s1">enableMyLocation</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">fetchLocation</span><span class="s2">() {</span>
+        <span class="s1">withLocation</span><span class="s2">(</span><span class="s1">gp -&gt; </span><span class="s2">{</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">== </span><span class="s0">null</span><span class="s2">) </span><span class="s0">return</span><span class="s2">;</span>
+            <span class="s1">map</span><span class="s2">.</span><span class="s1">getController</span><span class="s2">().</span><span class="s1">setZoom</span><span class="s2">(</span><span class="s4">15.0</span><span class="s2">);</span>
+            <span class="s1">map</span><span class="s2">.</span><span class="s1">getController</span><span class="s2">().</span><span class="s1">animateTo</span><span class="s2">(</span><span class="s1">gp</span><span class="s2">);</span>
+        <span class="s2">}, </span><span class="s0">null</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** Gets a fresh device location (falls back to the last one) or explains what is missing. */</span>
+    <span class="s1">@SuppressLint</span><span class="s2">(</span><span class="s3">&quot;MissingPermission&quot;</span><span class="s2">)</span>
+    <span class="s0">private void </span><span class="s1">withLocation</span><span class="s2">(</span><span class="s1">Consumer</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">ok</span><span class="s2">, </span><span class="s1">@Nullable Runnable fail</span><span class="s2">) {</span>
+        <span class="s0">if </span><span class="s2">(!</span><span class="s1">hasLocationPermission</span><span class="s2">()) {</span>
+            <span class="s1">askPermission</span><span class="s2">();</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">fail </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">fail</span><span class="s2">.</span><span class="s1">run</span><span class="s2">();</span>
+            <span class="s0">return</span><span class="s2">;</span>
+        <span class="s2">}</span>
+        <span class="s0">if </span><span class="s2">(!</span><span class="s1">isLocationOn</span><span class="s2">()) {</span>
+            <span class="s1">showSettingsDialog</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">dialog_gps_title</span><span class="s2">, </span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">dialog_gps_msg</span><span class="s2">,</span>
+                    <span class="s1">Settings</span><span class="s2">.</span><span class="s1">ACTION_LOCATION_SOURCE_SETTINGS</span><span class="s2">);</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">fail </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">fail</span><span class="s2">.</span><span class="s1">run</span><span class="s2">();</span>
+            <span class="s0">return</span><span class="s2">;</span>
+        <span class="s2">}</span>
+        <span class="s0">boolean </span><span class="s1">fine </span><span class="s2">= </span><span class="s1">ContextCompat</span><span class="s2">.</span><span class="s1">checkSelfPermission</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">Manifest</span><span class="s2">.</span><span class="s1">permission</span><span class="s2">.</span><span class="s1">ACCESS_FINE_LOCATION</span><span class="s2">)</span>
+                <span class="s2">== </span><span class="s1">PackageManager</span><span class="s2">.</span><span class="s1">PERMISSION_GRANTED</span><span class="s2">;</span>
+        <span class="s0">int </span><span class="s1">priority </span><span class="s2">= </span><span class="s1">fine </span><span class="s2">? </span><span class="s1">Priority</span><span class="s2">.</span><span class="s1">PRIORITY_HIGH_ACCURACY </span><span class="s2">: </span><span class="s1">Priority</span><span class="s2">.</span><span class="s1">PRIORITY_BALANCED_POWER_ACCURACY</span><span class="s2">;</span>
+        <span class="s1">fused</span><span class="s2">.</span><span class="s1">getCurrentLocation</span><span class="s2">(</span><span class="s1">priority</span><span class="s2">, </span><span class="s0">new </span><span class="s1">CancellationTokenSource</span><span class="s2">().</span><span class="s1">getToken</span><span class="s2">())</span>
+                <span class="s2">.</span><span class="s1">addOnSuccessListener</span><span class="s2">(</span><span class="s1">loc -&gt; </span><span class="s2">{</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">isFinishing</span><span class="s2">() || </span><span class="s1">isDestroyed</span><span class="s2">()) </span><span class="s0">return</span><span class="s2">;</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">loc </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">current </span><span class="s2">= </span><span class="s0">new </span><span class="s1">GeoPoint</span><span class="s2">(</span><span class="s1">loc</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">(), </span><span class="s1">loc</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">());</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">current </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+                        <span class="s1">ok</span><span class="s2">.</span><span class="s1">accept</span><span class="s2">(</span><span class="s1">current</span><span class="s2">);</span>
+                    <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+                        <span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">err_no_location</span><span class="s2">);</span>
+                        <span class="s0">if </span><span class="s2">(</span><span class="s1">fail </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">fail</span><span class="s2">.</span><span class="s1">run</span><span class="s2">();</span>
+                    <span class="s2">}</span>
+                <span class="s2">})</span>
+                <span class="s2">.</span><span class="s1">addOnFailureListener</span><span class="s2">(</span><span class="s1">e -&gt; </span><span class="s2">{</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">isFinishing</span><span class="s2">() || </span><span class="s1">isDestroyed</span><span class="s2">()) </span><span class="s0">return</span><span class="s2">;</span>
+                    <span class="s1">Log</span><span class="s2">.</span><span class="s1">w</span><span class="s2">(</span><span class="s1">TAG</span><span class="s2">, </span><span class="s3">&quot;Location request failed&quot;</span><span class="s2">, </span><span class="s1">e</span><span class="s2">);</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">current </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+                        <span class="s1">ok</span><span class="s2">.</span><span class="s1">accept</span><span class="s2">(</span><span class="s1">current</span><span class="s2">);</span>
+                    <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+                        <span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">err_no_location</span><span class="s2">);</span>
+                        <span class="s0">if </span><span class="s2">(</span><span class="s1">fail </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">fail</span><span class="s2">.</span><span class="s1">run</span><span class="s2">();</span>
+                    <span class="s2">}</span>
+                <span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ search + route</span>
+
+    <span class="s0">private void </span><span class="s1">onSearch</span><span class="s2">() {</span>
+        <span class="s1">String to </span><span class="s2">= </span><span class="s1">etTo</span><span class="s2">.</span><span class="s1">getText</span><span class="s2">().</span><span class="s1">toString</span><span class="s2">().</span><span class="s1">trim</span><span class="s2">();</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">to</span><span class="s2">.</span><span class="s1">isEmpty</span><span class="s2">()) {</span>
+            <span class="s1">etTo</span><span class="s2">.</span><span class="s1">requestFocus</span><span class="s2">();</span>
+            <span class="s0">return</span><span class="s2">;</span>
+        <span class="s2">}</span>
+        <span class="s1">hideKeyboard</span><span class="s2">();</span>
+        <span class="s0">final int </span><span class="s1">seq </span><span class="s2">= ++</span><span class="s1">searchSeq</span><span class="s2">;</span>
+        <span class="s1">clearMapOverlays</span><span class="s2">();</span>
+        <span class="s1">showInfo</span><span class="s2">(</span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">finding_route</span><span class="s2">));</span>
+
+        <span class="s1">String from </span><span class="s2">= </span><span class="s1">etFrom</span><span class="s2">.</span><span class="s1">getText</span><span class="s2">().</span><span class="s1">toString</span><span class="s2">().</span><span class="s1">trim</span><span class="s2">();</span>
+        <span class="s1">resolveOrigin</span><span class="s2">(</span><span class="s1">from</span><span class="s2">, </span><span class="s1">seq</span><span class="s2">, </span><span class="s1">origin -&gt;</span>
+                <span class="s1">geocode</span><span class="s2">(</span><span class="s1">to</span><span class="s2">, </span><span class="s1">origin</span><span class="s2">, </span><span class="s1">seq</span><span class="s2">, </span><span class="s1">dest -&gt; requestRoute</span><span class="s2">(</span><span class="s1">origin</span><span class="s2">, </span><span class="s1">dest</span><span class="s2">, </span><span class="s1">to</span><span class="s2">, </span><span class="s1">seq</span><span class="s2">)));</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">resolveOrigin</span><span class="s2">(</span><span class="s1">String text</span><span class="s2">, </span><span class="s0">int </span><span class="s1">seq</span><span class="s2">, </span><span class="s1">Consumer</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">ok</span><span class="s2">) {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">text</span><span class="s2">.</span><span class="s1">isEmpty</span><span class="s2">() || </span><span class="s1">text</span><span class="s2">.</span><span class="s1">equalsIgnoreCase</span><span class="s2">(</span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">current_location</span><span class="s2">))) {</span>
+            <span class="s1">withLocation</span><span class="s2">(</span>
+                    <span class="s1">gp -&gt; </span><span class="s2">{ </span><span class="s0">if </span><span class="s2">(!</span><span class="s1">stale</span><span class="s2">(</span><span class="s1">seq</span><span class="s2">)) </span><span class="s1">ok</span><span class="s2">.</span><span class="s1">accept</span><span class="s2">(</span><span class="s1">gp</span><span class="s2">); },</span>
+                    <span class="s2">() </span><span class="s1">-&gt; </span><span class="s2">{ </span><span class="s0">if </span><span class="s2">(!</span><span class="s1">stale</span><span class="s2">(</span><span class="s1">seq</span><span class="s2">)) </span><span class="s1">hideInfo</span><span class="s2">(); });</span>
+        <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+            <span class="s1">geocode</span><span class="s2">(</span><span class="s1">text</span><span class="s2">, </span><span class="s1">current</span><span class="s2">, </span><span class="s1">seq</span><span class="s2">, </span><span class="s1">ok</span><span class="s2">);</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** Place name -&gt; coordinates (Android Geocoder), preferring results near {</span><span class="s7">@code </span><span class="s6">bias}. */</span>
+    <span class="s1">@SuppressWarnings</span><span class="s2">(</span><span class="s3">&quot;deprecation&quot;</span><span class="s2">)</span>
+    <span class="s0">private void </span><span class="s1">geocode</span><span class="s2">(</span><span class="s1">String query</span><span class="s2">, </span><span class="s1">@Nullable GeoPoint bias</span><span class="s2">, </span><span class="s0">int </span><span class="s1">seq</span><span class="s2">, </span><span class="s1">Consumer</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">ok</span><span class="s2">) {</span>
+        <span class="s1">io</span><span class="s2">.</span><span class="s1">execute</span><span class="s2">(() </span><span class="s1">-&gt; </span><span class="s2">{</span>
+            <span class="s0">final boolean </span><span class="s1">unavailable </span><span class="s2">= !</span><span class="s1">Geocoder</span><span class="s2">.</span><span class="s1">isPresent</span><span class="s2">();</span>
+            <span class="s1">GeoPoint found</span><span class="s2">;</span>
+            <span class="s0">if </span><span class="s2">(!</span><span class="s1">unavailable</span><span class="s2">) {</span>
+                <span class="s0">try </span><span class="s2">{</span>
+                    <span class="s1">Geocoder g </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Geocoder</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">Locale</span><span class="s2">.</span><span class="s1">getDefault</span><span class="s2">());</span>
+                    <span class="s1">List</span><span class="s2">&lt;</span><span class="s1">Address</span><span class="s2">&gt; </span><span class="s1">list </span><span class="s2">= </span><span class="s0">null</span><span class="s2">;</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">bias </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+                        <span class="s1">list </span><span class="s2">= </span><span class="s1">g</span><span class="s2">.</span><span class="s1">getFromLocationName</span><span class="s2">(</span><span class="s1">query</span><span class="s2">, </span><span class="s4">1</span><span class="s2">,</span>
+                                <span class="s1">bias</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">() - </span><span class="s1">SEARCH_BIAS_DEGREES</span><span class="s2">, </span><span class="s1">bias</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">() - </span><span class="s1">SEARCH_BIAS_DEGREES</span><span class="s2">,</span>
+                                <span class="s1">bias</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">() + </span><span class="s1">SEARCH_BIAS_DEGREES</span><span class="s2">, </span><span class="s1">bias</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">() + </span><span class="s1">SEARCH_BIAS_DEGREES</span><span class="s2">);</span>
+                    <span class="s2">}</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">list </span><span class="s2">== </span><span class="s0">null </span><span class="s2">|| </span><span class="s1">list</span><span class="s2">.</span><span class="s1">isEmpty</span><span class="s2">()) </span><span class="s1">list </span><span class="s2">= </span><span class="s1">g</span><span class="s2">.</span><span class="s1">getFromLocationName</span><span class="s2">(</span><span class="s1">query</span><span class="s2">, </span><span class="s4">1</span><span class="s2">);</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">list </span><span class="s2">!= </span><span class="s0">null </span><span class="s2">&amp;&amp; !</span><span class="s1">list</span><span class="s2">.</span><span class="s1">isEmpty</span><span class="s2">()) {</span>
+                        <span class="s1">Address address </span><span class="s2">= </span><span class="s1">list</span><span class="s2">.</span><span class="s1">get</span><span class="s2">(</span><span class="s4">0</span><span class="s2">);</span>
+                        <span class="s1">found </span><span class="s2">= </span><span class="s0">new </span><span class="s1">GeoPoint</span><span class="s2">(</span><span class="s1">address</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">(), </span><span class="s1">address</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">());</span>
+                    <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+                        <span class="s1">found </span><span class="s2">= </span><span class="s0">null</span><span class="s2">;</span>
+                    <span class="s2">}</span>
+                <span class="s2">} </span><span class="s0">catch </span><span class="s2">(</span><span class="s1">IOException e</span><span class="s2">) {</span>
+                    <span class="s1">Log</span><span class="s2">.</span><span class="s1">w</span><span class="s2">(</span><span class="s1">TAG</span><span class="s2">, </span><span class="s3">&quot;Geocoder failed&quot;</span><span class="s2">, </span><span class="s1">e</span><span class="s2">);</span>
+                    <span class="s1">found </span><span class="s2">= </span><span class="s0">null</span><span class="s2">;</span>
+                <span class="s2">}</span>
+            <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+                <span class="s1">found </span><span class="s2">= </span><span class="s0">null</span><span class="s2">;</span>
+            <span class="s2">}</span>
+            <span class="s0">final </span><span class="s1">GeoPoint finalResult </span><span class="s2">= </span><span class="s1">found</span><span class="s2">;</span>
+            <span class="s1">runOnUiThread</span><span class="s2">(() </span><span class="s1">-&gt; </span><span class="s2">{</span>
+                <span class="s0">if </span><span class="s2">(</span><span class="s1">stale</span><span class="s2">(</span><span class="s1">seq</span><span class="s2">)) </span><span class="s0">return</span><span class="s2">;</span>
+                <span class="s0">if </span><span class="s2">(</span><span class="s1">finalResult </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+                    <span class="s1">ok</span><span class="s2">.</span><span class="s1">accept</span><span class="s2">(</span><span class="s1">finalResult</span><span class="s2">);</span>
+                <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+                    <span class="s1">hideInfo</span><span class="s2">();</span>
+                    <span class="s0">if </span><span class="s2">(</span><span class="s1">unavailable</span><span class="s2">) </span><span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">err_geocoder_missing</span><span class="s2">);</span>
+                    <span class="s0">else </span><span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">err_place_not_found</span><span class="s2">, </span><span class="s1">query</span><span class="s2">);</span>
+                <span class="s2">}</span>
+            <span class="s2">});</span>
+        <span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">requestRoute</span><span class="s2">(</span><span class="s1">GeoPoint from</span><span class="s2">, </span><span class="s1">GeoPoint to</span><span class="s2">, </span><span class="s1">String toName</span><span class="s2">, </span><span class="s0">int </span><span class="s1">seq</span><span class="s2">) {</span>
+        <span class="s1">io</span><span class="s2">.</span><span class="s1">execute</span><span class="s2">(() </span><span class="s1">-&gt; </span><span class="s2">{</span>
+            <span class="s1">Route route </span><span class="s2">= </span><span class="s0">null</span><span class="s2">;</span>
+            <span class="s0">try </span><span class="s2">{</span>
+                <span class="s1">route </span><span class="s2">= </span><span class="s1">fetchRoute</span><span class="s2">(</span><span class="s1">from</span><span class="s2">, </span><span class="s1">to</span><span class="s2">);</span>
+            <span class="s2">} </span><span class="s0">catch </span><span class="s2">(</span><span class="s1">Exception e</span><span class="s2">) {</span>
+                <span class="s1">Log</span><span class="s2">.</span><span class="s1">w</span><span class="s2">(</span><span class="s1">TAG</span><span class="s2">, </span><span class="s3">&quot;Route request failed, falling back to a straight line&quot;</span><span class="s2">, </span><span class="s1">e</span><span class="s2">);</span>
+            <span class="s2">}</span>
+            <span class="s0">final </span><span class="s1">Route finalRoute </span><span class="s2">= </span><span class="s1">route</span><span class="s2">;</span>
+            <span class="s1">runOnUiThread</span><span class="s2">(() </span><span class="s1">-&gt; </span><span class="s2">{</span>
+                <span class="s0">if </span><span class="s2">(!</span><span class="s1">stale</span><span class="s2">(</span><span class="s1">seq</span><span class="s2">)) </span><span class="s1">showRoute</span><span class="s2">(</span><span class="s1">from</span><span class="s2">, </span><span class="s1">to</span><span class="s2">, </span><span class="s1">toName</span><span class="s2">, </span><span class="s1">finalRoute</span><span class="s2">);</span>
+            <span class="s2">});</span>
+        <span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** Free driving route from the public OSRM demo server (light use only). */</span>
+    <span class="s0">private </span><span class="s1">Route fetchRoute</span><span class="s2">(</span><span class="s1">GeoPoint from</span><span class="s2">, </span><span class="s1">GeoPoint to</span><span class="s2">) </span><span class="s0">throws </span><span class="s1">Exception </span><span class="s2">{</span>
+        <span class="s1">String url </span><span class="s2">= </span><span class="s1">String</span><span class="s2">.</span><span class="s1">format</span><span class="s2">(</span><span class="s1">Locale</span><span class="s2">.</span><span class="s1">US</span><span class="s2">,</span>
+                <span class="s3">&quot;https://router.project-osrm.org/route/v1/driving/%f,%f;%f,%f?overview=full&amp;geometries=geojson&quot;</span><span class="s2">,</span>
+                <span class="s1">from</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">(), </span><span class="s1">from</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">(), </span><span class="s1">to</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">(), </span><span class="s1">to</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">());</span>
+        <span class="s1">HttpURLConnection conn </span><span class="s2">= (</span><span class="s1">HttpURLConnection</span><span class="s2">) </span><span class="s0">new </span><span class="s1">URL</span><span class="s2">(</span><span class="s1">url</span><span class="s2">).</span><span class="s1">openConnection</span><span class="s2">();</span>
+        <span class="s0">try </span><span class="s2">{</span>
+            <span class="s1">conn</span><span class="s2">.</span><span class="s1">setRequestProperty</span><span class="s2">(</span><span class="s3">&quot;User-Agent&quot;</span><span class="s2">, </span><span class="s1">getPackageName</span><span class="s2">());</span>
+            <span class="s1">conn</span><span class="s2">.</span><span class="s1">setConnectTimeout</span><span class="s2">(</span><span class="s4">10_000</span><span class="s2">);</span>
+            <span class="s1">conn</span><span class="s2">.</span><span class="s1">setReadTimeout</span><span class="s2">(</span><span class="s4">15_000</span><span class="s2">);</span>
+            <span class="s0">if </span><span class="s2">(</span><span class="s1">conn</span><span class="s2">.</span><span class="s1">getResponseCode</span><span class="s2">() != </span><span class="s1">HttpURLConnection</span><span class="s2">.</span><span class="s1">HTTP_OK</span><span class="s2">) {</span>
+                <span class="s0">throw new </span><span class="s1">IOException</span><span class="s2">(</span><span class="s3">&quot;HTTP &quot; </span><span class="s2">+ </span><span class="s1">conn</span><span class="s2">.</span><span class="s1">getResponseCode</span><span class="s2">());</span>
+            <span class="s2">}</span>
+            <span class="s1">StringBuilder sb </span><span class="s2">= </span><span class="s0">new </span><span class="s1">StringBuilder</span><span class="s2">();</span>
+            <span class="s0">try </span><span class="s2">(</span><span class="s1">BufferedReader r </span><span class="s2">= </span><span class="s0">new </span><span class="s1">BufferedReader</span><span class="s2">(</span>
+                    <span class="s0">new </span><span class="s1">InputStreamReader</span><span class="s2">(</span><span class="s1">conn</span><span class="s2">.</span><span class="s1">getInputStream</span><span class="s2">(), </span><span class="s1">StandardCharsets</span><span class="s2">.</span><span class="s1">UTF_8</span><span class="s2">))) {</span>
+                <span class="s1">String line</span><span class="s2">;</span>
+                <span class="s0">while </span><span class="s2">((</span><span class="s1">line </span><span class="s2">= </span><span class="s1">r</span><span class="s2">.</span><span class="s1">readLine</span><span class="s2">()) != </span><span class="s0">null</span><span class="s2">) </span><span class="s1">sb</span><span class="s2">.</span><span class="s1">append</span><span class="s2">(</span><span class="s1">line</span><span class="s2">);</span>
+            <span class="s2">}</span>
+            <span class="s1">JSONObject best </span><span class="s2">= </span><span class="s0">new </span><span class="s1">JSONObject</span><span class="s2">(</span><span class="s1">sb</span><span class="s2">.</span><span class="s1">toString</span><span class="s2">()).</span><span class="s1">getJSONArray</span><span class="s2">(</span><span class="s3">&quot;routes&quot;</span><span class="s2">).</span><span class="s1">getJSONObject</span><span class="s2">(</span><span class="s4">0</span><span class="s2">);</span>
+            <span class="s1">JSONArray coordinates </span><span class="s2">= </span><span class="s1">best</span><span class="s2">.</span><span class="s1">getJSONObject</span><span class="s2">(</span><span class="s3">&quot;geometry&quot;</span><span class="s2">).</span><span class="s1">getJSONArray</span><span class="s2">(</span><span class="s3">&quot;coordinates&quot;</span><span class="s2">);</span>
+            <span class="s1">List</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">points </span><span class="s2">= </span><span class="s0">new </span><span class="s1">ArrayList</span><span class="s2">&lt;&gt;(</span><span class="s1">coordinates</span><span class="s2">.</span><span class="s1">length</span><span class="s2">());</span>
+            <span class="s0">for </span><span class="s2">(</span><span class="s0">int </span><span class="s1">i </span><span class="s2">= </span><span class="s4">0</span><span class="s2">; </span><span class="s1">i </span><span class="s2">&lt; </span><span class="s1">coordinates</span><span class="s2">.</span><span class="s1">length</span><span class="s2">(); </span><span class="s1">i</span><span class="s2">++) {</span>
+                <span class="s1">JSONArray p </span><span class="s2">= </span><span class="s1">coordinates</span><span class="s2">.</span><span class="s1">getJSONArray</span><span class="s2">(</span><span class="s1">i</span><span class="s2">);             </span><span class="s5">// GeoJSON order: [lon, lat]</span>
+                <span class="s1">points</span><span class="s2">.</span><span class="s1">add</span><span class="s2">(</span><span class="s0">new </span><span class="s1">GeoPoint</span><span class="s2">(</span><span class="s1">p</span><span class="s2">.</span><span class="s1">getDouble</span><span class="s2">(</span><span class="s4">1</span><span class="s2">), </span><span class="s1">p</span><span class="s2">.</span><span class="s1">getDouble</span><span class="s2">(</span><span class="s4">0</span><span class="s2">)));</span>
+            <span class="s2">}</span>
+            <span class="s0">return new </span><span class="s1">Route</span><span class="s2">(</span><span class="s1">points</span><span class="s2">,</span>
+                    <span class="s2">(</span><span class="s0">int</span><span class="s2">) </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">round</span><span class="s2">(</span><span class="s1">best</span><span class="s2">.</span><span class="s1">getDouble</span><span class="s2">(</span><span class="s3">&quot;distance&quot;</span><span class="s2">)),</span>
+                    <span class="s2">(</span><span class="s0">int</span><span class="s2">) </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">round</span><span class="s2">(</span><span class="s1">best</span><span class="s2">.</span><span class="s1">getDouble</span><span class="s2">(</span><span class="s3">&quot;duration&quot;</span><span class="s2">)));</span>
+        <span class="s2">} </span><span class="s0">finally </span><span class="s2">{</span>
+            <span class="s1">conn</span><span class="s2">.</span><span class="s1">disconnect</span><span class="s2">();</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">showRoute</span><span class="s2">(</span><span class="s1">GeoPoint from</span><span class="s2">, </span><span class="s1">GeoPoint to</span><span class="s2">, </span><span class="s1">String toName</span><span class="s2">, </span><span class="s1">@Nullable Route route</span><span class="s2">) {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">== </span><span class="s0">null</span><span class="s2">) </span><span class="s0">return</span><span class="s2">;</span>
+        <span class="s1">clearMapOverlays</span><span class="s2">();</span>
+
+        <span class="s1">Polyline line </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Polyline</span><span class="s2">();</span>
+        <span class="s1">line</span><span class="s2">.</span><span class="s1">getOutlinePaint</span><span class="s2">().</span><span class="s1">setColor</span><span class="s2">(</span><span class="s4">0xFFF03352</span><span class="s2">);</span>
+        <span class="s1">List</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">points</span><span class="s2">;</span>
+        <span class="s1">String info</span><span class="s2">;</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">route </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+            <span class="s1">points </span><span class="s2">= </span><span class="s1">route</span><span class="s2">.</span><span class="s1">points</span><span class="s2">();</span>
+            <span class="s1">line</span><span class="s2">.</span><span class="s1">getOutlinePaint</span><span class="s2">().</span><span class="s1">setStrokeWidth</span><span class="s2">(</span><span class="s4">12f</span><span class="s2">);</span>
+            <span class="s1">info </span><span class="s2">= </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">route_info</span><span class="s2">, </span><span class="s1">toName</span><span class="s2">,</span>
+                    <span class="s1">formatDistance</span><span class="s2">(</span><span class="s1">route</span><span class="s2">.</span><span class="s1">meters</span><span class="s2">()), </span><span class="s1">formatDuration</span><span class="s2">(</span><span class="s1">route</span><span class="s2">.</span><span class="s1">seconds</span><span class="s2">()));</span>
+        <span class="s2">} </span><span class="s0">else </span><span class="s2">{</span>
+            <span class="s1">points </span><span class="s2">= </span><span class="s1">Arrays</span><span class="s2">.</span><span class="s1">asList</span><span class="s2">(</span><span class="s1">from</span><span class="s2">, </span><span class="s1">to</span><span class="s2">);</span>
+            <span class="s1">line</span><span class="s2">.</span><span class="s1">getOutlinePaint</span><span class="s2">().</span><span class="s1">setStrokeWidth</span><span class="s2">(</span><span class="s4">10f</span><span class="s2">);</span>
+            <span class="s1">line</span><span class="s2">.</span><span class="s1">getOutlinePaint</span><span class="s2">().</span><span class="s1">setPathEffect</span><span class="s2">(</span><span class="s0">new </span><span class="s1">DashPathEffect</span><span class="s2">(</span><span class="s0">new float</span><span class="s2">[]{</span><span class="s4">24f</span><span class="s2">, </span><span class="s4">16f</span><span class="s2">}, </span><span class="s4">0f</span><span class="s2">));</span>
+            <span class="s0">float</span><span class="s2">[] </span><span class="s1">res </span><span class="s2">= </span><span class="s0">new float</span><span class="s2">[</span><span class="s4">1</span><span class="s2">];</span>
+            <span class="s1">Location</span><span class="s2">.</span><span class="s1">distanceBetween</span><span class="s2">(</span><span class="s1">from</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">(), </span><span class="s1">from</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">(),</span>
+                    <span class="s1">to</span><span class="s2">.</span><span class="s1">getLatitude</span><span class="s2">(), </span><span class="s1">to</span><span class="s2">.</span><span class="s1">getLongitude</span><span class="s2">(), </span><span class="s1">res</span><span class="s2">);</span>
+            <span class="s1">info </span><span class="s2">= </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">route_info_straight</span><span class="s2">, </span><span class="s1">toName</span><span class="s2">, </span><span class="s1">formatDistance</span><span class="s2">(</span><span class="s1">Math</span><span class="s2">.</span><span class="s1">round</span><span class="s2">(</span><span class="s1">res</span><span class="s2">[</span><span class="s4">0</span><span class="s2">])));</span>
+            <span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">err_route_unavailable</span><span class="s2">);</span>
+        <span class="s2">}</span>
+        <span class="s1">line</span><span class="s2">.</span><span class="s1">setPoints</span><span class="s2">(</span><span class="s1">points</span><span class="s2">);</span>
+        <span class="s1">addOverlay</span><span class="s2">(</span><span class="s1">line</span><span class="s2">);</span>
+        <span class="s1">addMarker</span><span class="s2">(</span><span class="s1">from</span><span class="s2">, </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">label_from</span><span class="s2">));</span>
+        <span class="s1">addMarker</span><span class="s2">(</span><span class="s1">to</span><span class="s2">, </span><span class="s1">toName</span><span class="s2">);</span>
+
+        <span class="s1">List</span><span class="s2">&lt;</span><span class="s1">GeoPoint</span><span class="s2">&gt; </span><span class="s1">all </span><span class="s2">= </span><span class="s0">new </span><span class="s1">ArrayList</span><span class="s2">&lt;&gt;(</span><span class="s1">points</span><span class="s2">);</span>
+        <span class="s1">all</span><span class="s2">.</span><span class="s1">add</span><span class="s2">(</span><span class="s1">from</span><span class="s2">);</span>
+        <span class="s1">all</span><span class="s2">.</span><span class="s1">add</span><span class="s2">(</span><span class="s1">to</span><span class="s2">);</span>
+        <span class="s0">int </span><span class="s1">padding </span><span class="s2">= (</span><span class="s0">int</span><span class="s2">) (</span><span class="s4">64 </span><span class="s2">* </span><span class="s1">getResources</span><span class="s2">().</span><span class="s1">getDisplayMetrics</span><span class="s2">().</span><span class="s1">density</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">zoomToBoundingBox</span><span class="s2">(</span><span class="s1">BoundingBox</span><span class="s2">.</span><span class="s1">fromGeoPoints</span><span class="s2">(</span><span class="s1">all</span><span class="s2">), </span><span class="s0">true</span><span class="s2">, </span><span class="s1">padding</span><span class="s2">);</span>
+
+        <span class="s1">routeShown </span><span class="s2">= </span><span class="s0">true</span><span class="s2">;</span>
+        <span class="s1">clearRouteOnBack</span><span class="s2">.</span><span class="s1">setEnabled</span><span class="s2">(</span><span class="s0">true</span><span class="s2">);</span>
+        <span class="s1">showInfo</span><span class="s2">(</span><span class="s1">info</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">addMarker</span><span class="s2">(</span><span class="s1">GeoPoint p</span><span class="s2">, </span><span class="s1">String title</span><span class="s2">) {</span>
+        <span class="s1">Marker m </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Marker</span><span class="s2">(</span><span class="s1">map</span><span class="s2">);</span>
+        <span class="s1">m</span><span class="s2">.</span><span class="s1">setPosition</span><span class="s2">(</span><span class="s1">p</span><span class="s2">);</span>
+        <span class="s1">m</span><span class="s2">.</span><span class="s1">setTitle</span><span class="s2">(</span><span class="s1">title</span><span class="s2">);</span>
+        <span class="s1">m</span><span class="s2">.</span><span class="s1">setAnchor</span><span class="s2">(</span><span class="s1">Marker</span><span class="s2">.</span><span class="s1">ANCHOR_CENTER</span><span class="s2">, </span><span class="s1">Marker</span><span class="s2">.</span><span class="s1">ANCHOR_BOTTOM</span><span class="s2">);</span>
+        <span class="s1">addOverlay</span><span class="s2">(</span><span class="s1">m</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">addOverlay</span><span class="s2">(</span><span class="s1">Overlay o</span><span class="s2">) {</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">getOverlays</span><span class="s2">().</span><span class="s1">add</span><span class="s2">(</span><span class="s1">o</span><span class="s2">);</span>
+        <span class="s1">routeOverlays</span><span class="s2">.</span><span class="s1">add</span><span class="s2">(</span><span class="s1">o</span><span class="s2">);</span>
+        <span class="s1">map</span><span class="s2">.</span><span class="s1">invalidate</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">clearRoute</span><span class="s2">() {</span>
+        <span class="s1">searchSeq</span><span class="s2">++;                                   </span><span class="s5">// cancels any search still in flight</span>
+        <span class="s1">clearMapOverlays</span><span class="s2">();</span>
+        <span class="s1">hideInfo</span><span class="s2">();</span>
+        <span class="s1">etTo</span><span class="s2">.</span><span class="s1">setText</span><span class="s2">(</span><span class="s3">&quot;&quot;</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** Removes only the route/markers; the map, tiles and &quot;you are here&quot; dot stay. */</span>
+    <span class="s0">private void </span><span class="s1">clearMapOverlays</span><span class="s2">() {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">map </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+            <span class="s1">map</span><span class="s2">.</span><span class="s1">getOverlays</span><span class="s2">().</span><span class="s1">removeAll</span><span class="s2">(</span><span class="s1">routeOverlays</span><span class="s2">);</span>
+            <span class="s1">map</span><span class="s2">.</span><span class="s1">invalidate</span><span class="s2">();</span>
+        <span class="s2">}</span>
+        <span class="s1">routeOverlays</span><span class="s2">.</span><span class="s1">clear</span><span class="s2">();</span>
+        <span class="s1">routeShown </span><span class="s2">= </span><span class="s0">false</span><span class="s2">;</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">clearRouteOnBack </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">clearRouteOnBack</span><span class="s2">.</span><span class="s1">setEnabled</span><span class="s2">(</span><span class="s0">false</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private </span><span class="s1">String formatDistance</span><span class="s2">(</span><span class="s0">int </span><span class="s1">meters</span><span class="s2">) {</span>
+        <span class="s0">return </span><span class="s1">meters </span><span class="s2">&lt; </span><span class="s4">1000</span>
+                <span class="s2">? </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">distance_m</span><span class="s2">, </span><span class="s1">meters</span><span class="s2">)</span>
+                <span class="s2">: </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">distance_km</span><span class="s2">, </span><span class="s1">meters </span><span class="s2">/ </span><span class="s4">1000.0</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private </span><span class="s1">String formatDuration</span><span class="s2">(</span><span class="s0">int </span><span class="s1">seconds</span><span class="s2">) {</span>
+        <span class="s0">int </span><span class="s1">minutes </span><span class="s2">= </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">max</span><span class="s2">(</span><span class="s4">1</span><span class="s2">, </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">round</span><span class="s2">(</span><span class="s1">seconds </span><span class="s2">/ </span><span class="s4">60f</span><span class="s2">));</span>
+        <span class="s0">return </span><span class="s1">minutes </span><span class="s2">&lt; </span><span class="s4">60</span>
+                <span class="s2">? </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">duration_min</span><span class="s2">, </span><span class="s1">minutes</span><span class="s2">)</span>
+                <span class="s2">: </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">duration_h_min</span><span class="s2">, </span><span class="s1">minutes </span><span class="s2">/ </span><span class="s4">60</span><span class="s2">, </span><span class="s1">minutes </span><span class="s2">% </span><span class="s4">60</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private boolean </span><span class="s1">stale</span><span class="s2">(</span><span class="s0">int </span><span class="s1">seq</span><span class="s2">) {</span>
+        <span class="s0">return </span><span class="s1">seq </span><span class="s2">!= </span><span class="s1">searchSeq </span><span class="s2">|| </span><span class="s1">isFinishing</span><span class="s2">() || </span><span class="s1">isDestroyed</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ voice input</span>
+
+    <span class="s0">private void </span><span class="s1">startVoice</span><span class="s2">(</span><span class="s1">EditText target</span><span class="s2">) {</span>
+        <span class="s1">voiceTarget </span><span class="s2">= </span><span class="s1">target</span><span class="s2">;</span>
+        <span class="s1">Intent i </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Intent</span><span class="s2">(</span><span class="s1">RecognizerIntent</span><span class="s2">.</span><span class="s1">ACTION_RECOGNIZE_SPEECH</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">putExtra</span><span class="s2">(</span><span class="s1">RecognizerIntent</span><span class="s2">.</span><span class="s1">EXTRA_LANGUAGE_MODEL</span><span class="s2">, </span><span class="s1">RecognizerIntent</span><span class="s2">.</span><span class="s1">LANGUAGE_MODEL_FREE_FORM</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">putExtra</span><span class="s2">(</span><span class="s1">RecognizerIntent</span><span class="s2">.</span><span class="s1">EXTRA_PROMPT</span><span class="s2">, </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">voice_prompt</span><span class="s2">));</span>
+        <span class="s0">try </span><span class="s2">{</span>
+            <span class="s1">speechLauncher</span><span class="s2">.</span><span class="s1">launch</span><span class="s2">(</span><span class="s1">i</span><span class="s2">);</span>
+        <span class="s2">} </span><span class="s0">catch </span><span class="s2">(</span><span class="s1">ActivityNotFoundException e</span><span class="s2">) {</span>
+            <span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">err_no_voice</span><span class="s2">);</span>
+        <span class="s2">}</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">onSpeechResult</span><span class="s2">(</span><span class="s0">int </span><span class="s1">resultCode</span><span class="s2">, </span><span class="s1">@Nullable Intent data</span><span class="s2">) {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">resultCode </span><span class="s2">!= </span><span class="s1">RESULT_OK </span><span class="s2">|| </span><span class="s1">data </span><span class="s2">== </span><span class="s0">null </span><span class="s2">|| </span><span class="s1">voiceTarget </span><span class="s2">== </span><span class="s0">null</span><span class="s2">) </span><span class="s0">return</span><span class="s2">;</span>
+        <span class="s1">ArrayList</span><span class="s2">&lt;</span><span class="s1">String</span><span class="s2">&gt; </span><span class="s1">heard </span><span class="s2">= </span><span class="s1">data</span><span class="s2">.</span><span class="s1">getStringArrayListExtra</span><span class="s2">(</span><span class="s1">RecognizerIntent</span><span class="s2">.</span><span class="s1">EXTRA_RESULTS</span><span class="s2">);</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">heard </span><span class="s2">== </span><span class="s0">null </span><span class="s2">|| </span><span class="s1">heard</span><span class="s2">.</span><span class="s1">isEmpty</span><span class="s2">()) </span><span class="s0">return</span><span class="s2">;</span>
+        <span class="s1">voiceTarget</span><span class="s2">.</span><span class="s1">setText</span><span class="s2">(</span><span class="s1">heard</span><span class="s2">.</span><span class="s1">get</span><span class="s2">(</span><span class="s4">0</span><span class="s2">));</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">voiceTarget </span><span class="s2">== </span><span class="s1">etTo</span><span class="s2">) </span><span class="s1">onSearch</span><span class="s2">(); </span><span class="s0">else </span><span class="s1">etTo</span><span class="s2">.</span><span class="s1">requestFocus</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ menu, profile, sign out</span>
+
+    <span class="s0">private void </span><span class="s1">setupMenus</span><span class="s2">() {</span>
+        <span class="s1">drawer </span><span class="s2">= </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">drawer</span><span class="s2">);</span>
+
+        <span class="s1">OnBackPressedCallback closeDrawerOnBack </span><span class="s2">= </span><span class="s0">new </span><span class="s1">OnBackPressedCallback</span><span class="s2">(</span><span class="s0">false</span><span class="s2">) {</span>
+            <span class="s1">@Override</span>
+            <span class="s0">public void </span><span class="s1">handleOnBackPressed</span><span class="s2">() { </span><span class="s1">drawer</span><span class="s2">.</span><span class="s1">closeDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">); }</span>
+        <span class="s2">};</span>
+        <span class="s1">getOnBackPressedDispatcher</span><span class="s2">().</span><span class="s1">addCallback</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">closeDrawerOnBack</span><span class="s2">);</span>
+        <span class="s1">drawer</span><span class="s2">.</span><span class="s1">addDrawerListener</span><span class="s2">(</span><span class="s0">new </span><span class="s1">DrawerLayout</span><span class="s2">.</span><span class="s1">SimpleDrawerListener</span><span class="s2">() {</span>
+            <span class="s1">@Override</span>
+            <span class="s0">public void </span><span class="s1">onDrawerOpened</span><span class="s2">(</span><span class="s1">@NonNull View v</span><span class="s2">) { </span><span class="s1">closeDrawerOnBack</span><span class="s2">.</span><span class="s1">setEnabled</span><span class="s2">(</span><span class="s0">true</span><span class="s2">); }</span>
+
+            <span class="s1">@Override</span>
+            <span class="s0">public void </span><span class="s1">onDrawerClosed</span><span class="s2">(</span><span class="s1">@NonNull View v</span><span class="s2">) { </span><span class="s1">closeDrawerOnBack</span><span class="s2">.</span><span class="s1">setEnabled</span><span class="s2">(</span><span class="s0">false</span><span class="s2">); }</span>
+        <span class="s2">});</span>
+
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnMenu</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; drawer</span><span class="s2">.</span><span class="s1">openDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">));</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnProfile</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s0">this</span><span class="s1">::showAccountPopup</span><span class="s2">);</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnDrawerClose</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; drawer</span><span class="s2">.</span><span class="s1">closeDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">));</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">itemHome</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; drawer</span><span class="s2">.</span><span class="s1">closeDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">));</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">itemChat</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">cb_coming_soon</span><span class="s2">));</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">itemVehicle</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{</span>
+            <span class="s1">drawer</span><span class="s2">.</span><span class="s1">closeDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">);</span>
+            <span class="s1">showVehicleInfo</span><span class="s2">();</span>
+        <span class="s2">});</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">itemAbout</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{</span>
+            <span class="s1">drawer</span><span class="s2">.</span><span class="s1">closeDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">);</span>
+            <span class="s1">showAbout</span><span class="s2">();</span>
+        <span class="s2">});</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">itemSignOut</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{</span>
+            <span class="s1">drawer</span><span class="s2">.</span><span class="s1">closeDrawer</span><span class="s2">(</span><span class="s1">GravityCompat</span><span class="s2">.</span><span class="s1">START</span><span class="s2">);</span>
+            <span class="s1">confirmSignOut</span><span class="s2">();</span>
+        <span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** &quot;Your account&quot; card that drops down from the profile button. */</span>
+    <span class="s0">private void </span><span class="s1">showAccountPopup</span><span class="s2">(</span><span class="s1">View anchor</span><span class="s2">) {</span>
+        <span class="s1">View content </span><span class="s2">= </span><span class="s1">getLayoutInflater</span><span class="s2">().</span><span class="s1">inflate</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">layout</span><span class="s2">.</span><span class="s1">dialog_account</span><span class="s2">, </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">android</span><span class="s2">.</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">content</span><span class="s2">), </span><span class="s0">false</span><span class="s2">);</span>
+        <span class="s1">PopupWindow popup </span><span class="s2">= </span><span class="s0">new </span><span class="s1">PopupWindow</span><span class="s2">(</span><span class="s1">content</span><span class="s2">, </span><span class="s1">dp</span><span class="s2">(</span><span class="s4">300</span><span class="s2">), </span><span class="s1">ViewGroup</span><span class="s2">.</span><span class="s1">LayoutParams</span><span class="s2">.</span><span class="s1">WRAP_CONTENT</span><span class="s2">, </span><span class="s0">true</span><span class="s2">);</span>
+        <span class="s1">popup</span><span class="s2">.</span><span class="s1">setBackgroundDrawable</span><span class="s2">(</span><span class="s0">new </span><span class="s1">ColorDrawable</span><span class="s2">(</span><span class="s1">Color</span><span class="s2">.</span><span class="s1">TRANSPARENT</span><span class="s2">));</span>
+        <span class="s1">popup</span><span class="s2">.</span><span class="s1">setElevation</span><span class="s2">(</span><span class="s1">dp</span><span class="s2">(</span><span class="s4">12</span><span class="s2">));</span>
+        <span class="s1">content</span><span class="s2">.</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnAccountClose</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; popup</span><span class="s2">.</span><span class="s1">dismiss</span><span class="s2">());</span>
+        <span class="s1">content</span><span class="s2">.</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">rowVehicle</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{</span>
+            <span class="s1">popup</span><span class="s2">.</span><span class="s1">dismiss</span><span class="s2">();</span>
+            <span class="s1">showVehicleInfo</span><span class="s2">();</span>
+        <span class="s2">});</span>
+        <span class="s1">content</span><span class="s2">.</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">rowSignOut</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{</span>
+            <span class="s1">popup</span><span class="s2">.</span><span class="s1">dismiss</span><span class="s2">();</span>
+            <span class="s1">confirmSignOut</span><span class="s2">();</span>
+        <span class="s2">});</span>
+        <span class="s1">popup</span><span class="s2">.</span><span class="s1">showAsDropDown</span><span class="s2">(</span><span class="s1">anchor</span><span class="s2">, </span><span class="s4">0</span><span class="s2">, </span><span class="s1">dp</span><span class="s2">(</span><span class="s4">8</span><span class="s2">), </span><span class="s1">Gravity</span><span class="s2">.</span><span class="s1">END</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s6">/** &quot;Sign out of CarBot?&quot; confirmation. */</span>
+    <span class="s0">private void </span><span class="s1">confirmSignOut</span><span class="s2">() {</span>
+        <span class="s1">Dialog d </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Dialog</span><span class="s2">(</span><span class="s0">this</span><span class="s2">);</span>
+        <span class="s1">d</span><span class="s2">.</span><span class="s1">requestWindowFeature</span><span class="s2">(</span><span class="s1">Window</span><span class="s2">.</span><span class="s1">FEATURE_NO_TITLE</span><span class="s2">);</span>
+        <span class="s1">d</span><span class="s2">.</span><span class="s1">setContentView</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">layout</span><span class="s2">.</span><span class="s1">dialog_sign_out</span><span class="s2">);</span>
+        <span class="s1">Window w </span><span class="s2">= </span><span class="s1">d</span><span class="s2">.</span><span class="s1">getWindow</span><span class="s2">();</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">w </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) {</span>
+            <span class="s1">w</span><span class="s2">.</span><span class="s1">setBackgroundDrawable</span><span class="s2">(</span><span class="s0">new </span><span class="s1">ColorDrawable</span><span class="s2">(</span><span class="s1">Color</span><span class="s2">.</span><span class="s1">TRANSPARENT</span><span class="s2">));</span>
+            <span class="s1">w</span><span class="s2">.</span><span class="s1">setLayout</span><span class="s2">((</span><span class="s0">int</span><span class="s2">) (</span><span class="s1">getResources</span><span class="s2">().</span><span class="s1">getDisplayMetrics</span><span class="s2">().</span><span class="s1">widthPixels </span><span class="s2">* </span><span class="s4">0.88</span><span class="s2">),</span>
+                    <span class="s1">ViewGroup</span><span class="s2">.</span><span class="s1">LayoutParams</span><span class="s2">.</span><span class="s1">WRAP_CONTENT</span><span class="s2">);</span>
+        <span class="s2">}</span>
+        <span class="s1">d</span><span class="s2">.</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnCancel</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; d</span><span class="s2">.</span><span class="s1">dismiss</span><span class="s2">());</span>
+        <span class="s1">d</span><span class="s2">.</span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">btnConfirmSignOut</span><span class="s2">).</span><span class="s1">setOnClickListener</span><span class="s2">(</span><span class="s1">v -&gt; </span><span class="s2">{</span>
+            <span class="s1">d</span><span class="s2">.</span><span class="s1">dismiss</span><span class="s2">();</span>
+            <span class="s1">signOut</span><span class="s2">();</span>
+        <span class="s2">});</span>
+        <span class="s1">d</span><span class="s2">.</span><span class="s1">show</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">showVehicleInfo</span><span class="s2">() {</span>
+        <span class="s1">toast</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">cb_vehicle_soon</span><span class="s2">);                </span><span class="s5">// TODO: open the vehicle info screen</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">showAbout</span><span class="s2">() {</span>
+        <span class="s0">new </span><span class="s1">AlertDialog</span><span class="s2">.</span><span class="s1">Builder</span><span class="s2">(</span><span class="s0">this</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">setTitle</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">brand_name</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">setMessage</span><span class="s2">(</span><span class="s1">getString</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">cb_about_msg</span><span class="s2">, </span><span class="s1">BuildConfig</span><span class="s2">.</span><span class="s1">VERSION_NAME</span><span class="s2">))</span>
+                <span class="s2">.</span><span class="s1">setPositiveButton</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">btn_close</span><span class="s2">, </span><span class="s0">null</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">show</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ draggable bottom sheet</span>
+
+    <span class="s6">/** Drag the handle up/down (or tap it) to hide / show the From + Destination fields. */</span>
+    <span class="s1">@SuppressLint</span><span class="s2">(</span><span class="s3">&quot;ClickableViewAccessibility&quot;</span><span class="s2">)</span>
+    <span class="s0">private void </span><span class="s1">setupSheet</span><span class="s2">() {</span>
+        <span class="s1">sheetContent </span><span class="s2">= </span><span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">sheetContent</span><span class="s2">);</span>
+        <span class="s1">findViewById</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">id</span><span class="s2">.</span><span class="s1">sheetHandleArea</span><span class="s2">).</span><span class="s1">setOnTouchListener</span><span class="s2">(</span><span class="s0">new </span><span class="s1">View</span><span class="s2">.</span><span class="s1">OnTouchListener</span><span class="s2">() {</span>
+            <span class="s0">private float </span><span class="s1">downY</span><span class="s2">;</span>
+            <span class="s0">private int </span><span class="s1">startHeight</span><span class="s2">;</span>
+            <span class="s0">private int </span><span class="s1">full</span><span class="s2">;</span>
+            <span class="s0">private boolean </span><span class="s1">dragged</span><span class="s2">;</span>
+
+            <span class="s1">@Override</span>
+            <span class="s0">public boolean </span><span class="s1">onTouch</span><span class="s2">(</span><span class="s1">View v</span><span class="s2">, </span><span class="s1">MotionEvent e</span><span class="s2">) {</span>
+                <span class="s0">switch </span><span class="s2">(</span><span class="s1">e</span><span class="s2">.</span><span class="s1">getActionMasked</span><span class="s2">()) {</span>
+                    <span class="s0">case </span><span class="s1">MotionEvent</span><span class="s2">.</span><span class="s1">ACTION_DOWN</span><span class="s2">:</span>
+                        <span class="s0">if </span><span class="s2">(</span><span class="s1">sheetAnim </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">sheetAnim</span><span class="s2">.</span><span class="s1">cancel</span><span class="s2">();</span>
+                        <span class="s1">full </span><span class="s2">= </span><span class="s1">sheetFullHeight</span><span class="s2">();</span>
+                        <span class="s1">startHeight </span><span class="s2">= </span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getHeight</span><span class="s2">();</span>
+                        <span class="s1">downY </span><span class="s2">= </span><span class="s1">e</span><span class="s2">.</span><span class="s1">getRawY</span><span class="s2">();</span>
+                        <span class="s1">dragged </span><span class="s2">= </span><span class="s0">false</span><span class="s2">;</span>
+                        <span class="s0">return true</span><span class="s2">;</span>
+                    <span class="s0">case </span><span class="s1">MotionEvent</span><span class="s2">.</span><span class="s1">ACTION_MOVE</span><span class="s2">:</span>
+                        <span class="s0">float </span><span class="s1">dy </span><span class="s2">= </span><span class="s1">e</span><span class="s2">.</span><span class="s1">getRawY</span><span class="s2">() - </span><span class="s1">downY</span><span class="s2">;               </span><span class="s5">// down = positive</span>
+                        <span class="s0">if </span><span class="s2">(</span><span class="s1">Math</span><span class="s2">.</span><span class="s1">abs</span><span class="s2">(</span><span class="s1">dy</span><span class="s2">) &gt; </span><span class="s1">dp</span><span class="s2">(</span><span class="s4">4</span><span class="s2">)) </span><span class="s1">dragged </span><span class="s2">= </span><span class="s0">true</span><span class="s2">;</span>
+                        <span class="s1">setSheetHeight</span><span class="s2">(</span><span class="s1">Math</span><span class="s2">.</span><span class="s1">max</span><span class="s2">(</span><span class="s4">0</span><span class="s2">, </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">min</span><span class="s2">(</span><span class="s1">full</span><span class="s2">, </span><span class="s1">startHeight </span><span class="s2">- </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">round</span><span class="s2">(</span><span class="s1">dy</span><span class="s2">))));</span>
+                        <span class="s0">return true</span><span class="s2">;</span>
+                    <span class="s0">case </span><span class="s1">MotionEvent</span><span class="s2">.</span><span class="s1">ACTION_UP</span><span class="s2">:</span>
+                        <span class="s0">if </span><span class="s2">(</span><span class="s1">dragged</span><span class="s2">) </span><span class="s1">animateSheet</span><span class="s2">(</span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getHeight</span><span class="s2">() &gt; </span><span class="s1">full </span><span class="s2">/ </span><span class="s4">2</span><span class="s2">, </span><span class="s1">full</span><span class="s2">);</span>
+                        <span class="s0">else </span><span class="s1">animateSheet</span><span class="s2">(</span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getHeight</span><span class="s2">() == </span><span class="s4">0</span><span class="s2">, </span><span class="s1">full</span><span class="s2">);     </span><span class="s5">// tap = toggle</span>
+                        <span class="s0">return true</span><span class="s2">;</span>
+                    <span class="s0">case </span><span class="s1">MotionEvent</span><span class="s2">.</span><span class="s1">ACTION_CANCEL</span><span class="s2">:</span>
+                        <span class="s1">animateSheet</span><span class="s2">(</span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getHeight</span><span class="s2">() &gt; </span><span class="s1">full </span><span class="s2">/ </span><span class="s4">2</span><span class="s2">, </span><span class="s1">full</span><span class="s2">);</span>
+                        <span class="s0">return true</span><span class="s2">;</span>
+                    <span class="s0">default</span><span class="s2">:</span>
+                        <span class="s0">return false</span><span class="s2">;</span>
+                <span class="s2">}</span>
+            <span class="s2">}</span>
+        <span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private int </span><span class="s1">sheetFullHeight</span><span class="s2">() {</span>
+        <span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">measure</span><span class="s2">(</span>
+                <span class="s1">View</span><span class="s2">.</span><span class="s1">MeasureSpec</span><span class="s2">.</span><span class="s1">makeMeasureSpec</span><span class="s2">(</span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getWidth</span><span class="s2">(), </span><span class="s1">View</span><span class="s2">.</span><span class="s1">MeasureSpec</span><span class="s2">.</span><span class="s1">EXACTLY</span><span class="s2">),</span>
+                <span class="s1">View</span><span class="s2">.</span><span class="s1">MeasureSpec</span><span class="s2">.</span><span class="s1">makeMeasureSpec</span><span class="s2">(</span><span class="s4">0</span><span class="s2">, </span><span class="s1">View</span><span class="s2">.</span><span class="s1">MeasureSpec</span><span class="s2">.</span><span class="s1">UNSPECIFIED</span><span class="s2">));</span>
+        <span class="s0">return </span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getMeasuredHeight</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">setSheetHeight</span><span class="s2">(</span><span class="s0">int </span><span class="s1">height</span><span class="s2">) {</span>
+        <span class="s1">ViewGroup</span><span class="s2">.</span><span class="s1">LayoutParams lp </span><span class="s2">= </span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getLayoutParams</span><span class="s2">();</span>
+        <span class="s1">lp</span><span class="s2">.</span><span class="s1">height </span><span class="s2">= </span><span class="s1">height</span><span class="s2">;</span>
+        <span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">setLayoutParams</span><span class="s2">(</span><span class="s1">lp</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">animateSheet</span><span class="s2">(</span><span class="s0">boolean </span><span class="s1">open</span><span class="s2">, </span><span class="s0">int </span><span class="s1">full</span><span class="s2">) {</span>
+        <span class="s0">if </span><span class="s2">(!</span><span class="s1">open</span><span class="s2">) </span><span class="s1">hideKeyboard</span><span class="s2">();</span>
+        <span class="s1">sheetAnim </span><span class="s2">= </span><span class="s1">ValueAnimator</span><span class="s2">.</span><span class="s1">ofInt</span><span class="s2">(</span><span class="s1">sheetContent</span><span class="s2">.</span><span class="s1">getHeight</span><span class="s2">(), </span><span class="s1">open </span><span class="s2">? </span><span class="s1">full </span><span class="s2">: </span><span class="s4">0</span><span class="s2">);</span>
+        <span class="s1">sheetAnim</span><span class="s2">.</span><span class="s1">setDuration</span><span class="s2">(</span><span class="s4">250</span><span class="s2">);</span>
+        <span class="s1">sheetAnim</span><span class="s2">.</span><span class="s1">setInterpolator</span><span class="s2">(</span><span class="s0">new </span><span class="s1">DecelerateInterpolator</span><span class="s2">());</span>
+        <span class="s1">sheetAnim</span><span class="s2">.</span><span class="s1">addUpdateListener</span><span class="s2">(</span><span class="s1">a -&gt; setSheetHeight</span><span class="s2">((</span><span class="s0">int</span><span class="s2">) </span><span class="s1">a</span><span class="s2">.</span><span class="s1">getAnimatedValue</span><span class="s2">()));</span>
+        <span class="s1">sheetAnim</span><span class="s2">.</span><span class="s1">addListener</span><span class="s2">(</span><span class="s0">new </span><span class="s1">AnimatorListenerAdapter</span><span class="s2">() {</span>
+            <span class="s0">private boolean </span><span class="s1">cancelled</span><span class="s2">;</span>
+
+            <span class="s1">@Override</span>
+            <span class="s0">public void </span><span class="s1">onAnimationCancel</span><span class="s2">(</span><span class="s1">Animator a</span><span class="s2">) { </span><span class="s1">cancelled </span><span class="s2">= </span><span class="s0">true</span><span class="s2">; }</span>
+
+            <span class="s1">@Override</span>
+            <span class="s0">public void </span><span class="s1">onAnimationEnd</span><span class="s2">(</span><span class="s1">Animator a</span><span class="s2">) {</span>
+                <span class="s0">if </span><span class="s2">(</span><span class="s1">open </span><span class="s2">&amp;&amp; !</span><span class="s1">cancelled</span><span class="s2">) </span><span class="s1">setSheetHeight</span><span class="s2">(</span><span class="s1">ViewGroup</span><span class="s2">.</span><span class="s1">LayoutParams</span><span class="s2">.</span><span class="s1">WRAP_CONTENT</span><span class="s2">);</span>
+            <span class="s2">}</span>
+        <span class="s2">});</span>
+        <span class="s1">sheetAnim</span><span class="s2">.</span><span class="s1">start</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private int </span><span class="s1">dp</span><span class="s2">(</span><span class="s0">int </span><span class="s1">value</span><span class="s2">) {</span>
+        <span class="s0">return </span><span class="s1">Math</span><span class="s2">.</span><span class="s1">round</span><span class="s2">(</span><span class="s1">value </span><span class="s2">* </span><span class="s1">getResources</span><span class="s2">().</span><span class="s1">getDisplayMetrics</span><span class="s2">().</span><span class="s1">density</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">signOut</span><span class="s2">() {</span>
+        <span class="s1">session</span><span class="s2">.</span><span class="s1">clear</span><span class="s2">();                               </span><span class="s5">// signed out locally right away</span>
+        <span class="s1">CredentialManager</span><span class="s2">.</span><span class="s1">create</span><span class="s2">(</span><span class="s0">this</span><span class="s2">).</span><span class="s1">clearCredentialStateAsync</span><span class="s2">(</span>
+                <span class="s0">new </span><span class="s1">ClearCredentialStateRequest</span><span class="s2">(),</span>
+                <span class="s0">new </span><span class="s1">CancellationSignal</span><span class="s2">(),</span>
+                <span class="s1">ContextCompat</span><span class="s2">.</span><span class="s1">getMainExecutor</span><span class="s2">(</span><span class="s0">this</span><span class="s2">),</span>
+                <span class="s0">new </span><span class="s1">CredentialManagerCallback</span><span class="s2">&lt;&gt;() {</span>
+                    <span class="s1">@Override</span>
+                    <span class="s0">public void </span><span class="s1">onResult</span><span class="s2">(</span><span class="s1">Void result</span><span class="s2">) { </span><span class="s1">openLogin</span><span class="s2">(); }</span>
+
+                    <span class="s1">@Override</span>
+                    <span class="s0">public void </span><span class="s1">onError</span><span class="s2">(</span><span class="s1">@NonNull ClearCredentialException e</span><span class="s2">) {</span>
+                        <span class="s1">Log</span><span class="s2">.</span><span class="s1">w</span><span class="s2">(</span><span class="s1">TAG</span><span class="s2">, </span><span class="s3">&quot;clearCredentialState failed&quot;</span><span class="s2">, </span><span class="s1">e</span><span class="s2">);</span>
+                        <span class="s1">openLogin</span><span class="s2">();</span>
+                    <span class="s2">}</span>
+                <span class="s2">});</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">openLogin</span><span class="s2">() {</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">isFinishing</span><span class="s2">()) </span><span class="s0">return</span><span class="s2">;</span>
+        <span class="s1">Intent i </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Intent</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">LoginActivity</span><span class="s2">.</span><span class="s0">class</span><span class="s2">);</span>
+        <span class="s1">i</span><span class="s2">.</span><span class="s1">addFlags</span><span class="s2">(</span><span class="s1">Intent</span><span class="s2">.</span><span class="s1">FLAG_ACTIVITY_NEW_TASK </span><span class="s2">| </span><span class="s1">Intent</span><span class="s2">.</span><span class="s1">FLAG_ACTIVITY_CLEAR_TASK</span><span class="s2">);</span>
+        <span class="s1">startActivity</span><span class="s2">(</span><span class="s1">i</span><span class="s2">);</span>
+        <span class="s1">finish</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s5">// ------------------------------------------------------------------ helpers</span>
+
+    <span class="s0">private void </span><span class="s1">showSettingsDialog</span><span class="s2">(</span><span class="s1">@StringRes </span><span class="s0">int </span><span class="s1">title</span><span class="s2">, </span><span class="s1">@StringRes </span><span class="s0">int </span><span class="s1">message</span><span class="s2">, </span><span class="s1">String settingsAction</span><span class="s2">) {</span>
+        <span class="s1">Intent intent </span><span class="s2">= </span><span class="s0">new </span><span class="s1">Intent</span><span class="s2">(</span><span class="s1">settingsAction</span><span class="s2">);</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">Settings</span><span class="s2">.</span><span class="s1">ACTION_APPLICATION_DETAILS_SETTINGS</span><span class="s2">.</span><span class="s1">equals</span><span class="s2">(</span><span class="s1">settingsAction</span><span class="s2">)) {</span>
+            <span class="s1">intent</span><span class="s2">.</span><span class="s1">setData</span><span class="s2">(</span><span class="s1">Uri</span><span class="s2">.</span><span class="s1">fromParts</span><span class="s2">(</span><span class="s3">&quot;package&quot;</span><span class="s2">, </span><span class="s1">getPackageName</span><span class="s2">(), </span><span class="s0">null</span><span class="s2">));</span>
+        <span class="s2">}</span>
+        <span class="s0">new </span><span class="s1">AlertDialog</span><span class="s2">.</span><span class="s1">Builder</span><span class="s2">(</span><span class="s0">this</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">setTitle</span><span class="s2">(</span><span class="s1">title</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">setMessage</span><span class="s2">(</span><span class="s1">message</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">setPositiveButton</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">btn_open_settings</span><span class="s2">, (</span><span class="s1">d</span><span class="s2">, </span><span class="s1">w</span><span class="s2">) </span><span class="s1">-&gt; </span><span class="s2">{</span>
+                    <span class="s0">try </span><span class="s2">{</span>
+                        <span class="s1">startActivity</span><span class="s2">(</span><span class="s1">intent</span><span class="s2">);</span>
+                    <span class="s2">} </span><span class="s0">catch </span><span class="s2">(</span><span class="s1">ActivityNotFoundException ignored</span><span class="s2">) {</span>
+                        <span class="s5">// no settings screen to open</span>
+                    <span class="s2">}</span>
+                <span class="s2">})</span>
+                <span class="s2">.</span><span class="s1">setNegativeButton</span><span class="s2">(</span><span class="s1">R</span><span class="s2">.</span><span class="s1">string</span><span class="s2">.</span><span class="s1">btn_not_now</span><span class="s2">, </span><span class="s0">null</span><span class="s2">)</span>
+                <span class="s2">.</span><span class="s1">show</span><span class="s2">();</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">showInfo</span><span class="s2">(</span><span class="s1">String text</span><span class="s2">) {</span>
+        <span class="s1">tvInfo</span><span class="s2">.</span><span class="s1">setText</span><span class="s2">(</span><span class="s1">text</span><span class="s2">);</span>
+        <span class="s1">tvInfo</span><span class="s2">.</span><span class="s1">setVisibility</span><span class="s2">(</span><span class="s1">View</span><span class="s2">.</span><span class="s1">VISIBLE</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">hideInfo</span><span class="s2">() {</span>
+        <span class="s1">tvInfo</span><span class="s2">.</span><span class="s1">setVisibility</span><span class="s2">(</span><span class="s1">View</span><span class="s2">.</span><span class="s1">GONE</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">hideKeyboard</span><span class="s2">() {</span>
+        <span class="s1">InputMethodManager imm </span><span class="s2">= (</span><span class="s1">InputMethodManager</span><span class="s2">) </span><span class="s1">getSystemService</span><span class="s2">(</span><span class="s1">Context</span><span class="s2">.</span><span class="s1">INPUT_METHOD_SERVICE</span><span class="s2">);</span>
+        <span class="s1">View focus </span><span class="s2">= </span><span class="s1">getCurrentFocus</span><span class="s2">();</span>
+        <span class="s0">if </span><span class="s2">(</span><span class="s1">imm </span><span class="s2">!= </span><span class="s0">null </span><span class="s2">&amp;&amp; </span><span class="s1">focus </span><span class="s2">!= </span><span class="s0">null</span><span class="s2">) </span><span class="s1">imm</span><span class="s2">.</span><span class="s1">hideSoftInputFromWindow</span><span class="s2">(</span><span class="s1">focus</span><span class="s2">.</span><span class="s1">getWindowToken</span><span class="s2">(), </span><span class="s4">0</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">private void </span><span class="s1">toast</span><span class="s2">(</span><span class="s1">@StringRes </span><span class="s0">int </span><span class="s1">message</span><span class="s2">, </span><span class="s1">Object... args</span><span class="s2">) {</span>
+        <span class="s1">Toast</span><span class="s2">.</span><span class="s1">makeText</span><span class="s2">(</span><span class="s0">this</span><span class="s2">, </span><span class="s1">getString</span><span class="s2">(</span><span class="s1">message</span><span class="s2">, </span><span class="s1">args</span><span class="s2">), </span><span class="s1">Toast</span><span class="s2">.</span><span class="s1">LENGTH_LONG</span><span class="s2">).</span><span class="s1">show</span><span class="s2">();</span>
+    <span class="s2">}</span>
+<span class="s2">}</span></pre>
+</body>
+</html>

@@ -1,0 +1,1232 @@
+kind,brand,model,engine_cc,fuel,power_hp,clearance_mm,body,payload_kg,origin,confidence
+BIKE,Aprilia,Tuareg 660,659,petrol,80,,adventure,,Imported,medium
+BIKE,Benelli,502C,500,petrol,47,,cruiser,,Imported,medium
+BIKE,Benelli,TRK 502X,500,petrol,47,,adventure,,Imported,medium
+BIKE,Benelli,TRK 702,702,petrol,70,,adventure,,Imported,medium
+BIKE,BMW,C 400 GT,350,petrol,34,,touring,,Imported,medium
+BIKE,BMW,F750GS,853,petrol,77,,adventure,,Imported,medium
+BIKE,BMW,F850GS,853,petrol,95,,adventure,,Imported,medium
+BIKE,BMW,F850GS Adventure,853,petrol,95,,adventure,,Imported,medium
+BIKE,BMW,F900XR,895,petrol,105,,sport touring,,Imported,medium
+BIKE,BMW,G310GS,313,petrol,34,,adventure,,Imported,medium
+BIKE,BMW,K1600B,1649,petrol,160,,touring,,Imported,medium
+BIKE,BMW,K1600GT,1649,petrol,160,,touring,,Imported,medium
+BIKE,BMW,K1600GTL,1649,petrol,160,,touring,,Imported,medium
+BIKE,BMW,R1200GS,1170,petrol,125,,adventure,,Imported,medium
+BIKE,BMW,R1250GS Adventure,1254,petrol,136,,adventure,,Imported,medium
+BIKE,BMW,R1250RT,1254,petrol,136,,touring,,Imported,medium
+BIKE,BMW,R1300GS,1300,petrol,145,,adventure,,Imported,medium
+BIKE,BMW,R18,1802,petrol,91,,cruiser,,Imported,medium
+BIKE,BMW,S1000XR,999,petrol,165,,sport touring,,Imported,medium
+BIKE,CFMoto,450MT,449,petrol,44,,adventure,,Imported,medium
+BIKE,CFMoto,650GT,649,petrol,60,,sport touring,,Imported,medium
+BIKE,CFMoto,650MT,649,petrol,60,,adventure,,Imported,medium
+BIKE,CFMoto,700MT,693,petrol,75,,adventure,,Imported,medium
+BIKE,CFMoto,800MT,799,petrol,94,,adventure,,Imported,medium
+BIKE,Ducati,DesertX,937,petrol,110,250,adventure,,Imported,medium
+BIKE,Ducati,Diavel 1260,1262,petrol,159,,cruiser,,Imported,medium
+BIKE,Ducati,Multistrada 1260,1262,petrol,158,,adventure,,Imported,medium
+BIKE,Ducati,Multistrada 950,937,petrol,113,,adventure,,Imported,medium
+BIKE,Ducati,Multistrada V4,1158,petrol,170,,adventure,,Imported,medium
+BIKE,Ducati,Scrambler Desert Sled,803,petrol,73,,scrambler,,Imported,medium
+BIKE,Ducati,XDiavel,1262,petrol,156,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Breakout 114,1868,petrol,94,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Fat Bob 114,1868,petrol,94,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Fat Boy 114,1868,petrol,94,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Forty-Eight,1202,petrol,67,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Heritage Classic 114,1868,petrol,94,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Iron 883,883,petrol,50,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Low Rider S,1868,petrol,94,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Nightster,975,petrol,90,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Pan America 1250,1252,petrol,150,,adventure,,Imported,medium
+BIKE,Harley-Davidson,Road Glide,1868,petrol,94,,touring,,Imported,medium
+BIKE,Harley-Davidson,Road King,1746,petrol,86,,touring,,Imported,medium
+BIKE,Harley-Davidson,Softail Standard,1746,petrol,86,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Sportster S,1252,petrol,121,,cruiser,,Imported,medium
+BIKE,Harley-Davidson,Street Glide,1868,petrol,94,,touring,,Imported,medium
+BIKE,Harley-Davidson,Ultra Limited,1868,petrol,94,,touring,,Imported,medium
+BIKE,Hi Speed,Alpha 100,97,petrol,7,,commuter,,Local assembled,low
+BIKE,Hi Speed,Infinity 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,Hi Speed,Infinity 150,149,petrol,11,,commuter,,Local assembled,low
+BIKE,Hi Speed,SR 125,124,petrol,11,,commuter,,Local assembled,low
+BIKE,Hi Speed,SR 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,Honda,CB 125F,125,petrol,11,,commuter,,Local assembled,medium
+BIKE,Honda,CB 150F,149,petrol,14,,commuter,,Local assembled,medium
+BIKE,Honda,CB500X,471,petrol,47,,adventure,,Imported,medium
+BIKE,Honda,CD 70,72,petrol,6,,commuter,,Local assembled,medium
+BIKE,Honda,CD 70 Dream,72,petrol,6,,commuter,,Local assembled,medium
+BIKE,Honda,CG 125,124,petrol,11,,commuter,,Local assembled,medium
+BIKE,Honda,CG 125 Special Edition,124,petrol,11,,commuter,,Local assembled,medium
+BIKE,Honda,CRF300L,286,petrol,27,,dual-sport,,Imported,medium
+BIKE,Honda,Gold Wing,1833,petrol,126,,touring,,Imported,medium
+BIKE,Honda,NC750X,745,petrol,58,,adventure,,Imported,medium
+BIKE,Honda,NT1100,1084,petrol,102,,sport touring,,Imported,medium
+BIKE,Honda,NX500,471,petrol,47,,adventure,,Imported,medium
+BIKE,Honda,Pridor,97,petrol,8,,commuter,,Local assembled,medium
+BIKE,Honda,Rebel 1100,1084,petrol,87,,cruiser,,Imported,medium
+BIKE,Honda,Rebel 500,471,petrol,46,,cruiser,,Imported,medium
+BIKE,Honda,XL750 Transalp,755,petrol,90,210,adventure,,Imported,medium
+BIKE,Husqvarna,Norden 901,889,petrol,105,,adventure,,Imported,low
+BIKE,Indian,Challenger,1768,petrol,122,,touring,,Imported,medium
+BIKE,Indian,Chief Dark Horse,1890,petrol,100,,cruiser,,Imported,medium
+BIKE,Indian,Chieftain,1811,petrol,90,,touring,,Imported,medium
+BIKE,Indian,Roadmaster,1811,petrol,90,,touring,,Imported,medium
+BIKE,Indian,Scout,1133,petrol,100,,cruiser,,Imported,medium
+BIKE,Indian,Scout Bobber,1133,petrol,100,,cruiser,,Imported,medium
+BIKE,Indian,Springfield,1811,petrol,90,,touring,,Imported,medium
+BIKE,Kawasaki,Concours 14,1352,petrol,153,,sport touring,,Imported,medium
+BIKE,Kawasaki,KLR650,652,petrol,40,,dual-sport,,Imported,medium
+BIKE,Kawasaki,Ninja 1000SX,1043,petrol,140,,sport touring,,Imported,medium
+BIKE,Kawasaki,Ninja H2 SX,998,petrol,200,,sport touring,,Imported,medium
+BIKE,Kawasaki,Versys 1000,1043,petrol,120,,adventure,,Imported,medium
+BIKE,Kawasaki,Versys 650,649,petrol,67,,adventure,,Imported,medium
+BIKE,Kawasaki,Versys-X 300,296,petrol,39,,adventure,,Imported,medium
+BIKE,Kawasaki,Vulcan 900,903,petrol,50,,cruiser,,Imported,medium
+BIKE,Kawasaki,Vulcan S,649,petrol,61,,cruiser,,Imported,medium
+BIKE,KTM,1090 Adventure,1050,petrol,125,,adventure,,Imported,medium
+BIKE,KTM,1290 Super Adventure S,1301,petrol,160,,adventure,,Imported,medium
+BIKE,KTM,1290 Super Duke GT,1301,petrol,175,,sport touring,,Imported,medium
+BIKE,KTM,250 Adventure,248,petrol,31,,adventure,,Imported,medium
+BIKE,KTM,390 Adventure,373,petrol,43,200,adventure,,Imported,medium
+BIKE,KTM,790 Adventure,799,petrol,95,233,adventure,,Imported,medium
+BIKE,KTM,890 Adventure,889,petrol,105,233,adventure,,Imported,medium
+BIKE,Metro,MR 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,Metro,MR 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,Moto Guzzi,California 1400 Touring,1380,petrol,96,,touring,,Imported,medium
+BIKE,Moto Guzzi,Stelvio,1151,petrol,105,,adventure,,Imported,medium
+BIKE,Moto Guzzi,V100 Mandello,1042,petrol,115,,sport touring,,Imported,medium
+BIKE,Moto Guzzi,V85 TT,853,petrol,80,,adventure,,Imported,medium
+BIKE,Moto Morini,X-Cape 1200,1187,petrol,129,,adventure,,Imported,low
+BIKE,Moto Morini,X-Cape 650,649,petrol,60,,adventure,,Imported,low
+BIKE,MV Agusta,Turismo Veloce 800,798,petrol,110,,sport touring,,Imported,low
+BIKE,Road Prince,RP 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,Road Prince,RP 125,125,petrol,9,,commuter,,Local assembled,medium
+BIKE,Road Prince,RP 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,Road Prince,Wego 150,150,petrol,9,,commuter,,Local assembled,medium
+BIKE,Royal Enfield,Himalayan 450,452,petrol,40,230,adventure,,Imported,medium
+BIKE,Royal Enfield,Meteor 350,349,petrol,20,,cruiser,,Imported,medium
+BIKE,Royal Enfield,Scram 411,411,petrol,24,,adventure,,Imported,medium
+BIKE,Royal Enfield,Shotgun 650,648,petrol,47,,cruiser,,Imported,medium
+BIKE,Royal Enfield,Super Meteor 650,648,petrol,47,,cruiser,,Imported,medium
+BIKE,Royal Enfield,Thunderbird 350,346,petrol,20,,cruiser,,Imported,low
+BIKE,Super Power,Archi 150,150,petrol,11,,commuter,,Local assembled,low
+BIKE,Super Power,SP 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,Super Power,SP 125,125,petrol,9,,commuter,,Local assembled,medium
+BIKE,Super Power,SP 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,Super Star,Falcon 150,149,petrol,10,,commuter,,Local assembled,low
+BIKE,Super Star,SS 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,Super Star,SS 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,Suzuki,Boulevard M109R,1783,petrol,125,,cruiser,,Imported,medium
+BIKE,Suzuki,GD 110S,111,petrol,9,,commuter,,Local assembled,medium
+BIKE,Suzuki,Gixxer 155,155,petrol,14,,commuter,,Local assembled,medium
+BIKE,Suzuki,GN 125,125,petrol,10,,commuter,,Local assembled,medium
+BIKE,Suzuki,GR 150,149,petrol,13,,commuter,,Local assembled,medium
+BIKE,Suzuki,GS 150,146,petrol,12,,commuter,,Local assembled,medium
+BIKE,Suzuki,GS 150 SE,146,petrol,12,,commuter,,Local assembled,low
+BIKE,Suzuki,GSX-S1000GT,999,petrol,150,,sport touring,,Imported,medium
+BIKE,Suzuki,Intruder 150,155,petrol,14,,cruiser,,Imported,low
+BIKE,Suzuki,V-Strom 1050,1037,petrol,106,,adventure,,Imported,medium
+BIKE,Suzuki,V-Strom 250,248,petrol,26,,adventure,,Imported,medium
+BIKE,Suzuki,V-Strom 650,645,petrol,70,,adventure,,Imported,medium
+BIKE,Triumph,Bobber,1200,petrol,77,,cruiser,,Imported,medium
+BIKE,Triumph,Scrambler 1200 XE,1200,petrol,90,,scrambler,,Imported,medium
+BIKE,Triumph,Scrambler 900,900,petrol,65,,scrambler,,Imported,medium
+BIKE,Triumph,Speedmaster,1200,petrol,77,,cruiser,,Imported,medium
+BIKE,Triumph,Tiger 1200 GT,1160,petrol,148,,adventure,,Imported,medium
+BIKE,Triumph,Tiger 1200 Rally,1160,petrol,148,,adventure,,Imported,medium
+BIKE,Triumph,Tiger 800 XCx,799,petrol,94,,adventure,,Imported,medium
+BIKE,Triumph,Tiger 850 Sport,888,petrol,84,,adventure,,Imported,medium
+BIKE,Triumph,Tiger 900 Rally,888,petrol,106,240,adventure,,Imported,medium
+BIKE,Triumph,Tiger Sport 660,660,petrol,80,,sport touring,,Imported,medium
+BIKE,Unique,Crazer 150,150,petrol,11,,commuter,,Local assembled,low
+BIKE,Unique,UD 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,Unique,UD 125 Euro II,125,petrol,9,,commuter,,Local assembled,medium
+BIKE,Unique,UD 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,United,US 100,100,petrol,7,,commuter,,Local assembled,medium
+BIKE,United,US 125,125,petrol,9,,commuter,,Local assembled,medium
+BIKE,United,US 150,150,petrol,11,,commuter,,Local assembled,medium
+BIKE,United,US 70,70,petrol,5,,commuter,,Local assembled,medium
+BIKE,Vespa,GTS 300,278,petrol,24,,scooter,,Imported,low
+BIKE,Vespa,Primavera 150,155,petrol,12,,scooter,,Imported,low
+BIKE,Voge,300 Rally,292,petrol,28,,adventure,,Imported,low
+BIKE,Voge,500DS,471,petrol,47,,adventure,,Imported,low
+BIKE,Voge,525ACX,494,petrol,47,,adventure,,Imported,low
+BIKE,Voge,650DS,649,petrol,60,,adventure,,Imported,low
+BIKE,Yamaha,Aerox 155,155,petrol,15,,scooter,,Imported,low
+BIKE,Yamaha,Bolt R-Spec,942,petrol,52,,cruiser,,Imported,medium
+BIKE,Yamaha,FJR1300,1298,petrol,146,,sport touring,,Imported,medium
+BIKE,Yamaha,NMAX 155,155,petrol,15,,scooter,,Imported,low
+BIKE,Yamaha,Ray ZR 125,125,petrol,8,,scooter,,Imported,low
+BIKE,Yamaha,Super Tenere 1200,1199,petrol,110,,adventure,,Imported,medium
+BIKE,Yamaha,Tenere 700,689,petrol,72,240,adventure,,Imported,medium
+BIKE,Yamaha,Tracer 7,689,petrol,74,,sport touring,,Imported,medium
+BIKE,Yamaha,Tracer 9 GT,890,petrol,119,,sport touring,,Imported,medium
+BIKE,Yamaha,YB 125Z-DX,125,petrol,10,,commuter,,Local assembled,medium
+BIKE,Yamaha,YBR 125,125,petrol,10,,commuter,,Local assembled,medium
+BIKE,Yamaha,YBR 125G,125,petrol,10,,commuter,,Local assembled,medium
+BIKE,Zontes,310X,312,petrol,34,,adventure,,Imported,low
+BIKE,Zontes,350T,348,petrol,39,,touring,,Imported,low
+BIKE,Zontes,350X,348,petrol,39,,adventure,,Imported,low
+BUS,Toyota,Coaster,4164,diesel,150,,bus,,Imported,low
+CAR,Acura,ILX 2.4,2354,petrol,201,,sedan,,Imported,low
+CAR,Acura,MDX 3.5,3471,petrol,290,,SUV,,Imported,medium
+CAR,Acura,MDX Type S,2997,petrol,355,,SUV,,Imported,medium
+CAR,Acura,RDX 2.0T,1996,petrol,272,,crossover,,Imported,medium
+CAR,Acura,RLX Sport Hybrid,3471,hybrid,377,,sedan,,Imported,low
+CAR,Acura,TLX 2.0T,1996,petrol,272,,sedan,,Imported,medium
+CAR,Acura,TLX Type S,2997,petrol,355,,sedan,,Imported,medium
+CAR,Alfa Romeo,Giulia 2.0T,1995,petrol,276,,sedan,,Imported,medium
+CAR,Alfa Romeo,Giulia Quadrifoglio,2891,petrol,505,,sedan,,Imported,medium
+CAR,Alfa Romeo,Giulietta,1368,petrol,170,,hatchback,,Imported,medium
+CAR,Alfa Romeo,Stelvio 2.0T,1995,petrol,276,,crossover,,Imported,medium
+CAR,Alfa Romeo,Stelvio Quadrifoglio,2891,petrol,505,,SUV,,Imported,medium
+CAR,Alfa Romeo,Tonale,1469,hybrid,160,,crossover,,Imported,low
+CAR,Aston Martin,DBX,3982,petrol,542,,SUV,,Imported,medium
+CAR,Aston Martin,DBX707,3982,petrol,697,,SUV,,Imported,medium
+CAR,Aston Martin,Rapide S,5935,petrol,552,,sedan,,Imported,medium
+CAR,Audi,A1,999,petrol,116,,hatchback,,Imported,low
+CAR,Audi,A3,1395,petrol,150,,sedan,,Imported,low
+CAR,Audi,A4,1984,petrol,190,,sedan,,Imported,low
+CAR,Audi,A4 allroad,1984,petrol,252,,wagon,,Imported,medium
+CAR,Audi,A6,1984,petrol,245,,sedan,,Imported,low
+CAR,Audi,A6 allroad,2995,petrol,340,,wagon,,Imported,medium
+CAR,Audi,A7,2995,petrol,340,,sedan,,Imported,low
+CAR,Audi,A8,2995,petrol,340,,sedan,,Imported,low
+CAR,Audi,e-tron,,electric,408,,SUV,,Imported,low
+CAR,Audi,e-tron GT,,electric,469,,coupe sedan,,Imported,medium
+CAR,Audi,Q2,999,petrol,116,,crossover,,Imported,low
+CAR,Audi,Q3,1395,petrol,150,,crossover,,Imported,low
+CAR,Audi,Q4 e-tron,,electric,299,,crossover,,Imported,low
+CAR,Audi,Q5,1984,petrol,249,,SUV,,Imported,low
+CAR,Audi,Q7,2995,petrol,340,,SUV,,Imported,low
+CAR,Audi,Q8,2995,petrol,340,,SUV,,Imported,low
+CAR,Audi,RS Q8,3996,petrol,600,,SUV,,Imported,medium
+CAR,Audi,RS3,2480,petrol,400,,sedan,,Imported,low
+CAR,Audi,RS4 Avant,2894,petrol,450,,wagon,,Imported,medium
+CAR,Audi,RS6,3996,petrol,600,,wagon,,Imported,low
+CAR,Audi,RS7 Sportback,3996,petrol,600,,coupe sedan,,Imported,medium
+CAR,Audi,S3,1984,petrol,310,,sedan,,Imported,medium
+CAR,Audi,S4,2995,petrol,354,,sedan,,Imported,medium
+CAR,Audi,S6,2894,petrol,450,,sedan,,Imported,medium
+CAR,Audi,S8,3996,petrol,563,,sedan,,Imported,medium
+CAR,Audi,SQ5,2995,petrol,354,,SUV,,Imported,medium
+CAR,Audi,SQ7,3996,petrol,507,,SUV,,Imported,medium
+CAR,BAIC,BJ40 Plus,1998,petrol,224,,SUV,,Local/Imported,low
+CAR,BAIC,X7,1499,petrol,156,,SUV,,Local/Imported,low
+CAR,Bentley,Bentayga Speed,5950,petrol,626,,SUV,,Imported,medium
+CAR,Bentley,Bentayga V8,3996,petrol,542,,SUV,,Imported,medium
+CAR,Bentley,Flying Spur V8,3996,petrol,542,,sedan,,Imported,medium
+CAR,Bentley,Mulsanne,6752,petrol,505,,sedan,,Imported,medium
+CAR,BMW,118i,1499,petrol,140,,hatchback,,Imported,low
+CAR,BMW,120i,1998,petrol,178,,hatchback,,Imported,medium
+CAR,BMW,218i Gran Coupe,1499,petrol,136,,coupe sedan,,Imported,medium
+CAR,BMW,220i,1998,petrol,184,,coupe sedan,,Imported,low
+CAR,BMW,320d,1995,diesel,190,,sedan,,Imported,medium
+CAR,BMW,320i,1998,petrol,184,140,sedan,,Imported,low
+CAR,BMW,328i,1997,petrol,245,,sedan,,Imported,medium
+CAR,BMW,330i,1998,petrol,258,142,sedan,,Imported,low
+CAR,BMW,340i,2998,petrol,340,140,sedan,,Imported,low
+CAR,BMW,520i,1998,petrol,184,,sedan,,Imported,low
+CAR,BMW,528i,1997,petrol,245,,sedan,,Imported,medium
+CAR,BMW,530e,1998,hybrid,292,,sedan,,Imported,medium
+CAR,BMW,530i,1998,petrol,252,,sedan,,Imported,low
+CAR,BMW,540i,2998,petrol,340,,sedan,,Imported,low
+CAR,BMW,730Li,1998,petrol,258,,sedan,,Imported,low
+CAR,BMW,740i,2998,petrol,335,,sedan,,Imported,low
+CAR,BMW,740Li,2998,petrol,326,,sedan,,Imported,low
+CAR,BMW,750i,4395,petrol,530,,sedan,,Imported,low
+CAR,BMW,i3,,electric,170,,hatchback,,Imported,medium
+CAR,BMW,i4 eDrive40,,electric,340,,sedan,,Imported,low
+CAR,BMW,i5 eDrive40,,electric,340,,sedan,,Imported,low
+CAR,BMW,i7 xDrive60,,electric,544,,sedan,,Imported,low
+CAR,BMW,iX xDrive40,,electric,322,,SUV,,Imported,low
+CAR,BMW,iX1 xDrive30,,electric,313,,crossover,,Imported,low
+CAR,BMW,iX3,,electric,286,,SUV,,Imported,low
+CAR,BMW,M135i xDrive,1998,petrol,306,,hatchback,,Imported,medium
+CAR,BMW,M3,2993,petrol,480,,sedan,,Imported,low
+CAR,BMW,M340i,2998,petrol,374,,sedan,,Imported,low
+CAR,BMW,M5,4395,petrol,600,,sedan,,Imported,low
+CAR,BMW,M550i xDrive,4395,petrol,523,,sedan,,Imported,medium
+CAR,BMW,M760Li xDrive,6592,petrol,609,,sedan,,Imported,medium
+CAR,BMW,X1 sDrive18i,1499,petrol,136,183,SUV,,Imported,low
+CAR,BMW,X2,1499,petrol,140,,crossover,,Imported,low
+CAR,BMW,X3 M40i,2998,petrol,360,,SUV,,Imported,medium
+CAR,BMW,X3 xDrive30i,1998,petrol,252,204,SUV,,Imported,low
+CAR,BMW,X4,1998,petrol,252,,SUV coupe,,Imported,low
+CAR,BMW,X5 M,4395,petrol,600,,SUV,,Imported,low
+CAR,BMW,X5 xDrive30d,2993,diesel,265,,SUV,,Imported,medium
+CAR,BMW,X5 xDrive40i,2998,petrol,340,209,SUV,,Imported,low
+CAR,BMW,X5 xDrive45e,2998,hybrid,394,,SUV,,Imported,low
+CAR,BMW,X6,2998,petrol,340,,SUV coupe,,Imported,low
+CAR,BMW,X6 M,4395,petrol,567,,SUV coupe,,Imported,medium
+CAR,BMW,X7 M60i,4395,petrol,523,,SUV,,Imported,medium
+CAR,BMW,X7 xDrive40i,2998,petrol,340,221,SUV,,Imported,low
+CAR,BMW,XM,4395,hybrid,644,,SUV,,Imported,low
+CAR,Buick,Enclave,3564,petrol,310,,SUV,,Imported,medium
+CAR,Buick,Encore 1.4T,1364,petrol,138,,crossover,,Imported,medium
+CAR,Buick,Envision 2.0T,1998,petrol,252,,crossover,,Imported,medium
+CAR,BYD,Atto 2,,electric,174,150,crossover,,Imported,medium
+CAR,BYD,Atto 3,,electric,204,175,crossover,,Imported,low
+CAR,BYD,Seal,,electric,308,,sedan,,Local/Imported,low
+CAR,BYD,Sealion 6 PHEV,1498,hybrid,319,,crossover,,Local/Imported,medium
+CAR,BYD,Shark 6,1497,hybrid,436,230,pickup,,Imported,medium
+CAR,Cadillac,CT4 2.0T,1998,petrol,237,,sedan,,Imported,medium
+CAR,Cadillac,CT5 2.0T,1998,petrol,237,,sedan,,Imported,medium
+CAR,Cadillac,Escalade 6.2,6162,petrol,420,,SUV,,Imported,medium
+CAR,Cadillac,Lyriq,,electric,340,,crossover,,Imported,low
+CAR,Cadillac,XT4,1998,petrol,237,,crossover,,Imported,medium
+CAR,Cadillac,XT5,3649,petrol,310,,crossover,,Imported,medium
+CAR,Cadillac,XT6,3649,petrol,310,,SUV,,Imported,medium
+CAR,Changan,Alsvin 1.5,1499,petrol,100,160,sedan,,Local assembled,medium
+CAR,Changan,CS35 Plus,1598,petrol,126,,crossover,,Local/Imported,low
+CAR,Changan,CS75 Plus,1498,petrol,181,,SUV,,Local/Imported,low
+CAR,Changan,Eado Plus,1598,petrol,126,,sedan,,Local/Imported,low
+CAR,Changan,Hunter,1998,petrol,215,,pickup,,Local/Imported,low
+CAR,Changan,Lumin,,electric,41,,mini EV,,Local/Imported,low
+CAR,Changan,Oshan X7 1.5T,1498,petrol,187,190,SUV,,Local assembled,medium
+CAR,Changan,UNI-S,1498,petrol,181,,crossover,,Local/Imported,low
+CAR,Chery,Tiggo 4 Pro,1498,petrol,114,170,crossover,,Local assembled,medium
+CAR,Chery,Tiggo 7 PHEV,1498,hybrid,342,,SUV,,Local assembled,medium
+CAR,Chery,Tiggo 7 Pro,1498,petrol,147,,SUV,,Local/Imported,low
+CAR,Chery,Tiggo 8 PHEV,1498,hybrid,496,,SUV,,Local assembled,low
+CAR,Chery,Tiggo 8 Pro,1598,petrol,197,,SUV,,Local/Imported,low
+CAR,Chery,Tiggo 9 PHEV,1498,hybrid,610,,SUV,,Local assembled,medium
+CAR,Chevrolet,Aveo,1398,petrol,100,,sedan,,Imported,low
+CAR,Chevrolet,Bolt EV,,electric,200,,hatchback,,Imported,medium
+CAR,Chevrolet,Captiva,2384,petrol,167,,SUV,,Imported,low
+CAR,Chevrolet,Colorado 2.8 Diesel,2776,diesel,200,,pickup,,Imported,medium
+CAR,Chevrolet,Cruze 1.4T,1399,petrol,153,,sedan,,Imported,medium
+CAR,Chevrolet,Cruze 1.8,1796,petrol,140,,sedan,,Imported,medium
+CAR,Chevrolet,Equinox 1.5T,1498,petrol,170,,crossover,,Imported,medium
+CAR,Chevrolet,Malibu 1.5T,1490,petrol,163,,sedan,,Imported,medium
+CAR,Chevrolet,Malibu 2.0T,1998,petrol,250,,sedan,,Imported,medium
+CAR,Chevrolet,Silverado 5.3,5328,petrol,355,,pickup,,Imported,medium
+CAR,Chevrolet,Spark,995,petrol,68,,hatchback,,Imported,medium
+CAR,Chevrolet,Suburban 5.3,5328,petrol,355,,SUV,,Imported,medium
+CAR,Chevrolet,Tahoe 5.3,5328,petrol,355,,SUV,,Imported,medium
+CAR,Chevrolet,Trailblazer 1.3T,1332,petrol,155,,crossover,,Imported,medium
+CAR,Chevrolet,Traverse,3564,petrol,310,,SUV,,Imported,medium
+CAR,Chrysler,300 3.6,3604,petrol,292,,sedan,,Imported,medium
+CAR,Chrysler,300C 5.7,5654,petrol,363,,sedan,,Imported,medium
+CAR,Chrysler,Pacifica,3604,petrol,287,,MPV,,Imported,medium
+CAR,Citroen,C3 1.2,1199,petrol,82,,hatchback,,Imported,medium
+CAR,Citroen,C3 Aircross 1.2T,1199,petrol,110,,crossover,,Imported,medium
+CAR,Citroen,C4 1.2T,1199,petrol,130,,crossover,,Imported,medium
+CAR,Citroen,C5 Aircross 1.6T,1598,petrol,180,,crossover,,Imported,medium
+CAR,Cupra,Born,,electric,231,,hatchback,,Imported,medium
+CAR,Cupra,Formentor VZ,1984,petrol,310,,crossover,,Imported,medium
+CAR,Daewoo,Lanos,1498,petrol,86,,sedan,,Imported,low
+CAR,Daewoo,Matiz,796,petrol,51,,hatchback,,Imported,low
+CAR,Daewoo,Nexia,1498,petrol,80,,sedan,,Imported,low
+CAR,Daewoo,Racer,1498,petrol,83,,sedan,,Imported,low
+CAR,Daewoo,Tico,796,petrol,41,,hatchback,,Imported,low
+CAR,Daihatsu,Boon,996,petrol,69,,hatchback,,Imported,low
+CAR,Daihatsu,Cast,658,petrol,52,,kei car,,Imported,low
+CAR,Daihatsu,Cuore,847,petrol,41,,hatchback,,Imported,low
+CAR,Daihatsu,Mira (JDM),660,petrol,52,150,kei car,,Imported,low
+CAR,Daihatsu,Mira e:S,658,petrol,52,,kei car,,Imported,low
+CAR,Daihatsu,Move,658,petrol,52,,kei car,,Imported,low
+CAR,Daihatsu,Rocky,996,petrol,98,,crossover,,Imported,low
+CAR,Daihatsu,Taft,658,petrol,52,190,kei SUV,,Imported,medium
+CAR,Daihatsu,Tanto,658,petrol,52,,kei car,,Imported,low
+CAR,Daihatsu,Terios,1495,petrol,109,,SUV,,Imported,low
+CAR,Daihatsu,Terios Kid,659,petrol,64,,kei SUV,,Imported,low
+CAR,Daihatsu,Thor,996,petrol,69,,MPV,,Imported,low
+CAR,Daihatsu,Wake,658,petrol,52,,kei car,,Imported,low
+CAR,Deepal,S07,,electric,218,,crossover,,Local/Imported,low
+CAR,Denza,B8,1998,hybrid,603,,SUV,,Imported,low
+CAR,DFSK,Glory 500,1499,petrol,115,,SUV,,Local/Imported,low
+CAR,DFSK,Glory 580,1498,petrol,147,,SUV,,Local/Imported,low
+CAR,Dodge,Charger 3.6,3604,petrol,292,,sedan,,Imported,medium
+CAR,Dodge,Charger R/T,5654,petrol,370,,sedan,,Imported,medium
+CAR,Dodge,Charger SRT Hellcat,6166,petrol,707,,sedan,,Imported,medium
+CAR,Dodge,Durango 3.6,3604,petrol,293,,SUV,,Imported,medium
+CAR,Dodge,Durango R/T,5654,petrol,360,,SUV,,Imported,medium
+CAR,Dodge,Journey,3604,petrol,283,,crossover,,Imported,low
+CAR,FAW,Sirius S80,1498,petrol,111,,sedan,,Local/Imported,low
+CAR,FAW,V2,1342,petrol,93,,hatchback,,Local/Imported,low
+CAR,Ferrari,Purosangue,6496,petrol,715,,SUV,,Imported,medium
+CAR,Fiat,500,1242,petrol,69,,hatchback,,Imported,medium
+CAR,Fiat,500X,1332,petrol,150,,crossover,,Imported,medium
+CAR,Fiat,Panda,999,petrol,70,,hatchback,,Imported,medium
+CAR,Fiat,Tipo,1368,petrol,95,,sedan,,Imported,medium
+CAR,Ford,Bronco 2.3,2260,petrol,300,,SUV,,Imported,medium
+CAR,Ford,EcoSport,999,petrol,125,,crossover,,Imported,medium
+CAR,Ford,Edge 2.0T,1999,petrol,245,,crossover,,Imported,medium
+CAR,Ford,Escape 1.5 EcoBoost,1497,petrol,181,,crossover,,Imported,medium
+CAR,Ford,Everest 2.0 Bi-Turbo,1996,diesel,210,,SUV,,Imported,medium
+CAR,Ford,Expedition,3496,petrol,380,,SUV,,Imported,medium
+CAR,Ford,Explorer 2.3 EcoBoost,2261,petrol,300,,SUV,,Imported,medium
+CAR,Ford,Explorer ST,2956,petrol,400,,SUV,,Imported,medium
+CAR,Ford,F-150 3.5 EcoBoost,3496,petrol,400,,pickup,,Imported,medium
+CAR,Ford,F-150 5.0 V8,4951,petrol,400,,pickup,,Imported,medium
+CAR,Ford,Fiesta 1.0 EcoBoost,999,petrol,125,,hatchback,,Imported,medium
+CAR,Ford,Focus 1.5 EcoBoost,1498,petrol,150,,hatchback,,Imported,medium
+CAR,Ford,Focus ST,2261,petrol,280,,hatchback,,Imported,medium
+CAR,Ford,Kuga 1.5T,1498,petrol,150,,crossover,,Imported,medium
+CAR,Ford,Mustang Mach-E,,electric,346,,crossover,,Imported,medium
+CAR,Ford,Ranger 2.0 Bi-Turbo,1996,diesel,210,,pickup,,Imported,medium
+CAR,Ford,Ranger 3.2 Diesel,3198,diesel,200,,pickup,,Imported,medium
+CAR,Ford,Ranger Raptor,1996,diesel,213,,pickup,,Imported,medium
+CAR,Ford,Territory,1498,petrol,143,,crossover,,Imported,medium
+CAR,Foton,Tunland,2800,diesel,177,,pickup,,Local/Imported,low
+CAR,GAC,GS3 Emzoom,1498,petrol,114,,crossover,,Local/Imported,low
+CAR,GAC,GS8,1991,petrol,258,,SUV,,Local/Imported,low
+CAR,Geely,Azkarra,1477,petrol,177,,crossover,,Imported,low
+CAR,Geely,Coolray,1477,petrol,177,,crossover,,Imported,low
+CAR,Geely,Emgrand,1498,petrol,105,,sedan,,Imported,low
+CAR,Geely,Monjaro,1998,petrol,238,,SUV,,Imported,low
+CAR,Geely,Okavango,1477,petrol,177,,SUV,,Imported,low
+CAR,Genesis,G70 2.0T,1998,petrol,245,,sedan,,Imported,medium
+CAR,Genesis,G70 3.3T,3342,petrol,365,,sedan,,Imported,medium
+CAR,Genesis,G80 2.5T,2497,petrol,304,,sedan,,Imported,medium
+CAR,Genesis,G90 3.3T,3342,petrol,380,,sedan,,Imported,medium
+CAR,Genesis,GV60,,electric,314,,crossover,,Imported,low
+CAR,Genesis,GV70 2.5T,2497,petrol,304,,crossover,,Imported,medium
+CAR,Genesis,GV80 2.5T,2497,petrol,300,,SUV,,Imported,medium
+CAR,Genesis,GV80 3.5T,3470,petrol,380,,SUV,,Imported,medium
+CAR,GMC,Acadia,3564,petrol,310,,SUV,,Imported,medium
+CAR,GMC,Hummer EV,,electric,1000,,pickup,,Imported,low
+CAR,GMC,Sierra 5.3,5328,petrol,355,,pickup,,Imported,medium
+CAR,GMC,Terrain 1.5T,1498,petrol,170,,crossover,,Imported,medium
+CAR,GMC,Yukon 5.3,5328,petrol,355,,SUV,,Imported,medium
+CAR,GMC,Yukon Denali 6.2,6162,petrol,420,,SUV,,Imported,medium
+CAR,GWM,Cannon Alpha PHEV,1998,hybrid,402,,pickup,,Local/Imported,low
+CAR,Haval,H6 2.0T,1999,petrol,190,200,SUV,,Local assembled,medium
+CAR,Haval,H6 HEV,1499,hybrid,240,,SUV,,Local/Imported,low
+CAR,Haval,H6 PHEV,1498,hybrid,360,,SUV,,Local assembled,medium
+CAR,Haval,Jolion 1.5T,1497,petrol,143,175,crossover,,Local assembled,medium
+CAR,Haval,Jolion HEV,1498,hybrid,190,,crossover,,Local assembled,low
+CAR,Honda,Accord,1993,hybrid,143,,sedan,,Imported,low
+CAR,Honda,Accord 2.4,2354,petrol,177,,sedan,,Imported,low
+CAR,Honda,BR-V,1497,petrol,118,200,SUV/MPV,,Local assembled,medium
+CAR,Honda,City 1.2,1199,petrol,89,135,sedan,,Local assembled,medium
+CAR,Honda,City 1.3,1339,petrol,98,,sedan,,Local assembled,medium
+CAR,Honda,City 1.5 Aspire,1497,petrol,119,135,sedan,,Local assembled,medium
+CAR,Honda,Civic 1.5T,1498,petrol,173,135,sedan,,Local assembled,medium
+CAR,Honda,Civic 1.8 VTi Oriel,1799,petrol,140,135,sedan,,Local assembled,medium
+CAR,Honda,Civic Hatchback 1.5T,1498,petrol,182,,hatchback,,Imported,low
+CAR,Honda,Civic Type R,1996,petrol,320,,hatchback,,Imported,low
+CAR,Honda,CR-V,1498,petrol,190,,SUV,,Imported,low
+CAR,Honda,CR-V Hybrid,1993,hybrid,204,,SUV,,Imported,low
+CAR,Honda,Fit,1317,petrol,100,,hatchback,,Imported,low
+CAR,Honda,Fit Hybrid,1496,hybrid,137,,hatchback,,Imported,low
+CAR,Honda,Freed,1496,hybrid,110,,MPV,,Imported,low
+CAR,Honda,Grace,1496,hybrid,110,,sedan,,Imported,low
+CAR,Honda,HR-V,1799,petrol,140,195,SUV,,Local assembled,medium
+CAR,Honda,Insight,1339,hybrid,98,,hatchback,,Imported,low
+CAR,Honda,Legend,3471,hybrid,377,,sedan,,Imported,low
+CAR,Honda,N-Box,658,petrol,58,,kei car,,Imported,low
+CAR,Honda,N-One,658,petrol,58,,kei car,,Imported,low
+CAR,Honda,N-WGN (JDM),660,petrol,58,150,kei car,,Imported,low
+CAR,Honda,Odyssey,2356,petrol,175,,MPV,,Imported,low
+CAR,Honda,Odyssey Hybrid,1993,hybrid,212,,MPV,,Imported,low
+CAR,Honda,Pilot,3471,petrol,280,203,SUV,,Imported,low
+CAR,Honda,Shuttle Hybrid,1496,hybrid,137,,wagon,,Imported,low
+CAR,Honda,Stepwgn,1496,petrol,150,,MPV,,Imported,low
+CAR,Honda,Vezel (JDM),1496,hybrid,132,170,crossover,,Imported,low
+CAR,Honda,ZR-V,1498,petrol,177,,crossover,,Imported,low
+CAR,Hyundai,Accent 1.4,1368,petrol,100,,sedan,,Imported,medium
+CAR,Hyundai,Creta,1497,petrol,115,,crossover,,Local/Imported,low
+CAR,Hyundai,Elantra 1.6,1591,petrol,128,,sedan,,Imported,medium
+CAR,Hyundai,Elantra 2.0,1999,petrol,148,150,sedan,,Local assembled,medium
+CAR,Hyundai,Grand i10 1.2,1197,petrol,82,,hatchback,,Imported,medium
+CAR,Hyundai,i20 1.2,1197,petrol,83,,hatchback,,Imported,low
+CAR,Hyundai,i30 1.6,1591,petrol,128,,hatchback,,Imported,low
+CAR,Hyundai,Ioniq 5,,electric,217,,crossover,,Local/Imported,low
+CAR,Hyundai,Ioniq 5 N,,electric,641,,crossover,,Imported,low
+CAR,Hyundai,Ioniq 6,,electric,225,,sedan,,Imported,low
+CAR,Hyundai,Ioniq Hybrid,1580,hybrid,141,,hatchback,,Imported,low
+CAR,Hyundai,Kona,1598,petrol,177,,crossover,,Local/Imported,low
+CAR,Hyundai,Kona Electric,,electric,204,170,crossover,,Imported,medium
+CAR,Hyundai,Palisade 2.2 Diesel,2199,diesel,200,,SUV,,Imported,medium
+CAR,Hyundai,Palisade 3.8,3778,petrol,291,,SUV,,Imported,medium
+CAR,Hyundai,Santa Fe,2199,diesel,200,,SUV,,Local/Imported,low
+CAR,Hyundai,Santa Fe Hybrid,1598,hybrid,230,,SUV,,Imported,low
+CAR,Hyundai,Santro,999,petrol,62,165,hatchback,,Local/Imported,low
+CAR,Hyundai,Sonata 2.5,2497,petrol,191,,sedan,,Local/Imported,low
+CAR,Hyundai,Stargazer,1497,petrol,115,,MPV,,Imported,low
+CAR,Hyundai,Tucson 1.6T,1598,petrol,177,,crossover,,Imported,low
+CAR,Hyundai,Tucson 2.0,1999,petrol,157,172,SUV,,Local assembled,medium
+CAR,Hyundai,Tucson Hybrid,1598,hybrid,230,,crossover,,Imported,low
+CAR,Hyundai,Veloster Turbo,1591,petrol,201,,hatchback,,Imported,low
+CAR,Hyundai,Venue,998,petrol,120,,crossover,,Local/Imported,low
+CAR,Infiniti,Q50 2.0T,1991,petrol,208,,sedan,,Imported,medium
+CAR,Infiniti,Q50 3.0t,2997,petrol,300,,sedan,,Imported,medium
+CAR,Infiniti,Q70 3.7,3696,petrol,330,,sedan,,Imported,low
+CAR,Infiniti,QX50,1997,petrol,268,,crossover,,Imported,medium
+CAR,Infiniti,QX60,3498,petrol,295,,SUV,,Imported,medium
+CAR,Infiniti,QX80,5552,petrol,400,,SUV,,Imported,medium
+CAR,Isuzu,D-Max 3.0,2999,diesel,177,,pickup,,Local/Imported,low
+CAR,Isuzu,D-Max V-Cross 3.0,2999,diesel,190,,pickup,,Local/Imported,low
+CAR,Isuzu,MU-X 3.0,2999,diesel,190,235,SUV,,Imported,low
+CAR,JAC,T6,1998,diesel,150,,pickup,,Local/Imported,low
+CAR,JAC,T9,1998,diesel,190,,pickup,,Local/Imported,low
+CAR,Jaecoo,J5 EV,,electric,208,,crossover,,Local/Imported,medium
+CAR,Jaecoo,J6 EV,,electric,181,,crossover,,Local/Imported,low
+CAR,Jaecoo,J7 PHEV,1498,hybrid,342,,crossover,,Local/Imported,medium
+CAR,Jaguar,E-Pace,1997,petrol,247,,crossover,,Imported,medium
+CAR,Jaguar,F-Pace,1997,petrol,247,213,SUV,,Imported,medium
+CAR,Jaguar,F-Pace SVR,4999,petrol,550,,SUV,,Imported,medium
+CAR,Jaguar,I-Pace,,electric,394,,crossover,,Imported,medium
+CAR,Jaguar,XE,1997,petrol,247,,sedan,,Imported,medium
+CAR,Jaguar,XF,1997,petrol,247,,sedan,,Imported,medium
+CAR,Jaguar,XFR,4999,petrol,510,,sedan,,Imported,medium
+CAR,Jaguar,XJ,2995,petrol,340,,sedan,,Imported,medium
+CAR,Jeep,Cherokee 2.4,2360,petrol,180,,crossover,,Imported,medium
+CAR,Jeep,Compass 1.4T,1368,petrol,170,,crossover,,Imported,medium
+CAR,Jeep,Gladiator 3.6,3604,petrol,285,,pickup,,Imported,medium
+CAR,Jeep,Grand Cherokee 3.6,3604,petrol,293,,SUV,,Imported,medium
+CAR,Jeep,Grand Cherokee 5.7,5654,petrol,357,,SUV,,Imported,medium
+CAR,Jeep,Grand Cherokee SRT,6417,petrol,475,,SUV,,Imported,medium
+CAR,Jeep,Renegade 1.4T,1368,petrol,140,,crossover,,Imported,medium
+CAR,Jeep,Wrangler 2.0T,1995,petrol,270,,SUV,,Imported,medium
+CAR,Jeep,Wrangler 3.6,3604,petrol,285,,SUV,,Imported,medium
+CAR,Jeep,Wrangler Rubicon 392,6417,petrol,470,,SUV,,Imported,medium
+CAR,Jetour,Dashing,1598,petrol,197,,crossover,,Local/Imported,low
+CAR,Jetour,T2,1998,petrol,254,220,SUV,,Local/Imported,low
+CAR,Jetour,X70 1.5T,1498,petrol,147,190,SUV,,Local assembled,medium
+CAR,Kia,Carens,1497,petrol,115,,MPV,,Imported,low
+CAR,Kia,Carnival,2151,diesel,200,,MPV,,Local/Imported,low
+CAR,Kia,Cerato,1999,petrol,150,,sedan,,Local/Imported,low
+CAR,Kia,EV3,,electric,204,,crossover,,Imported,low
+CAR,Kia,EV6,,electric,229,,crossover,,Local/Imported,low
+CAR,Kia,EV9,,electric,379,,SUV,,Imported,low
+CAR,Kia,Mohave 3.0 Diesel,2959,diesel,260,,SUV,,Imported,low
+CAR,Kia,Niro EV,,electric,201,,crossover,,Imported,medium
+CAR,Kia,Niro Hybrid,1580,hybrid,141,,crossover,,Imported,medium
+CAR,Kia,Optima/K5 2.0,1999,petrol,152,,sedan,,Imported,low
+CAR,Kia,Picanto 1.0,998,petrol,66,140,hatchback,,Local assembled,medium
+CAR,Kia,Rio,1396,petrol,100,,sedan,,Local/Imported,low
+CAR,Kia,Seltos,1497,petrol,115,,SUV,,Local/Imported,low
+CAR,Kia,Sorento,2497,petrol,191,,SUV,,Local/Imported,low
+CAR,Kia,Sorento 2.2 Diesel,2199,diesel,200,,SUV,,Imported,medium
+CAR,Kia,Sorento Hybrid,1598,hybrid,230,,SUV,,Imported,low
+CAR,Kia,Soul,1591,petrol,128,,crossover,,Imported,low
+CAR,Kia,Sportage 1.6T,1598,petrol,177,,crossover,,Imported,low
+CAR,Kia,Sportage 1.6T Hybrid,1598,hybrid,230,181,crossover,,Imported,low
+CAR,Kia,Sportage 2.0,1999,petrol,154,183,SUV,,Local assembled,medium
+CAR,Kia,Stinger 3.3T,3342,petrol,365,,coupe sedan,,Imported,medium
+CAR,Kia,Stonic 1.4,1368,petrol,99,185,crossover,,Local assembled,medium
+CAR,Kia,Telluride,3778,petrol,291,203,SUV,,Imported,medium
+CAR,Lamborghini,Urus,3996,petrol,641,,SUV,,Imported,medium
+CAR,Land Rover,Defender 110,1997,petrol,300,291,SUV,,Imported,low
+CAR,Land Rover,Defender 130,2996,petrol,395,,SUV,,Imported,medium
+CAR,Land Rover,Defender 90,1997,petrol,296,218,SUV,,Imported,medium
+CAR,Land Rover,Defender V8,4999,petrol,518,,SUV,,Imported,medium
+CAR,Land Rover,Discovery 4,2993,diesel,255,240,SUV,,Imported,medium
+CAR,Land Rover,Discovery 5,2996,petrol,335,283,SUV,,Imported,medium
+CAR,Land Rover,Discovery Sport,1997,petrol,249,,SUV,,Imported,low
+CAR,Land Rover,Freelander 2,2179,diesel,190,,SUV,,Imported,low
+CAR,Land Rover,Range Rover,4395,petrol,523,,SUV,,Imported,low
+CAR,Land Rover,Range Rover Evoque,1997,petrol,249,,SUV,,Imported,low
+CAR,Land Rover,Range Rover Sport,2996,petrol,360,,SUV,,Imported,low
+CAR,Land Rover,Range Rover Sport SVR,4999,petrol,575,,SUV,,Imported,medium
+CAR,Land Rover,Range Rover SV,4395,petrol,523,,SUV,,Imported,medium
+CAR,Land Rover,Range Rover Velar,1997,petrol,250,,SUV,,Imported,low
+CAR,Lexus,CT 200h,1798,hybrid,136,,hatchback,,Imported,medium
+CAR,Lexus,ES 300h,2487,hybrid,215,,sedan,,Imported,low
+CAR,Lexus,ES 350,3456,petrol,302,,sedan,,Imported,medium
+CAR,Lexus,GS 350,3456,petrol,311,,sedan,,Imported,medium
+CAR,Lexus,GS 450h,3456,hybrid,338,,sedan,,Imported,low
+CAR,Lexus,GX 460,4608,petrol,296,,SUV,,Imported,low
+CAR,Lexus,GX 550,3445,petrol,349,,SUV,,Imported,low
+CAR,Lexus,IS 300,1998,petrol,241,,sedan,,Imported,low
+CAR,Lexus,LBX,1490,hybrid,136,,crossover,,Imported,low
+CAR,Lexus,LM 350h,2487,hybrid,250,,MPV,,Imported,low
+CAR,Lexus,LS 460,4608,petrol,386,,sedan,,Imported,medium
+CAR,Lexus,LS 500,3445,petrol,416,,sedan,,Imported,low
+CAR,Lexus,LX 500d,3346,diesel,304,,SUV,,Imported,low
+CAR,Lexus,LX 570,5663,petrol,383,,SUV,,Imported,low
+CAR,Lexus,LX 600,3445,petrol,409,,SUV,,Imported,low
+CAR,Lexus,NX 250,2487,petrol,203,,SUV,,Imported,low
+CAR,Lexus,NX 300,1998,petrol,235,,SUV,,Imported,low
+CAR,Lexus,NX 350h,2487,hybrid,239,,crossover,,Imported,low
+CAR,Lexus,RX 200t,1998,petrol,235,,crossover,,Imported,medium
+CAR,Lexus,RX 350,3456,petrol,295,,SUV,,Imported,low
+CAR,Lexus,RX 450h,3456,hybrid,308,,SUV,,Imported,low
+CAR,Lexus,RZ 450e,,electric,308,,crossover,,Imported,low
+CAR,Lexus,UX 200,1987,petrol,168,,crossover,,Imported,low
+CAR,Lexus,UX 300e,,electric,201,,crossover,,Imported,low
+CAR,Lincoln,Aviator,2956,petrol,400,,SUV,,Imported,medium
+CAR,Lincoln,Continental 3.0T,2956,petrol,400,,sedan,,Imported,medium
+CAR,Lincoln,Corsair 2.0T,1999,petrol,250,,crossover,,Imported,medium
+CAR,Lincoln,Nautilus 2.7T,2696,petrol,335,,crossover,,Imported,medium
+CAR,Lincoln,Navigator,3496,petrol,440,,SUV,,Imported,medium
+CAR,Lotus,Eletre,,electric,603,,SUV,,Imported,low
+CAR,Maserati,Ghibli,2979,petrol,345,,sedan,,Imported,medium
+CAR,Maserati,Grecale,1995,hybrid,296,,crossover,,Imported,medium
+CAR,Maserati,Levante,2979,petrol,345,,SUV,,Imported,medium
+CAR,Maserati,Quattroporte,2979,petrol,424,,sedan,,Imported,medium
+CAR,Mazda,Atenza,2488,petrol,192,,sedan,,Imported,low
+CAR,Mazda,Axela,1998,petrol,156,,hatchback,,Imported,low
+CAR,Mazda,AZ-Wagon,658,petrol,52,,kei car,,Imported,low
+CAR,Mazda,BT-50,2999,diesel,190,,pickup,,Imported,low
+CAR,Mazda,CX-3,1998,petrol,148,160,crossover,,Imported,medium
+CAR,Mazda,CX-3 Diesel,1759,diesel,116,160,crossover,,Imported,low
+CAR,Mazda,CX-30,1998,petrol,156,175,crossover,,Imported,medium
+CAR,Mazda,CX-5,1998,petrol,154,,SUV,,Imported,low
+CAR,Mazda,CX-5 Diesel,2191,diesel,175,,SUV,,Imported,low
+CAR,Mazda,CX-60 PHEV,2488,hybrid,323,,SUV,,Imported,low
+CAR,Mazda,CX-8,2188,diesel,190,200,SUV,,Imported,medium
+CAR,Mazda,CX-9,2488,petrol,227,208,SUV,,Imported,medium
+CAR,Mazda,Demio,1496,petrol,109,,hatchback,,Imported,low
+CAR,Mazda,Flair,660,petrol,52,,kei car,,Imported,low
+CAR,Mazda,MX-30,,electric,143,,crossover,,Imported,low
+CAR,Mercedes-Benz,A180,1332,petrol,136,,hatchback,,Imported,medium
+CAR,Mercedes-Benz,A200,1332,petrol,163,,hatchback,,Imported,low
+CAR,Mercedes-Benz,A250,1991,petrol,224,,hatchback,,Imported,medium
+CAR,Mercedes-Benz,A35 AMG,1991,petrol,306,,hatchback,,Imported,low
+CAR,Mercedes-Benz,A45 S AMG,1991,petrol,421,,hatchback,,Imported,medium
+CAR,Mercedes-Benz,AMG GT 63 S 4-Door,3982,petrol,639,,coupe sedan,,Imported,medium
+CAR,Mercedes-Benz,B180,1332,petrol,136,,MPV,,Imported,low
+CAR,Mercedes-Benz,C180,1595,petrol,156,140,sedan,,Imported,low
+CAR,Mercedes-Benz,C200,1496,petrol,204,140,sedan,,Imported,low
+CAR,Mercedes-Benz,C220d,1950,diesel,194,,sedan,,Imported,medium
+CAR,Mercedes-Benz,C250,1991,petrol,211,140,sedan,,Imported,low
+CAR,Mercedes-Benz,C300,1991,petrol,258,140,sedan,,Imported,low
+CAR,Mercedes-Benz,C43 AMG,2996,petrol,390,,sedan,,Imported,low
+CAR,Mercedes-Benz,C63 AMG,3982,petrol,510,,sedan,,Imported,low
+CAR,Mercedes-Benz,C63 S AMG,3982,petrol,503,,sedan,,Imported,medium
+CAR,Mercedes-Benz,CLA 200,1332,petrol,163,,coupe sedan,,Imported,low
+CAR,Mercedes-Benz,CLA 250,1991,petrol,224,,coupe sedan,,Imported,medium
+CAR,Mercedes-Benz,CLA 45 AMG,1991,petrol,421,,coupe sedan,,Imported,low
+CAR,Mercedes-Benz,CLS 450,2999,petrol,367,,coupe sedan,,Imported,low
+CAR,Mercedes-Benz,E200,1991,petrol,197,140,sedan,,Imported,low
+CAR,Mercedes-Benz,E220d,1950,diesel,194,,sedan,,Imported,medium
+CAR,Mercedes-Benz,E250,1991,petrol,211,140,sedan,,Imported,low
+CAR,Mercedes-Benz,E300,1991,petrol,258,140,sedan,,Imported,low
+CAR,Mercedes-Benz,E350,3498,petrol,306,140,sedan,,Imported,low
+CAR,Mercedes-Benz,E400,2996,petrol,333,,sedan,,Imported,medium
+CAR,Mercedes-Benz,E450,2999,petrol,367,,sedan,,Imported,medium
+CAR,Mercedes-Benz,E53 AMG,2999,petrol,435,,sedan,,Imported,low
+CAR,Mercedes-Benz,E63 AMG,3982,petrol,612,,sedan,,Imported,low
+CAR,Mercedes-Benz,EQA 250,,electric,190,,crossover,,Imported,low
+CAR,Mercedes-Benz,EQB 350,,electric,292,,SUV,,Imported,low
+CAR,Mercedes-Benz,EQC 400,,electric,402,,SUV,,Imported,low
+CAR,Mercedes-Benz,EQE 350,,electric,288,,sedan,,Imported,low
+CAR,Mercedes-Benz,EQE SUV 350,,electric,288,,SUV,,Imported,low
+CAR,Mercedes-Benz,EQS 450,,electric,333,,sedan,,Imported,low
+CAR,Mercedes-Benz,EQS 580,,electric,516,,sedan,,Imported,low
+CAR,Mercedes-Benz,EQS SUV 450,,electric,355,,SUV,,Imported,low
+CAR,Mercedes-Benz,G 350d,2925,diesel,286,241,SUV,,Imported,low
+CAR,Mercedes-Benz,G 400d,2925,diesel,330,,SUV,,Imported,low
+CAR,Mercedes-Benz,G 500,3982,petrol,422,241,SUV,,Imported,low
+CAR,Mercedes-Benz,G 580 EQ,,electric,579,,SUV,,Imported,low
+CAR,Mercedes-Benz,G 63 AMG,3982,petrol,577,241,SUV,,Imported,low
+CAR,Mercedes-Benz,GLA 200,1332,petrol,163,,crossover,,Imported,low
+CAR,Mercedes-Benz,GLA 45 AMG,1991,petrol,421,,crossover,,Imported,low
+CAR,Mercedes-Benz,GLB 200,1332,petrol,163,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLC 200,1991,petrol,197,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLC 220d,1950,diesel,194,,crossover,,Imported,medium
+CAR,Mercedes-Benz,GLC 300,1991,petrol,258,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLC 43 AMG,2996,petrol,390,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLC 63 AMG,3982,petrol,510,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLE 350,1991,petrol,258,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLE 400d,2925,diesel,330,,SUV,,Imported,medium
+CAR,Mercedes-Benz,GLE 450,2999,petrol,367,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLE 53 AMG,2999,petrol,435,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLE 63 AMG,3982,petrol,571,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLS 450,2999,petrol,367,,SUV,,Imported,low
+CAR,Mercedes-Benz,GLS 580,3982,petrol,489,,SUV,,Imported,low
+CAR,Mercedes-Benz,Maybach GLS 600,3982,petrol,557,,SUV,,Imported,medium
+CAR,Mercedes-Benz,Maybach S580,3982,petrol,503,,sedan,,Imported,low
+CAR,Mercedes-Benz,Maybach S680,5980,petrol,612,,sedan,,Imported,medium
+CAR,Mercedes-Benz,ML 350,3498,petrol,306,,SUV,,Imported,low
+CAR,Mercedes-Benz,S350d,2925,diesel,286,,sedan,,Imported,medium
+CAR,Mercedes-Benz,S450,2996,petrol,367,,sedan,,Imported,low
+CAR,Mercedes-Benz,S500,2999,petrol,435,,sedan,,Imported,low
+CAR,Mercedes-Benz,S560,3982,petrol,463,,sedan,,Imported,medium
+CAR,Mercedes-Benz,S580,3982,petrol,503,,sedan,,Imported,low
+CAR,Mercedes-Benz,S63 AMG,3982,petrol,612,,sedan,,Imported,low
+CAR,Mercedes-Benz,V-Class V250d,2143,diesel,190,,MPV,,Imported,low
+CAR,MG,3,1498,petrol,106,,hatchback,,Imported,low
+CAR,MG,5,1498,petrol,114,,sedan,,Local/Imported,low
+CAR,MG,6,1490,petrol,169,,sedan,,Imported,low
+CAR,MG,HS 1.5T,1490,petrol,162,190,SUV,,Local assembled,medium
+CAR,MG,HS PHEV,1490,hybrid,258,,SUV,,Local/Imported,low
+CAR,MG,IM5,,electric,340,,sedan,,Imported,low
+CAR,MG,IM6,,electric,340,,crossover,,Imported,low
+CAR,MG,MG4 EV,,electric,201,,hatchback,,Imported,low
+CAR,MG,ZS,1498,petrol,112,160,crossover,,Local assembled,medium
+CAR,MG,ZS EV,,electric,143,160,crossover,,Local assembled,medium
+CAR,MG,ZS Hybrid,1498,hybrid,194,,crossover,,Local/Imported,low
+CAR,Mini,Clubman,1499,petrol,136,,wagon,,Imported,medium
+CAR,Mini,Cooper,1499,petrol,136,,hatchback,,Imported,medium
+CAR,Mini,Cooper S,1998,petrol,192,,hatchback,,Imported,medium
+CAR,Mini,Cooper SE,,electric,184,,hatchback,,Imported,medium
+CAR,Mini,Countryman,1499,petrol,136,,crossover,,Imported,medium
+CAR,Mini,John Cooper Works,1998,petrol,231,,hatchback,,Imported,medium
+CAR,Mitsubishi,Attrage,1193,petrol,78,,sedan,,Imported,low
+CAR,Mitsubishi,Delica D5,2267,diesel,145,,MPV,,Imported,low
+CAR,Mitsubishi,Delica D:2,1242,petrol,91,,MPV,,Imported,low
+CAR,Mitsubishi,Eclipse Cross,1499,petrol,150,,crossover,,Imported,medium
+CAR,Mitsubishi,eK Space,658,petrol,52,,kei car,,Imported,low
+CAR,Mitsubishi,eK Wagon,660,petrol,52,,kei car,,Imported,low
+CAR,Mitsubishi,Grandis,2378,petrol,165,,MPV,,Imported,low
+CAR,Mitsubishi,i-MiEV,,electric,67,,kei car,,Imported,medium
+CAR,Mitsubishi,L200 Triton,2442,diesel,181,220,pickup,,Imported,medium
+CAR,Mitsubishi,Lancer,1584,petrol,114,,sedan,,Imported,low
+CAR,Mitsubishi,Lancer Evolution X,1998,petrol,295,,sedan,,Imported,medium
+CAR,Mitsubishi,Mirage,1193,petrol,78,,hatchback,,Imported,low
+CAR,Mitsubishi,Outlander,2360,petrol,169,,SUV,,Imported,low
+CAR,Mitsubishi,Outlander PHEV,2360,hybrid,224,190,SUV,,Imported,low
+CAR,Mitsubishi,Pajero,3200,diesel,190,,SUV,,Imported,low
+CAR,Mitsubishi,Pajero Mini,659,petrol,64,,kei SUV,,Imported,low
+CAR,Mitsubishi,Pajero Sport/Montero Sport,2442,diesel,181,218,SUV,,Imported,low
+CAR,Mitsubishi,RVR/ASX,1798,petrol,139,,crossover,,Imported,low
+CAR,Mitsubishi,Xpander,1499,petrol,105,205,MPV,,Imported,low
+CAR,Nissan,Ariya,,electric,215,,crossover,,Imported,low
+CAR,Nissan,Armada,5552,petrol,390,,SUV,,Imported,low
+CAR,Nissan,Cube,1498,petrol,109,,hatchback,,Imported,low
+CAR,Nissan,Dayz (JDM),660,petrol,52,150,kei car,,Imported,low
+CAR,Nissan,Dayz Roox,660,petrol,52,,kei car,,Imported,low
+CAR,Nissan,Elgrand 3.5,3498,petrol,280,,MPV,,Imported,medium
+CAR,Nissan,Juke,1618,petrol,114,,crossover,,Imported,low
+CAR,Nissan,Kicks e-Power,1198,hybrid,129,,crossover,,Imported,low
+CAR,Nissan,Leaf,,electric,148,,hatchback,,Imported,low
+CAR,Nissan,Leaf e+,,electric,214,,hatchback,,Imported,low
+CAR,Nissan,March,1198,petrol,79,,hatchback,,Imported,low
+CAR,Nissan,Moco,658,petrol,52,,kei car,,Imported,low
+CAR,Nissan,Murano,3498,petrol,260,,crossover,,Imported,low
+CAR,Nissan,Navara,2298,diesel,190,,pickup,,Imported,medium
+CAR,Nissan,Note,1198,petrol,79,,hatchback,,Imported,low
+CAR,Nissan,Note e-Power,1198,hybrid,109,,hatchback,,Imported,low
+CAR,Nissan,Pathfinder,3498,petrol,284,,SUV,,Imported,low
+CAR,Nissan,Patrol Y62,5552,petrol,400,273,SUV,,Imported,medium
+CAR,Nissan,Qashqai 2.0,1997,petrol,141,,crossover,,Imported,low
+CAR,Nissan,Sakura,,electric,63,,kei car,,Imported,low
+CAR,Nissan,Serena 2.0,1997,petrol,147,,MPV,,Imported,medium
+CAR,Nissan,Serena e-Power,1198,hybrid,136,,MPV,,Imported,low
+CAR,Nissan,Skyline,3498,petrol,306,,sedan,,Imported,low
+CAR,Nissan,Sylphy,1798,petrol,130,,sedan,,Imported,low
+CAR,Nissan,Teana 2.5,2488,petrol,170,,sedan,,Imported,low
+CAR,Nissan,Tiida,1498,petrol,109,,hatchback,,Imported,low
+CAR,Nissan,Wingroad,1498,petrol,109,,wagon,,Imported,low
+CAR,Nissan,X-Trail,1997,petrol,144,,SUV,,Imported,low
+CAR,Omoda,E5,,electric,201,,crossover,,Local/Imported,medium
+CAR,Opel,Astra 1.4T,1399,petrol,150,,hatchback,,Imported,medium
+CAR,Opel,Corsa 1.2,1199,petrol,100,,hatchback,,Imported,medium
+CAR,Opel,Insignia 1.6T,1598,petrol,170,,sedan,,Imported,medium
+CAR,Opel,Mokka 1.2T,1199,petrol,130,,crossover,,Imported,medium
+CAR,Ora,03,,electric,171,,hatchback,,Local/Imported,low
+CAR,Peugeot,2008 1.2 PureTech,1199,petrol,130,,crossover,,Imported,medium
+CAR,Peugeot,208 1.2 PureTech,1199,petrol,100,,hatchback,,Imported,medium
+CAR,Peugeot,3008 1.6T,1598,petrol,180,,crossover,,Imported,medium
+CAR,Peugeot,308 1.2 PureTech,1199,petrol,130,,hatchback,,Imported,medium
+CAR,Peugeot,5008 1.6T,1598,petrol,180,,SUV,,Imported,medium
+CAR,Peugeot,508 1.6T,1598,petrol,180,,coupe sedan,,Imported,medium
+CAR,Peugeot,e-2008,,electric,136,,crossover,,Imported,low
+CAR,Polestar,2,,electric,408,,sedan,,Imported,medium
+CAR,Polestar,4,,electric,544,,crossover,,Imported,low
+CAR,Porsche,Cayenne,2995,petrol,340,,SUV,,Imported,medium
+CAR,Porsche,Cayenne Turbo,3996,petrol,541,,SUV,,Imported,medium
+CAR,Porsche,Macan,1984,petrol,261,,crossover,,Imported,medium
+CAR,Porsche,Macan Electric,,electric,402,,crossover,,Imported,low
+CAR,Porsche,Macan S,2995,petrol,380,,crossover,,Imported,medium
+CAR,Porsche,Panamera,2995,petrol,330,,coupe sedan,,Imported,medium
+CAR,Porsche,Panamera 4S,2894,petrol,440,,coupe sedan,,Imported,medium
+CAR,Porsche,Taycan 4S,,electric,530,,coupe sedan,,Imported,medium
+CAR,Porsche,Taycan Turbo S,,electric,761,,coupe sedan,,Imported,medium
+CAR,Prince,K07,1499,petrol,105,,SUV,,Local/Imported,low
+CAR,Proton,Saga 1.3,1332,petrol,94,150,sedan,,Local assembled,medium
+CAR,Proton,X50 1.5T,1477,petrol,177,190,crossover,,Local assembled,medium
+CAR,Proton,X70 1.5T,1477,petrol,174,190,SUV,,Local assembled,medium
+CAR,Ram,1500 5.7 HEMI,5654,petrol,395,,pickup,,Imported,medium
+CAR,Ram,1500 TRX,6166,petrol,702,,pickup,,Imported,medium
+CAR,Renault,Arkana,1332,petrol,140,,crossover,,Imported,low
+CAR,Renault,Captur 1.3T,1332,petrol,140,,crossover,,Imported,medium
+CAR,Renault,Clio 1.0,999,petrol,100,,hatchback,,Imported,medium
+CAR,Renault,Duster 1.5 dCi,1461,diesel,110,205,crossover,,Imported,medium
+CAR,Renault,Duster 1.6,1598,petrol,105,205,crossover,,Imported,medium
+CAR,Renault,Kadjar 1.3T,1332,petrol,140,,crossover,,Imported,medium
+CAR,Renault,Koleos 2.5,2488,petrol,170,,SUV,,Imported,medium
+CAR,Renault,Kwid,999,petrol,68,184,hatchback,,Imported,medium
+CAR,Renault,Megane 1.3T,1332,petrol,140,,hatchback,,Imported,medium
+CAR,Renault,Triber,999,petrol,72,182,MPV,,Imported,medium
+CAR,Renault,Zoe,,electric,108,,hatchback,,Imported,medium
+CAR,Rolls-Royce,Cullinan,6749,petrol,563,,SUV,,Imported,medium
+CAR,Rolls-Royce,Ghost,6749,petrol,563,,sedan,,Imported,medium
+CAR,Rolls-Royce,Phantom,6749,petrol,563,,sedan,,Imported,medium
+CAR,SEAT,Arona 1.0 TSI,999,petrol,110,,crossover,,Imported,medium
+CAR,SEAT,Ateca 1.5 TSI,1498,petrol,150,,crossover,,Imported,medium
+CAR,SEAT,Ibiza 1.0 TSI,999,petrol,95,,hatchback,,Imported,medium
+CAR,SEAT,Leon 1.4 TSI,1395,petrol,150,,hatchback,,Imported,medium
+CAR,Skoda,Enyaq iV,,electric,204,,crossover,,Imported,medium
+CAR,Skoda,Fabia 1.0 TSI,999,petrol,95,,hatchback,,Imported,medium
+CAR,Skoda,Kamiq 1.5 TSI,1498,petrol,150,,crossover,,Imported,medium
+CAR,Skoda,Karoq 1.5 TSI,1498,petrol,150,,crossover,,Imported,medium
+CAR,Skoda,Kodiaq 2.0 TSI,1984,petrol,180,,SUV,,Imported,medium
+CAR,Skoda,Octavia 1.4 TSI,1395,petrol,150,,sedan,,Imported,medium
+CAR,Skoda,Octavia vRS,1984,petrol,245,,sedan,,Imported,medium
+CAR,Skoda,Rapid 1.4 TSI,1395,petrol,125,,sedan,,Imported,low
+CAR,Skoda,Superb 2.0 TSI,1984,petrol,280,,sedan,,Imported,medium
+CAR,Smart,#1,,electric,268,,crossover,,Imported,low
+CAR,Smart,EQ fortwo,,electric,82,,hatchback,,Imported,low
+CAR,Smart,forfour,898,petrol,90,,hatchback,,Imported,low
+CAR,Smart,fortwo,898,petrol,90,,hatchback,,Imported,low
+CAR,SsangYong,Actyon 2.2 Diesel,2157,diesel,178,,crossover,,Imported,low
+CAR,SsangYong,Korando 1.5T,1497,petrol,163,,crossover,,Imported,medium
+CAR,SsangYong,Musso 2.2 Diesel,2157,diesel,181,,pickup,,Imported,medium
+CAR,SsangYong,Rexton 2.2 Diesel,2157,diesel,181,,SUV,,Imported,medium
+CAR,SsangYong,Tivoli 1.5T,1497,petrol,163,,crossover,,Imported,medium
+CAR,SsangYong,Torres 1.5T,1497,petrol,170,,SUV,,Imported,low
+CAR,Subaru,Ascent,2387,petrol,260,220,SUV,,Imported,low
+CAR,Subaru,Forester,1995,petrol,150,,SUV,,Imported,low
+CAR,Subaru,Forester e-Boxer Hybrid,1995,hybrid,145,220,crossover,,Imported,low
+CAR,Subaru,Forester XT,1998,petrol,276,,SUV,,Imported,low
+CAR,Subaru,Impreza,1599,petrol,114,,hatchback,,Imported,low
+CAR,Subaru,Legacy,2498,petrol,175,,sedan,,Imported,low
+CAR,Subaru,Levorg,1599,petrol,170,,wagon,,Imported,low
+CAR,Subaru,Outback 2.5,2498,petrol,175,213,crossover,,Imported,medium
+CAR,Subaru,Solterra,,electric,215,210,crossover,,Imported,low
+CAR,Subaru,WRX S4,1998,petrol,296,,sedan,,Imported,medium
+CAR,Subaru,WRX STI,2457,petrol,300,,sedan,,Imported,low
+CAR,Subaru,XV,1995,petrol,148,,crossover,,Imported,low
+CAR,Suzuki,Alto (JDM HA36),658,petrol,52,150,kei car,,Imported,low
+CAR,Suzuki,Alto Eco,658,petrol,54,,kei car,,Imported,low
+CAR,Suzuki,Alto Lapin,660,petrol,52,,kei car,,Imported,low
+CAR,Suzuki,Alto VX/VXR,660,petrol,40,165,hatchback,,Local assembled,medium
+CAR,Suzuki,Alto Works,658,petrol,64,,kei car,,Imported,medium
+CAR,Suzuki,Baleno,1373,petrol,90,,hatchback,,Imported,low
+CAR,Suzuki,Ciaz,1373,petrol,91,,sedan,,Imported,low
+CAR,Suzuki,Cultus,998,petrol,67,165,hatchback,,Local assembled,medium
+CAR,Suzuki,Fronx GL,1462,petrol,103,170,crossover,,Local assembled,medium
+CAR,Suzuki,Fronx GLX Mild Hybrid,1462,hybrid,103,170,crossover,,Local assembled,medium
+CAR,Suzuki,Grand Vitara/Escudo 2.4,2393,petrol,169,200,SUV,,Imported,low
+CAR,Suzuki,Hustler,660,petrol,52,,kei car,,Imported,low
+CAR,Suzuki,Ignis,1242,petrol,91,180,crossover,,Imported,low
+CAR,Suzuki,Jimny,1462,petrol,102,210,SUV,,Imported,low
+CAR,Suzuki,Jimny 5-door,1462,petrol,102,210,SUV,,Imported,medium
+CAR,Suzuki,Kizashi,2393,petrol,185,,sedan,,Imported,low
+CAR,Suzuki,Liana,1328,petrol,85,,sedan,,Imported,low
+CAR,Suzuki,Mehran,796,petrol,38,,hatchback,,Imported,low
+CAR,Suzuki,Palette,658,petrol,52,,kei car,,Imported,low
+CAR,Suzuki,Solio,1242,petrol,91,,MPV,,Imported,low
+CAR,Suzuki,Spacia,660,petrol,52,,kei car,,Imported,low
+CAR,Suzuki,Splash,1242,petrol,86,,hatchback,,Imported,low
+CAR,Suzuki,Swift,1197,petrol,83,150,hatchback,,Local assembled,medium
+CAR,Suzuki,Swift (JDM) 1.2 Hybrid,1242,hybrid,91,,hatchback,,Imported,low
+CAR,Suzuki,Swift Sport,1373,petrol,140,,hatchback,,Imported,medium
+CAR,Suzuki,SX4,1586,petrol,106,175,crossover,,Imported,low
+CAR,Suzuki,Vitara,1586,petrol,120,,SUV,,Imported,low
+CAR,Suzuki,Wagon R,998,petrol,67,150,hatchback,,Local assembled,medium
+CAR,Suzuki,Wagon R Stingray (JDM),658,petrol,52,,kei car,,Imported,low
+CAR,Suzuki,Xbee,1242,petrol,91,175,crossover,,Imported,low
+CAR,Tank,500 HEV,1998,hybrid,345,,SUV,,Local assembled,medium
+CAR,Tank,500 PHEV,1998,hybrid,402,,SUV,,Local assembled,medium
+CAR,Tesla,Cybertruck AWD,,electric,600,,pickup,,Imported,low
+CAR,Tesla,Model 3 Long Range AWD,,electric,346,,sedan,,Imported,low
+CAR,Tesla,Model 3 Performance,,electric,460,,sedan,,Imported,low
+CAR,Tesla,Model 3 RWD,,electric,283,,sedan,,Imported,low
+CAR,Tesla,Model S Dual Motor,,electric,670,,sedan,,Imported,low
+CAR,Tesla,Model S Plaid,,electric,1020,,sedan,,Imported,low
+CAR,Tesla,Model X Dual Motor,,electric,670,,SUV,,Imported,low
+CAR,Tesla,Model Y Long Range AWD,,electric,384,,crossover,,Imported,low
+CAR,Toyota,4Runner,3956,petrol,270,244,SUV,,Imported,medium
+CAR,Toyota,Allion,1496,petrol,109,,sedan,,Imported,low
+CAR,Toyota,Alphard,2494,hybrid,198,,MPV,,Imported,low
+CAR,Toyota,Alphard 3.5 V6,3456,petrol,275,,MPV,,Imported,medium
+CAR,Toyota,Aqua (JDM),1496,hybrid,100,130,hatchback,,Imported,low
+CAR,Toyota,bZ4X,,electric,201,,crossover,,Imported,low
+CAR,Toyota,C-HR,1798,hybrid,122,,crossover,,Imported,low
+CAR,Toyota,C-HR 1.2T,1196,petrol,116,135,crossover,,Imported,medium
+CAR,Toyota,Camry 2.5,2487,petrol,203,,sedan,,Imported,low
+CAR,Toyota,Camry 3.5 V6,3456,petrol,301,,sedan,,Imported,medium
+CAR,Toyota,Camry Hybrid,2487,hybrid,211,140,sedan,,Imported,low
+CAR,Toyota,Corolla Altis 1.6,1598,petrol,121,135,sedan,,Local assembled,medium
+CAR,Toyota,Corolla Altis Grande 1.8,1798,petrol,140,135,sedan,,Local assembled,medium
+CAR,Toyota,Corolla Axio 1.5,1496,petrol,109,,sedan,,Imported,low
+CAR,Toyota,Corolla Axio Hybrid,1496,hybrid,100,,sedan,,Imported,low
+CAR,Toyota,Corolla Cross Hybrid,1798,hybrid,122,,crossover,,Imported,low
+CAR,Toyota,Corolla Fielder,1496,petrol,109,,wagon,,Imported,low
+CAR,Toyota,Corolla Rumion,1797,petrol,136,,wagon,,Imported,low
+CAR,Toyota,Corolla Sport,1196,petrol,116,135,hatchback,,Imported,medium
+CAR,Toyota,Corolla Touring Hybrid,1798,hybrid,122,,wagon,,Imported,low
+CAR,Toyota,Corolla XLi/GLi 1.3,1329,petrol,99,,sedan,,Local assembled,medium
+CAR,Toyota,Crown,2494,hybrid,220,,sedan,,Imported,low
+CAR,Toyota,Estima 2.4,2362,petrol,167,,MPV,,Imported,medium
+CAR,Toyota,Fortuner 2.7,2694,petrol,164,279,SUV,,Local assembled,medium
+CAR,Toyota,Fortuner 2.8 Diesel,2755,diesel,201,279,SUV,,Local assembled,medium
+CAR,Toyota,GR Yaris,1618,petrol,272,,hatchback,,Imported,medium
+CAR,Toyota,Harrier,1986,petrol,152,,SUV,,Imported,low
+CAR,Toyota,Harrier Hybrid,2487,hybrid,219,195,crossover,,Imported,medium
+CAR,Toyota,Highlander,3456,petrol,295,203,SUV,,Imported,medium
+CAR,Toyota,Hilux Revo 2.8,2755,diesel,201,279,pickup,,Local assembled,medium
+CAR,Toyota,Hilux Vigo,2982,diesel,168,,pickup,,Imported,low
+CAR,Toyota,Land Cruiser 100,4664,petrol,235,235,SUV,,Imported,low
+CAR,Toyota,Land Cruiser 200 4.5 Diesel,4461,diesel,268,225,SUV,,Imported,medium
+CAR,Toyota,Land Cruiser 200 4.6,4608,petrol,304,225,SUV,,Imported,medium
+CAR,Toyota,Land Cruiser 250,2755,diesel,204,220,SUV,,Imported,low
+CAR,Toyota,Land Cruiser 300,3346,diesel,304,230,SUV,,Imported,low
+CAR,Toyota,Land Cruiser 70,4164,diesel,130,,SUV,,Imported,low
+CAR,Toyota,Land Cruiser Prado,2694,petrol,161,220,SUV,,Imported,low
+CAR,Toyota,Land Cruiser Prado 2.8 Diesel,2755,diesel,177,220,SUV,,Imported,medium
+CAR,Toyota,Land Cruiser Prado 4.0,3956,petrol,271,220,SUV,,Imported,medium
+CAR,Toyota,Mark X,2499,petrol,203,,sedan,,Imported,low
+CAR,Toyota,Noah/Voxy,1986,petrol,152,,MPV,,Imported,low
+CAR,Toyota,Passo,996,petrol,69,,hatchback,,Imported,low
+CAR,Toyota,Pixis Epoch,658,petrol,52,,kei car,,Imported,low
+CAR,Toyota,Pixis Space,658,petrol,52,,kei car,,Imported,low
+CAR,Toyota,Porte/Spade,1496,petrol,109,,hatchback,,Imported,low
+CAR,Toyota,Premio,1797,petrol,136,,sedan,,Imported,low
+CAR,Toyota,Prius (JDM),1798,hybrid,122,130,hatchback,,Imported,low
+CAR,Toyota,Prius Alpha,1798,hybrid,136,,wagon,,Imported,low
+CAR,Toyota,Prius PHV,1798,hybrid,122,,hatchback,,Imported,low
+CAR,Toyota,Probox/Succeed,1496,petrol,109,,wagon,,Imported,low
+CAR,Toyota,Ractis,1496,petrol,109,,hatchback,,Imported,low
+CAR,Toyota,Raize,996,petrol,98,,crossover,,Imported,low
+CAR,Toyota,RAV4,1986,petrol,171,,SUV,,Imported,low
+CAR,Toyota,RAV4 Hybrid,2487,hybrid,219,200,crossover,,Imported,medium
+CAR,Toyota,Roomy/Tank,996,petrol,69,,MPV,,Imported,low
+CAR,Toyota,Rush,1496,petrol,104,220,SUV,,Imported,low
+CAR,Toyota,Sequoia,5663,petrol,381,250,SUV,,Imported,medium
+CAR,Toyota,Sienna Hybrid,2487,hybrid,245,,MPV,,Imported,low
+CAR,Toyota,Sienta,1496,hybrid,100,,MPV,,Imported,low
+CAR,Toyota,Tacoma,3456,petrol,278,230,pickup,,Imported,medium
+CAR,Toyota,Tundra,5663,petrol,381,250,pickup,,Imported,medium
+CAR,Toyota,Vellfire 2.5,2494,petrol,178,,MPV,,Imported,medium
+CAR,Toyota,Venza Hybrid,2487,hybrid,219,,crossover,,Imported,low
+CAR,Toyota,Vitz (JDM),998,petrol,69,140,hatchback,,Imported,low
+CAR,Toyota,Vitz 1.3,1329,petrol,99,,hatchback,,Imported,low
+CAR,Toyota,Vitz RS 1.5,1496,petrol,109,,hatchback,,Imported,low
+CAR,Toyota,Wish 1.8,1797,petrol,132,,MPV,,Imported,low
+CAR,Toyota,Yaris 1.3,1329,petrol,93,140,sedan,,Local assembled,medium
+CAR,Toyota,Yaris 1.5,1496,petrol,106,140,sedan,,Local assembled,medium
+CAR,Toyota,Yaris Cross 1.5,1490,petrol,120,170,crossover,,Imported,low
+CAR,Toyota,Yaris Cross Hybrid,1490,hybrid,116,170,crossover,,Imported,low
+CAR,Volkswagen,Arteon 2.0 TSI,1984,petrol,280,,coupe sedan,,Imported,medium
+CAR,Volkswagen,Beetle 1.4 TSI,1395,petrol,150,,hatchback,,Imported,medium
+CAR,Volkswagen,CC 2.0 TSI,1984,petrol,210,,coupe sedan,,Imported,medium
+CAR,Volkswagen,Golf 1.4 TSI,1395,petrol,150,,hatchback,,Imported,medium
+CAR,Volkswagen,Golf GTI,1984,petrol,245,,hatchback,,Imported,medium
+CAR,Volkswagen,Golf R,1984,petrol,315,,hatchback,,Imported,medium
+CAR,Volkswagen,ID.3,,electric,201,,hatchback,,Imported,medium
+CAR,Volkswagen,ID.4,,electric,201,,crossover,,Imported,medium
+CAR,Volkswagen,Jetta 1.4 TSI,1395,petrol,150,,sedan,,Imported,medium
+CAR,Volkswagen,Passat 2.0 TSI,1984,petrol,220,,sedan,,Imported,medium
+CAR,Volkswagen,Polo 1.0 TSI,999,petrol,95,,hatchback,,Imported,medium
+CAR,Volkswagen,T-Roc 1.5 TSI,1498,petrol,150,160,crossover,,Imported,medium
+CAR,Volkswagen,Tiguan 1.4 TSI,1395,petrol,150,200,crossover,,Imported,medium
+CAR,Volkswagen,Tiguan 2.0 TSI,1984,petrol,220,200,crossover,,Imported,medium
+CAR,Volkswagen,Touareg 3.0 TDI,2967,diesel,286,215,SUV,,Imported,medium
+CAR,Volkswagen,Touran 1.4 TSI,1395,petrol,150,,MPV,,Imported,medium
+CAR,Volvo,C40 Recharge,,electric,402,,crossover,,Imported,medium
+CAR,Volvo,EX30,,electric,268,,crossover,,Imported,medium
+CAR,Volvo,EX90,,electric,408,,SUV,,Imported,medium
+CAR,Volvo,S60,1969,petrol,250,,sedan,,Imported,medium
+CAR,Volvo,S90,1969,petrol,250,,sedan,,Imported,medium
+CAR,Volvo,V60,1969,petrol,250,,wagon,,Imported,medium
+CAR,Volvo,V90 Cross Country,1969,petrol,250,210,wagon,,Imported,medium
+CAR,Volvo,XC40 B4,1969,petrol,197,211,crossover,,Imported,medium
+CAR,Volvo,XC40 Recharge,,electric,402,,crossover,,Imported,medium
+CAR,Volvo,XC40 T5,1969,petrol,250,211,crossover,,Imported,medium
+CAR,Volvo,XC60 T5,1969,petrol,250,216,crossover,,Imported,medium
+CAR,Volvo,XC60 T8 PHEV,1969,hybrid,407,216,crossover,,Imported,medium
+CAR,Volvo,XC90 T6,1969,petrol,320,238,SUV,,Imported,medium
+CAR,Volvo,XC90 T8 PHEV,1969,hybrid,455,238,SUV,,Imported,medium
+RICKSHAW,New Asia,Loader,200,petrol/CNG,12,,loader,600,Local assembled,low
+RICKSHAW,Qingqi,Rickshaw,200,petrol/CNG,12,,passenger,,Local assembled,low
+RICKSHAW,Sazgar,Auto Rickshaw,200,petrol/CNG,12,,passenger,,Local assembled,low
+RICKSHAW,Sazgar,Loader Rickshaw,200,petrol/CNG,12,,loader,600,Local assembled,low
+RICKSHAW,Siwa,Loader,200,petrol/CNG,12,,loader,600,Local assembled,low
+RICKSHAW,Tez Raftar,Loader,200,petrol/CNG,12,,loader,600,Local assembled,low
+SPORTS_BIKE,Aprilia,RS 457,457,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Aprilia,RS 660,659,petrol,100,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Aprilia,RSV4 1100,1099,petrol,217,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Aprilia,Tuono 660,659,petrol,95,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Aprilia,Tuono V4 1100,1077,petrol,175,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,302R,300,petrol,38,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,302S,300,petrol,38,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,752S,754,petrol,76,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,Imperiale 400,374,petrol,21,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,Leoncino 250,249,petrol,25,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,Leoncino 500,500,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,Leoncino 800,754,petrol,76,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,TNT 135,135,petrol,13,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,TNT 249S,249,petrol,27,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,TNT 600i,600,petrol,85,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Benelli,TRK 502,500,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,F900R,895,petrol,105,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,G310R,313,petrol,34,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,M1000RR,999,petrol,212,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,R nineT,1170,petrol,109,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,R1250GS,1254,petrol,136,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,S1000R,999,petrol,165,,sports/heavy,,Imported,medium
+SPORTS_BIKE,BMW,S1000RR,999,petrol,207,,sports/heavy,,Imported,medium
+SPORTS_BIKE,CFMoto,250NK,249,petrol,27,,sports/heavy,,Imported,medium
+SPORTS_BIKE,CFMoto,300SR,292,petrol,29,,sports/heavy,,Imported,medium
+SPORTS_BIKE,CFMoto,450SR,449,petrol,50,,sports/heavy,,Imported,medium
+SPORTS_BIKE,CFMoto,650NK,649,petrol,61,,sports/heavy,,Imported,medium
+SPORTS_BIKE,CFMoto,800NK,799,petrol,100,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Hypermotard 950,937,petrol,114,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Monster,937,petrol,111,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Monster 1200,1198,petrol,135,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Monster 821,821,petrol,109,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Panigale 1199,1198,petrol,195,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Panigale 959,955,petrol,157,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Panigale V2,955,petrol,155,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Panigale V4,1103,petrol,214,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Scrambler 1100,1079,petrol,86,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Scrambler 800,803,petrol,73,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Streetfighter V2,955,petrol,153,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,Streetfighter V4,1103,petrol,208,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Ducati,SuperSport 950,937,petrol,110,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Harley-Davidson,Street 750,749,petrol,53,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,Africa Twin,1084,petrol,102,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CB1000R,998,petrol,143,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CB300R,286,petrol,31,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CB500F,471,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CB650R,649,petrol,94,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR 1000RR,999,petrol,189,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR 150R,149,petrol,17,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR 250RR,249,petrol,41,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR 600RR,599,petrol,118,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR 650R,649,petrol,94,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR1000RR-R Fireblade SP,999,petrol,215,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR250R,249,petrol,26,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR300R,286,petrol,31,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Honda,CBR500R,471,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Husqvarna,Svartpilen 401,373,petrol,43,,sports/heavy,,Imported,low
+SPORTS_BIKE,Husqvarna,Vitpilen 401,373,petrol,43,,sports/heavy,,Imported,low
+SPORTS_BIKE,Kawasaki,Ninja 250,249,petrol,39,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja 300,296,petrol,39,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja 400,399,petrol,49,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja 650,649,petrol,67,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja H2,998,petrol,228,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja ZX-10R,998,petrol,203,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja ZX-14R,1441,petrol,197,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja ZX-25R,249,petrol,50,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja ZX-4R,399,petrol,77,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Ninja ZX-6R,636,petrol,129,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z H2,998,petrol,197,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z1000,1043,petrol,142,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z250,249,petrol,39,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z400,399,petrol,49,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z650,649,petrol,68,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z650RS,649,petrol,68,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z900,948,petrol,125,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Kawasaki,Z900RS,948,petrol,111,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,125 Duke,124,petrol,15,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,1290 Super Duke R,1301,petrol,177,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,250 Duke,248,petrol,31,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,790 Duke,799,petrol,105,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,890 Duke,889,petrol,115,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,Duke 200,199,petrol,25,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,Duke 390,373,petrol,43,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,RC 125,124,petrol,15,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,RC 200,199,petrol,25,,sports/heavy,,Imported,medium
+SPORTS_BIKE,KTM,RC 390,373,petrol,43,,sports/heavy,,Imported,medium
+SPORTS_BIKE,MV Agusta,Brutale 1000 RR,998,petrol,208,,sports/heavy,,Imported,low
+SPORTS_BIKE,MV Agusta,Brutale 800,798,petrol,140,,sports/heavy,,Imported,low
+SPORTS_BIKE,MV Agusta,Dragster 800,798,petrol,140,,sports/heavy,,Imported,low
+SPORTS_BIKE,MV Agusta,F3 800,798,petrol,148,,sports/heavy,,Imported,low
+SPORTS_BIKE,MV Agusta,Superveloce 800,798,petrol,148,,sports/heavy,,Imported,low
+SPORTS_BIKE,Royal Enfield,Bullet 350,349,petrol,20,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Royal Enfield,Classic 350,349,petrol,20,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Royal Enfield,Continental GT 650,648,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Royal Enfield,Guerrilla 450,452,petrol,40,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Royal Enfield,Himalayan,411,petrol,24,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Royal Enfield,Hunter 350,349,petrol,20,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Royal Enfield,Interceptor 650,648,petrol,47,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,Gixxer SF 250,249,petrol,26,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-8S,776,petrol,82,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-R1000,999,petrol,202,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-R125,124,petrol,15,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-R600,599,petrol,125,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-R750,750,petrol,148,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-S1000,999,petrol,150,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX-S750,749,petrol,114,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,GSX250R,248,petrol,25,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,Hayabusa,1340,petrol,188,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,Katana,999,petrol,150,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Suzuki,SV650,645,petrol,75,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Bonneville T120,1200,petrol,80,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Daytona 675,675,petrol,128,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Daytona Moto2 765,765,petrol,128,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Rocket 3,2458,petrol,165,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Speed Triple 1200 RS,1160,petrol,180,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Speed Twin 1200,1200,petrol,97,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Street Triple 765,765,petrol,118,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Street Triple R,675,petrol,106,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Thruxton RS,1200,petrol,105,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Tiger 900,888,petrol,106,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Triumph,Trident 660,660,petrol,80,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,MT-03,321,petrol,42,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,MT-07,689,petrol,74,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,MT-09,889,petrol,115,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,MT-10,998,petrol,165,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,MT-15,155,petrol,18,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,XSR900,890,petrol,119,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R1,998,petrol,200,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R15 V3,155,petrol,18,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R15 V4,155,petrol,18,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R25,249,petrol,36,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R3,321,petrol,42,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R6,599,petrol,117,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Yamaha,YZF-R7,689,petrol,73,,sports/heavy,,Imported,medium
+SPORTS_BIKE,Zontes,350R,348,petrol,39,,sports/heavy,,Imported,low
+SPORTS_CAR,Alfa Romeo,4C,1742,petrol,237,,sports coupe,,Imported,medium
+SPORTS_CAR,Aston Martin,DB11 V12,5204,petrol,600,,coupe,,Imported,medium
+SPORTS_CAR,Aston Martin,DB11 V8,3982,petrol,503,,coupe,,Imported,medium
+SPORTS_CAR,Aston Martin,DBS Superleggera,5204,petrol,715,,coupe,,Imported,medium
+SPORTS_CAR,Aston Martin,Vantage,3982,petrol,503,,coupe,,Imported,medium
+SPORTS_CAR,Audi,A5,1984,petrol,190,,coupe,,Imported,low
+SPORTS_CAR,Audi,R8,5204,petrol,570,,supercar,,Imported,low
+SPORTS_CAR,Audi,RS5,2894,petrol,450,,coupe,,Imported,medium
+SPORTS_CAR,Audi,S5,2995,petrol,354,,coupe,,Imported,medium
+SPORTS_CAR,Audi,TT,1984,petrol,230,,coupe,,Imported,low
+SPORTS_CAR,Audi,TT RS,2480,petrol,395,,coupe,,Imported,medium
+SPORTS_CAR,Bentley,Continental GT V8,3996,petrol,542,,coupe,,Imported,medium
+SPORTS_CAR,Bentley,Continental GT W12,5950,petrol,626,,coupe,,Imported,medium
+SPORTS_CAR,BMW,420i,1998,petrol,184,,coupe,,Imported,low
+SPORTS_CAR,BMW,430i Coupe,1998,petrol,258,,coupe,,Imported,medium
+SPORTS_CAR,BMW,440i,2998,petrol,374,,coupe,,Imported,medium
+SPORTS_CAR,BMW,840i,2998,petrol,340,,coupe,,Imported,medium
+SPORTS_CAR,BMW,i8,1499,hybrid,362,,sports coupe,,Imported,medium
+SPORTS_CAR,BMW,M2,2979,petrol,453,,coupe,,Imported,medium
+SPORTS_CAR,BMW,M4,2993,petrol,480,,coupe,,Imported,low
+SPORTS_CAR,BMW,M8,4395,petrol,617,,coupe,,Imported,medium
+SPORTS_CAR,BMW,Z4 M40i,2998,petrol,340,,roadster,,Imported,medium
+SPORTS_CAR,BMW,Z4 sDrive30i,1998,petrol,258,,roadster,,Imported,low
+SPORTS_CAR,Chevrolet,Camaro 2.0T,1998,petrol,275,,coupe,,Imported,medium
+SPORTS_CAR,Chevrolet,Camaro SS,6162,petrol,455,,coupe,,Imported,medium
+SPORTS_CAR,Chevrolet,Corvette C7 Stingray,6162,petrol,455,,sports coupe,,Imported,medium
+SPORTS_CAR,Chevrolet,Corvette C8,6162,petrol,495,,sports coupe,,Imported,medium
+SPORTS_CAR,Daihatsu,Copen,658,petrol,64,,roadster,,Imported,low
+SPORTS_CAR,Dodge,Challenger 3.6,3604,petrol,305,,coupe,,Imported,medium
+SPORTS_CAR,Dodge,Challenger R/T,5654,petrol,375,,coupe,,Imported,medium
+SPORTS_CAR,Dodge,Challenger SRT Hellcat,6166,petrol,717,,coupe,,Imported,medium
+SPORTS_CAR,Dodge,Viper,8382,petrol,640,,sports coupe,,Imported,medium
+SPORTS_CAR,Ferrari,296 GTB,2992,hybrid,819,,supercar,,Imported,medium
+SPORTS_CAR,Ferrari,458 Italia,4499,petrol,562,,supercar,,Imported,medium
+SPORTS_CAR,Ferrari,488 GTB,3902,petrol,661,,supercar,,Imported,medium
+SPORTS_CAR,Ferrari,812 Superfast,6496,petrol,789,,supercar,,Imported,medium
+SPORTS_CAR,Ferrari,California T,3855,petrol,552,,convertible,,Imported,medium
+SPORTS_CAR,Ferrari,F8 Tributo,3902,petrol,710,,supercar,,Imported,medium
+SPORTS_CAR,Ferrari,GTC4Lusso,6262,petrol,680,,coupe,,Imported,medium
+SPORTS_CAR,Ferrari,Portofino,3855,petrol,592,,convertible,,Imported,medium
+SPORTS_CAR,Ferrari,Roma,3855,petrol,612,,coupe,,Imported,medium
+SPORTS_CAR,Ferrari,SF90 Stradale,3990,hybrid,986,,supercar,,Imported,medium
+SPORTS_CAR,Ford,Mustang 2.3 EcoBoost,2261,petrol,314,,coupe,,Imported,medium
+SPORTS_CAR,Ford,Mustang GT,4951,petrol,450,,coupe,,Imported,medium
+SPORTS_CAR,Ford,Mustang Mach 1,4951,petrol,480,,coupe,,Imported,medium
+SPORTS_CAR,Honda,CR-Z,1497,hybrid,122,,coupe,,Imported,low
+SPORTS_CAR,Honda,NSX,3493,hybrid,573,,supercar,,Imported,medium
+SPORTS_CAR,Honda,S2000,1997,petrol,240,,roadster,,Imported,medium
+SPORTS_CAR,Honda,S660,658,petrol,64,,roadster,,Imported,medium
+SPORTS_CAR,Infiniti,Q60 3.0t,2997,petrol,300,,coupe,,Imported,medium
+SPORTS_CAR,Jaguar,F-Type 3.0,2995,petrol,380,,coupe,,Imported,medium
+SPORTS_CAR,Jaguar,F-Type R,4999,petrol,575,,coupe,,Imported,medium
+SPORTS_CAR,Lamborghini,Aventador,6498,petrol,700,,supercar,,Imported,medium
+SPORTS_CAR,Lamborghini,Aventador SVJ,6498,petrol,770,,supercar,,Imported,medium
+SPORTS_CAR,Lamborghini,Gallardo,5204,petrol,560,,supercar,,Imported,medium
+SPORTS_CAR,Lamborghini,Huracan,5204,petrol,610,,supercar,,Imported,medium
+SPORTS_CAR,Lamborghini,Huracan EVO,5204,petrol,631,,supercar,,Imported,medium
+SPORTS_CAR,Lamborghini,Revuelto,6498,hybrid,1001,,supercar,,Imported,medium
+SPORTS_CAR,Lexus,LC 500,4969,petrol,471,,coupe,,Imported,low
+SPORTS_CAR,Lexus,RC 350,3456,petrol,311,,coupe,,Imported,medium
+SPORTS_CAR,Lexus,RC F,4969,petrol,472,,coupe,,Imported,medium
+SPORTS_CAR,Lotus,Elise,1798,petrol,217,,roadster,,Imported,medium
+SPORTS_CAR,Lotus,Emira,3456,petrol,400,,coupe,,Imported,medium
+SPORTS_CAR,Lotus,Evora,3456,petrol,400,,coupe,,Imported,medium
+SPORTS_CAR,Maserati,GranTurismo,4691,petrol,454,,coupe,,Imported,medium
+SPORTS_CAR,Maserati,MC20,2992,petrol,621,,supercar,,Imported,medium
+SPORTS_CAR,Mazda,MX-5 Miata,1998,petrol,181,,roadster,,Imported,medium
+SPORTS_CAR,Mazda,RX-8,1308,petrol,231,,sports coupe,,Imported,low
+SPORTS_CAR,McLaren,570S,3799,petrol,562,,supercar,,Imported,medium
+SPORTS_CAR,McLaren,650S,3799,petrol,641,,supercar,,Imported,medium
+SPORTS_CAR,McLaren,720S,3994,petrol,710,,supercar,,Imported,medium
+SPORTS_CAR,McLaren,765LT,3994,petrol,755,,supercar,,Imported,medium
+SPORTS_CAR,McLaren,Artura,2993,hybrid,671,,supercar,,Imported,medium
+SPORTS_CAR,McLaren,GT,3994,petrol,612,,supercar,,Imported,medium
+SPORTS_CAR,Mercedes-Benz,AMG GT,3982,petrol,476,,sports coupe,,Imported,low
+SPORTS_CAR,Mercedes-Benz,AMG GT R,3982,petrol,577,,coupe,,Imported,medium
+SPORTS_CAR,Mercedes-Benz,SL 55 AMG,3982,petrol,476,,convertible,,Imported,low
+SPORTS_CAR,Mercedes-Benz,SLS AMG,6208,petrol,563,,supercar,,Imported,medium
+SPORTS_CAR,MG,Cyberster,,electric,503,,roadster,,Imported,low
+SPORTS_CAR,Nissan,370Z,3696,petrol,332,,sports coupe,,Imported,medium
+SPORTS_CAR,Nissan,400Z,2997,petrol,400,,sports coupe,,Imported,medium
+SPORTS_CAR,Nissan,GT-R,3799,petrol,565,,sports coupe,,Imported,medium
+SPORTS_CAR,Porsche,718 Boxster,1988,petrol,300,,roadster,,Imported,medium
+SPORTS_CAR,Porsche,718 Cayman,1988,petrol,300,,coupe,,Imported,medium
+SPORTS_CAR,Porsche,718 Cayman GT4,3995,petrol,414,,coupe,,Imported,medium
+SPORTS_CAR,Porsche,911 Carrera,2981,petrol,379,,coupe,,Imported,medium
+SPORTS_CAR,Porsche,911 GT3,3996,petrol,502,,coupe,,Imported,medium
+SPORTS_CAR,Porsche,911 Turbo S,3745,petrol,640,,coupe,,Imported,medium
+SPORTS_CAR,Rolls-Royce,Dawn,6592,petrol,563,,convertible,,Imported,medium
+SPORTS_CAR,Rolls-Royce,Spectre,,electric,577,,coupe,,Imported,medium
+SPORTS_CAR,Rolls-Royce,Wraith,6592,petrol,624,,coupe,,Imported,medium
+SPORTS_CAR,Subaru,BRZ,2387,petrol,228,,coupe,,Imported,low
+SPORTS_CAR,Suzuki,Cappuccino,657,petrol,64,,roadster,,Imported,low
+SPORTS_CAR,Toyota,86 (ZN6),1998,petrol,197,,coupe,,Imported,medium
+SPORTS_CAR,Toyota,GR Supra,2998,petrol,382,,coupe,,Imported,medium
+SPORTS_CAR,Toyota,GR86,2387,petrol,231,,coupe,,Imported,medium
+SPORTS_CAR,Volkswagen,Scirocco 2.0 TSI,1984,petrol,210,,coupe,,Imported,medium
+TRUCK,DAF,XF 105,12902,diesel,460,,commercial,25000,Imported,low
+TRUCK,Daihatsu,Hijet,658,petrol,50,,mini truck,,Imported,low
+TRUCK,Dongfeng,DFL4251 (6x4 tractor),10837,diesel,420,,commercial,28000,Imported,low
+TRUCK,FAW,6x4 tractor,8600,diesel,360,,commercial,28000,Imported,low
+TRUCK,FAW,J6P (6x4 tractor),10518,diesel,420,,commercial,28000,Imported,low
+TRUCK,Foton,Auman GTL (6x4),11800,diesel,420,,commercial,28000,Imported,low
+TRUCK,Foton,Aumark,2800,diesel,150,,commercial,3000,Imported,low
+TRUCK,Hino,500 series,7684,diesel,250,,commercial,9000,Local assembled,low
+TRUCK,Hino,700 series,12900,diesel,380,,commercial,25000,Local assembled,low
+TRUCK,Hino,Dutro 300,4009,diesel,136,,commercial,3500,Local assembled,low
+TRUCK,Hyundai,HD72 Mighty,3907,diesel,130,,commercial,3500,Imported,low
+TRUCK,Hyundai,Porter H-100,2497,diesel,130,,commercial,1000,Local assembled,low
+TRUCK,Isuzu,Elf NKR,2999,diesel,130,,commercial,2500,Imported,low
+TRUCK,Isuzu,FTR (4x2),7790,diesel,240,,commercial,8000,Local assembled,low
+TRUCK,Isuzu,FVR (4x2),7790,diesel,240,,commercial,10000,Local assembled,low
+TRUCK,Isuzu,FVZ (6x4),7790,diesel,300,,commercial,15000,Local assembled,low
+TRUCK,Isuzu,Giga,9839,diesel,380,,commercial,25000,Imported,low
+TRUCK,Isuzu,N-Series (NPR/NQR),5193,diesel,150,,commercial,4500,Local assembled,low
+TRUCK,Iveco,Daily 35S14,2998,diesel,136,,commercial,1700,Imported,low
+TRUCK,Iveco,Stralis AS440,12880,diesel,440,,commercial,25000,Imported,low
+TRUCK,JAC,X200 1-ton,2800,diesel,130,,commercial,1500,Local/Imported,low
+TRUCK,Kia,Bongo III,2497,diesel,130,,commercial,1000,Imported,low
+TRUCK,MAN,TGL 8.180,4580,diesel,180,,commercial,4000,Imported,low
+TRUCK,MAN,TGM 15.250,6871,diesel,250,,commercial,9000,Imported,low
+TRUCK,MAN,TGS 26.440,12419,diesel,440,,commercial,26000,Imported,low
+TRUCK,Mercedes-Benz,Actros 2646,12809,diesel,456,,commercial,26000,Imported,low
+TRUCK,Mercedes-Benz,Atego 1518,4801,diesel,177,,commercial,8000,Imported,low
+TRUCK,Mercedes-Benz,Axor 2528,11967,diesel,279,,commercial,16000,Imported,low
+TRUCK,Mercedes-Benz,Unimog U5023,5132,diesel,231,,commercial,6000,Imported,low
+TRUCK,Mitsubishi,Fuso Canter,2998,diesel,145,,commercial,3500,Local assembled,low
+TRUCK,Mitsubishi,Fuso Fighter,7545,diesel,270,,commercial,9000,Imported,low
+TRUCK,Mitsubishi,Fuso Super Great,10690,diesel,400,,commercial,25000,Imported,low
+TRUCK,Renault,K 440,12777,diesel,440,,commercial,25000,Imported,low
+TRUCK,Renault,T 480,12777,diesel,480,,commercial,25000,Imported,low
+TRUCK,Scania,P 280,9290,diesel,280,,commercial,16000,Imported,low
+TRUCK,Scania,R 500,12742,diesel,500,,commercial,26000,Imported,low
+TRUCK,Scania,R-series,12742,diesel,450,,commercial,26000,Imported,low
+TRUCK,Shacman,F3000 (6x4),9726,diesel,375,,commercial,25000,Imported,low
+TRUCK,Shacman,M3000 (6x4),11596,diesel,430,,commercial,28000,Imported,low
+TRUCK,Shacman,X3000 6x4,11600,diesel,430,,commercial,28000,Local assembled,low
+TRUCK,Shehzore,Light truck,3907,diesel,130,,commercial,3500,Local assembled,low
+TRUCK,Sinotruk,HOWO 6x4,9726,diesel,371,,commercial,25000,Local assembled,low
+TRUCK,Sinotruk,HOWO 8x4 Dump,9726,diesel,371,,commercial,30000,Imported,low
+TRUCK,Sinotruk,HOWO A7 (6x4 tractor),10518,diesel,440,,commercial,28000,Imported,low
+TRUCK,Suzuki,Bolan Carry (cargo),796,petrol,40,,commercial,700,Local assembled,low
+TRUCK,Suzuki,Ravi pickup,796,petrol,40,,commercial,800,Local assembled,low
+TRUCK,Volvo,FH 460,12777,diesel,460,,commercial,26000,Imported,low
+TRUCK,Volvo,FH 540,12777,diesel,540,,commercial,26000,Imported,low
+TRUCK,Volvo,FM 420,12777,diesel,420,,commercial,25000,Imported,low
+VAN,Changan,Karvaan,1206,petrol,82,160,MPV/van,,Local assembled,medium
+VAN,Citroen,Berlingo,1499,diesel,130,,van,,Imported,low
+VAN,FAW,X-PV,1342,petrol,85,,van,,Local/Imported,low
+VAN,Fiat,Doblo,1368,petrol,95,,van,,Imported,low
+VAN,Ford,Transit,1996,diesel,170,,van,,Imported,low
+VAN,Honda,N-Van,658,petrol,58,,van,,Imported,low
+VAN,Hyundai,Grand Starex/H-1 2.5 Diesel,2497,diesel,170,,van,,Imported,medium
+VAN,Hyundai,Staria,2199,diesel,177,,van,,Local/Imported,low
+VAN,Mercedes-Benz,Sprinter,2143,diesel,163,,van,,Imported,low
+VAN,Mercedes-Benz,Vito 119 CDI,2143,diesel,190,,van,,Imported,low
+VAN,Nissan,Clipper,658,petrol,50,,van,,Imported,low
+VAN,Prince,Pearl,1200,petrol,85,,van,,Local/Imported,low
+VAN,Suzuki,APV,1590,petrol,94,,van,,Imported,low
+VAN,Suzuki,Bolan (Carry),796,petrol,40,,van,,Local assembled,medium
+VAN,Suzuki,Every,660,petrol,63,,van,,Imported,low
+VAN,Toyota,Granvia,2755,diesel,174,,van,,Imported,low
+VAN,Toyota,Hiace,2694,petrol,151,,van,,Imported,low
+VAN,Toyota,Hiace 2.8 Diesel,2755,diesel,174,,van,,Imported,low

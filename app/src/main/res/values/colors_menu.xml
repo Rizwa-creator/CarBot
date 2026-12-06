@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cb_bg">#111214</color>
+    <color name="cb_drawer_bg">#111214</color>
+    <color name="cb_card">#17191D</color>
+    <color name="cb_card_item">#1E2025</color>
+    <color name="cb_selected">#2A1A12</color>
+    <color name="cb_text">#FFFFFF</color>
+    <color name="cb_muted">#9DA3AE</color>
+    <color name="cb_accent">#FF5C16</color>
+    <color name="cb_on_accent">#FFFFFF</color>
+    <color name="cb_pink">#F03352</color>
+    <color name="cb_blue">#1D4ED8</color>
+    <color name="cb_divider">#2A2C30</color>
+    <color name="cb_badge_bg">#2A2C30</color>
+    <color name="cb_icon_box">#2A1A12</color>
+</resources>

@@ -1,0 +1,6 @@
+## Copy these two lines into local.properties (Android Studio already creates that file with sdk.dir).
+## Never commit local.properties.
+MAPS_API_KEY=
+GOOGLE_WEB_CLIENT_ID=
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-3.5-flash

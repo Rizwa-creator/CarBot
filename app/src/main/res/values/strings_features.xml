@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phase 4 features: hazard reports, hazard map layers, AI assistant, alerts and privacy. -->
+<resources>
+    <!-- common -->
+    <string name="cbx_cd_back">Back</string>
+    <string name="cbx_cd_photo">Photo of the reported hazard</string>
+    <string name="cbx_err_offline">No internet connection. Check your signal and try again.</string>
+    <string name="cbx_err_denied">CarBot could not save this right now. Please try again later.</string>
+    <string name="cbx_err_generic">Something went wrong. Please try again.</string>
+
+    <!-- hazard categories -->
+    <string name="cbx_cat_pothole">Pothole</string>
+    <string name="cbx_cat_construction">Construction</string>
+    <string name="cbx_cat_accident">Accident</string>
+    <string name="cbx_cat_waterlogging">Waterlogging</string>
+    <string name="cbx_cat_dangerous_area">Dangerous area</string>
+
+    <!-- home: report button and menu -->
+    <string name="cbx_report_button">Report</string>
+    <string name="cbx_report_button_cd">Report a road hazard</string>
+    <string name="cbx_menu_layers">Layers &amp; filters</string>
+    <string name="cbx_menu_alerts">Alerts &amp; privacy</string>
+
+    <!-- report: step 1 -->
+    <string name="cbx_report_bar">Report a hazard</string>
+    <string name="cbx_pick_title">Report a road hazard</string>
+    <string name="cbx_safety_note">Only capture or submit when safely stopped.</string>
+    <string name="cbx_pick_hint">Add a photo of the hazard</string>
+    <string name="cbx_pick_busy">Preparing your photo…</string>
+    <string name="cbx_pick_source">Choose a photo source</string>
+    <string name="cbx_pick_camera">Camera · Take a photo</string>
+    <string name="cbx_pick_gallery">Gallery · Choose a photo</string>
+    <string name="cbx_err_camera">The camera could not be opened. Try the gallery instead.</string>
+    <string name="cbx_err_gallery">No photo picker is available on this phone.</string>
+    <string name="cbx_err_photo_read">This photo could not be read. Please choose another one.</string>
+
+    <!-- report: step 2 -->
+    <string name="cbx_review_title">Check before submitting</string>
+    <string name="cbx_review_sub">Check the photo, category and location.</string>
+    <string name="cbx_label_category">Category</string>
+    <string name="cbx_label_location">Location</string>
+    <string name="cbx_label_note">Note (optional)</string>
+    <string name="cbx_note_hint">e.g. Deep pothole near the signal</string>
+    <string name="cbx_suggest_wait">Checking the photo…</string>
+    <string name="cbx_suggest_choose">Choose the category that fits.</string>
+    <string name="cbx_suggest_none">No hazard recognised. Please choose a category.</string>
+    <string name="cbx_suggest_result">Suggested category: %1$s. You can change it.</string>
+    <string name="cbx_suggested_row">%1$s · Suggested</string>
+    <string name="cbx_loc_loading">Finding your location…</string>
+    <string name="cbx_loc_loading_hint">This takes a few seconds.</string>
+    <string name="cbx_loc_ready_hint">Your current position. It is saved with the report.</string>
+    <string name="cbx_loc_off">Location is off</string>
+    <string name="cbx_loc_off_hint">Allow location so the report is saved on the right road.</string>
+    <string name="cbx_loc_allow">Allow location</string>
+    <string name="cbx_loc_open_settings">Open settings</string>
+    <string name="cbx_loc_fail">Could not get your location</string>
+    <string name="cbx_loc_fail_hint">Move to open sky or turn on GPS, then try again.</string>
+    <string name="cbx_loc_retry">Try again</string>
+    <string name="cbx_submit">Confirm location &amp; submit</string>
+    <string name="cbx_submitting">Submitting…</string>
+    <string name="cbx_change_photo">Choose a different photo</string>
+
+    <!-- report: step 3 -->
+    <string name="cbx_done_title">Report received</string>
+    <string name="cbx_done_sub">Thanks for helping improve road awareness.</string>
+    <string name="cbx_done_status">Reported · Unconfirmed</string>
+    <string name="cbx_done_category">Category: %1$s</string>
+    <string name="cbx_done_location">Location: %1$s</string>
+    <string name="cbx_done_attached">Photo attached · Location confirmed by you</string>
+    <string name="cbx_done_note">Your report now shows on the map. Other drivers can confirm it or mark it cleared.</string>
+    <string name="cbx_done_button">Done</string>
+
+    <!-- hazard details -->
+    <string name="cbx_details_kicker">Road report</string>
+    <string name="cbx_details_title">Reported %1$s</string>
+    <string name="cbx_details_no_address">Location saved on the map</string>
+    <string name="cbx_details_age">Reported %1$s</string>
+    <string name="cbx_details_outdated">Conditions may have changed.</string>
+    <string name="cbx_details_note">Note: %1$s</string>
+    <string name="cbx_details_question">Have you checked this location?</string>
+    <string name="cbx_details_confirm_hint">Confirm only if you can still see the hazard.</string>
+    <string name="cbx_details_confirm">Confirm Hazard · still present</string>
+    <string name="cbx_details_resolve_hint">Mark resolved only if you’ve seen it cleared.</string>
+    <string name="cbx_details_resolve">Mark Resolved · cleared</string>
+    <string name="cbx_status_unconfirmed">Reported · Unconfirmed</string>
+    <string name="cbx_status_confirmed">Confirmed by %1$d driver(s)</string>
+    <string name="cbx_status_resolved">Resolved · cleared</string>
+    <string name="cbx_notice_acted">You already responded to this report.</string>
+    <string name="cbx_notice_resolved">This hazard was reported as cleared.</string>
+    <string name="cbx_toast_confirmed">Thanks, your confirmation was saved.</string>
+    <string name="cbx_toast_resolved">Thanks, the hazard was marked as cleared.</string>
+    <string name="cbx_resolve_title">Mark as resolved?</string>
+    <string name="cbx_resolve_message">Only do this if you have seen the hazard cleared. It will disappear from the map for everyone.</string>
+    <string name="cbx_resolve_yes">Yes, it is cleared</string>
+
+    <!-- layers and filters -->
+    <string name="cbx_layers_title">Layers and filters</string>
+    <string name="cbx_layers_sub">Show on map</string>
+    <string name="cbx_layers_markers">Hazard report markers</string>
+    <string name="cbx_layers_outdated">Reports may be outdated.</string>
+    <string name="cbx_layers_apply">Apply</string>
+    <string name="cbx_layers_reset">Reset filters</string>
+
+    <!-- assistant -->
+    <string name="cbx_chat_bar">Assistant Chat</string>
+    <string name="cbx_chat_title">CarBot Assistant</string>
+    <string name="cbx_chat_sub">Help with routes and road reports.</string>
+    <string name="cbx_chat_greeting">Hi! How can I help with your journey?</string>
+    <string name="cbx_chat_hint">Ask about routes or road reports</string>
+    <string name="cbx_chat_send">Send ↑</string>
+    <string name="cbx_chat_thinking">Thinking…</string>
+    <string name="cbx_chip_hazards">Any hazards reported lately?</string>
+    <string name="cbx_chip_routes">What is the difference between routes A, B and C?</string>
+    <string name="cbx_chip_report">How do I report a pothole?</string>
+    <string name="cbx_chat_err_offline">No internet connection. Connect and tap here to try again.</string>
+    <string name="cbx_chat_err_rate">Too many questions at once. Wait a minute, then tap here to try again.</string>
+    <string name="cbx_chat_err_key">The assistant is not set up yet. Add a Gemini key to local.properties.</string>
+    <string name="cbx_chat_err_blocked">The assistant could not answer that. Try asking in another way.</string>
+    <string name="cbx_chat_err_server">The assistant is not available right now. Tap here to try again.</string>
+
+    <!-- alerts and privacy -->
+    <string name="cbx_alerts_bar">Alerts and Privacy</string>
+    <string name="cbx_alerts_title">Your permissions &amp; alerts</string>
+    <string name="cbx_alerts_location">Location permission</string>
+    <string name="cbx_alerts_loc_allowed">Status: Allowed</string>
+    <string name="cbx_alerts_loc_denied">Status: Not allowed</string>
+    <string name="cbx_alerts_manage">Manage access in your device settings.</string>
+    <string name="cbx_alerts_location_btn">Location settings</string>
+    <string name="cbx_alerts_notifications">Notifications</string>
+    <string name="cbx_alerts_notif_allowed">Allowed</string>
+    <string name="cbx_alerts_notif_blocked">Blocked in device settings</string>
+    <string name="cbx_alerts_road">Road-alert notifications</string>
+    <string name="cbx_alerts_road_desc">Receive alerts outside the app.</string>
+    <string name="cbx_alerts_notif_btn">Notification settings</string>
+    <string name="cbx_alerts_voice">Voice alerts</string>
+    <string name="cbx_alerts_voice_desc">Spoken alerts. No microphone recording.</string>
+    <string name="cbx_alerts_how">How location is used</string>
+    <string name="cbx_alerts_how_body">Location helps with maps, routes and road reports.</string>
+    <string name="cbx_alerts_change">You can change permissions anytime.</string>
+</resources>

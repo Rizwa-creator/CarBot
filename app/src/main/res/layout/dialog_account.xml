@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/cb_bg_dialog"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/cb_account_title"
+            android:textColor="@color/cb_text"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnAccountClose"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/cb_bg_row"
+            android:contentDescription="@string/cb_cd_close"
+            android:src="@drawable/cb_ic_close"
+            app:tint="@color/cb_text" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="@color/cb_divider" />
+
+    <LinearLayout
+        android:id="@+id/rowVehicle"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:background="@drawable/cb_bg_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp">
+
+        <ImageView
+            android:layout_width="20dp" android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/cb_ic_vehicle"
+            app:tint="@color/cb_muted" />
+
+        <TextView
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:text="@string/cb_menu_vehicle"
+            android:textColor="@color/cb_text"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:layout_width="18dp" android:layout_height="18dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/cb_ic_chevron"
+            app:tint="@color/cb_muted" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/rowSignOut"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/cb_bg_row"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp">
+
+        <ImageView
+            android:layout_width="20dp" android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/cb_ic_logout"
+            app:tint="@color/cb_accent" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:text="@string/cb_sign_out"
+            android:textColor="@color/cb_accent"
+            android:textSize="15sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.CarBot.Dark" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">@color/accent</item>
+    </style>
+
+    <style name="Theme.CarBot.Splash" parent="Theme.CarBot.Dark" />
+
+    <style name="Theme.CarBot.Light" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorAccent">@color/grad_end</item>
+    </style>
+</resources>
