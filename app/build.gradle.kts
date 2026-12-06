@@ -11,7 +11,7 @@ val localProps = Properties().apply {
     if (f.exists()) f.inputStream().use { load(it) }
 }
 val mapsApiKey: String = localProps.getProperty("MAPS_API_KEY", "").trim()
-val googleWebClientId: String = localProps.getProperty("GOOGLE_WEB_CLIENT_ID", "").trim()
+val googleWebClientId: String = localProps.getProperty("GOOGLE_WEB_CLIENT_ID", "147703445190-bjb0hdrd9937g0i9llt26it2qlvb2gq1.apps.googleusercontent.com").trim()
 val geminiApiKey: String = localProps.getProperty("GEMINI_API_KEY", "").trim()
 val geminiModel: String = localProps.getProperty("GEMINI_MODEL", "gemini-3.5-flash").trim()
 
